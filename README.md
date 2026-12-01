@@ -6,8 +6,8 @@ An enterprise B2B SaaS quantitative marketing analytics, multi-touch attribution
 
 ## Live Links
 
-- **GitHub Repository:** _Pending push (updated automatically post-publish)_
-- **Vercel Production App:** _Pending deployment (updated automatically post-deploy)_
+- **Vercel Production App:** https://growthmetrics-marketing-analytics.vercel.app
+- **GitHub Repository:** Pending `gh auth login` & push — run `gh repo create growthmetrics-marketing-analytics --public --source=. --remote=origin --push` after installing/authenticating GitHub CLI (`gh`).
 
 ---
 
