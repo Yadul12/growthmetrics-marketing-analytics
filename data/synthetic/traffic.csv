@@ -1,0 +1,734 @@
+traffic_id,date,channel,campaign_id,geography,industry,visitors,sessions,spend_daily,is_synthetic
+TRF-00001,2026-04-01,Organic content,CMP-015,North America,FMCG & CPG,161,220,600.0,True
+TRF-00002,2026-04-01,SEO,CMP-008,Europe,Logistics & Supply Chain,210,251,429.55,True
+TRF-00003,2026-04-06,Organic content,CMP-015,Europe,Consumer Electronics,168,199,600.0,True
+TRF-00004,2026-04-06,Organic content,CMP-015,North America,Logistics & Supply Chain,182,219,600.0,True
+TRF-00005,2026-04-06,SEO,CMP-008,APAC,FMCG & CPG,407,530,859.09,True
+TRF-00006,2026-04-06,SEO,CMP-008,North America,FMCG & CPG,182,220,429.55,True
+TRF-00007,2026-04-06,Search,CMP-004,North America,FMCG & CPG,151,205,1502.63,True
+TRF-00008,2026-04-06,Search,CMP-004,North America,Manufacturing,158,211,1502.63,True
+TRF-00009,2026-04-06,Search,CMP-005,North America,FMCG & CPG,176,232,1631.82,True
+TRF-00010,2026-04-06,Webinars,CMP-009,India,FMCG & CPG,65,86,880.43,True
+TRF-00011,2026-04-13,LinkedIn,CMP-001,Europe,Manufacturing,101,128,1329.73,True
+TRF-00012,2026-04-13,LinkedIn,CMP-001,North America,Manufacturing,88,115,1329.73,True
+TRF-00013,2026-04-13,LinkedIn,CMP-002,APAC,FMCG & CPG,82,97,745.69,True
+TRF-00014,2026-04-13,LinkedIn,CMP-002,North America,Retail & E-Commerce,88,118,745.69,True
+TRF-00015,2026-04-13,Search,CMP-005,Europe,Retail & E-Commerce,161,213,1631.82,True
+TRF-00016,2026-04-13,Search,CMP-005,North America,FMCG & CPG,169,200,1631.82,True
+TRF-00017,2026-04-13,Search,CMP-005,North America,Manufacturing,161,196,1631.82,True
+TRF-00018,2026-04-13,Webinars,CMP-009,LATAM,FMCG & CPG,68,80,880.43,True
+TRF-00019,2026-04-20,Email,CMP-012,LATAM,Enterprise Distribution,75,98,550.0,True
+TRF-00020,2026-04-20,LinkedIn,CMP-001,North America,FMCG & CPG,214,283,2659.46,True
+TRF-00021,2026-04-20,SEO,CMP-007,Europe,FMCG & CPG,228,296,443.75,True
+TRF-00022,2026-04-20,SEO,CMP-007,India,FMCG & CPG,194,254,443.75,True
+TRF-00023,2026-04-20,Search,CMP-004,APAC,FMCG & CPG,149,192,1502.63,True
+TRF-00024,2026-04-20,Search,CMP-004,North America,FMCG & CPG,161,203,1502.63,True
+TRF-00025,2026-04-20,Search,CMP-005,India,Enterprise Distribution,178,231,1631.82,True
+TRF-00026,2026-04-20,Search,CMP-005,LATAM,Retail & E-Commerce,167,236,1631.82,True
+TRF-00027,2026-04-20,Webinars,CMP-009,India,Retail & E-Commerce,64,82,880.43,True
+TRF-00028,2026-04-27,Email,CMP-011,APAC,Retail & E-Commerce,79,97,597.62,True
+TRF-00029,2026-04-27,Email,CMP-011,Europe,Enterprise Distribution,61,77,597.62,True
+TRF-00030,2026-04-27,Email,CMP-011,Europe,FMCG & CPG,60,74,597.62,True
+TRF-00031,2026-04-27,LinkedIn,CMP-001,North America,Retail & E-Commerce,103,129,1329.73,True
+TRF-00032,2026-04-27,Organic content,CMP-015,India,FMCG & CPG,179,237,600.0,True
+TRF-00033,2026-04-27,Organic content,CMP-016,North America,Enterprise Distribution,150,181,584.62,True
+TRF-00034,2026-05-04,Email,CMP-011,North America,Retail & E-Commerce,63,85,597.62,True
+TRF-00035,2026-05-04,Email,CMP-012,APAC,FMCG & CPG,64,86,550.0,True
+TRF-00036,2026-05-04,LinkedIn,CMP-001,North America,Consumer Electronics,84,113,1329.73,True
+TRF-00037,2026-05-04,LinkedIn,CMP-002,India,Manufacturing,88,117,745.69,True
+TRF-00038,2026-05-04,LinkedIn,CMP-003,North America,Logistics & Supply Chain,82,100,1292.86,True
+TRF-00039,2026-05-04,Search,CMP-004,Europe,Retail & E-Commerce,141,172,1502.63,True
+TRF-00040,2026-05-04,Search,CMP-004,India,Manufacturing,126,161,1502.63,True
+TRF-00041,2026-05-04,Search,CMP-004,India,Retail & E-Commerce,125,172,1502.63,True
+TRF-00042,2026-05-04,Search,CMP-004,LATAM,Enterprise Distribution,161,197,1502.63,True
+TRF-00043,2026-05-04,Search,CMP-004,LATAM,Logistics & Supply Chain,134,158,1502.63,True
+TRF-00044,2026-05-04,Search,CMP-005,APAC,FMCG & CPG,146,185,1631.82,True
+TRF-00045,2026-05-04,Webinars,CMP-009,LATAM,Consumer Electronics,69,86,880.43,True
+TRF-00046,2026-05-04,Webinars,CMP-009,North America,FMCG & CPG,52,72,880.43,True
+TRF-00047,2026-05-11,Email,CMP-011,North America,Consumer Electronics,58,74,597.62,True
+TRF-00048,2026-05-11,LinkedIn,CMP-001,Europe,Enterprise Distribution,93,128,1329.73,True
+TRF-00049,2026-05-11,LinkedIn,CMP-001,Europe,FMCG & CPG,82,108,1329.73,True
+TRF-00050,2026-05-11,LinkedIn,CMP-001,North America,Logistics & Supply Chain,89,109,1329.73,True
+TRF-00051,2026-05-11,LinkedIn,CMP-002,Europe,FMCG & CPG,73,94,745.69,True
+TRF-00052,2026-05-11,LinkedIn,CMP-002,Europe,Retail & E-Commerce,90,125,745.69,True
+TRF-00053,2026-05-11,LinkedIn,CMP-003,APAC,Manufacturing,77,102,1292.86,True
+TRF-00054,2026-05-11,Organic content,CMP-015,North America,FMCG & CPG,142,190,600.0,True
+TRF-00055,2026-05-11,SEO,CMP-007,APAC,FMCG & CPG,264,357,443.75,True
+TRF-00056,2026-05-11,Search,CMP-004,APAC,Consumer Electronics,154,203,1502.63,True
+TRF-00057,2026-05-11,Search,CMP-004,APAC,FMCG & CPG,148,200,1502.63,True
+TRF-00058,2026-05-11,Search,CMP-004,Europe,Retail & E-Commerce,134,180,1502.63,True
+TRF-00059,2026-05-11,Search,CMP-004,LATAM,FMCG & CPG,130,171,1502.63,True
+TRF-00060,2026-05-11,Search,CMP-005,APAC,Logistics & Supply Chain,157,205,1631.82,True
+TRF-00061,2026-05-11,Search,CMP-005,Europe,FMCG & CPG,145,201,1631.82,True
+TRF-00062,2026-05-11,Webinars,CMP-009,Europe,Retail & E-Commerce,61,85,880.43,True
+TRF-00063,2026-05-11,Webinars,CMP-010,North America,Enterprise Distribution,50,64,960.0,True
+TRF-00064,2026-05-11,Webinars,CMP-010,North America,Retail & E-Commerce,52,67,960.0,True
+TRF-00065,2026-05-18,Email,CMP-011,APAC,Retail & E-Commerce,74,104,597.62,True
+TRF-00066,2026-05-18,Email,CMP-011,Europe,Manufacturing,72,89,597.62,True
+TRF-00067,2026-05-18,Events,CMP-013,North America,FMCG & CPG,49,69,4446.43,True
+TRF-00068,2026-05-18,Events,CMP-013,North America,Retail & E-Commerce,40,53,4446.43,True
+TRF-00069,2026-05-18,LinkedIn,CMP-002,APAC,Retail & E-Commerce,66,79,745.69,True
+TRF-00070,2026-05-18,LinkedIn,CMP-002,Europe,Consumer Electronics,70,92,745.69,True
+TRF-00071,2026-05-18,LinkedIn,CMP-002,North America,Logistics & Supply Chain,85,104,745.69,True
+TRF-00072,2026-05-18,LinkedIn,CMP-002,North America,Retail & E-Commerce,90,107,745.69,True
+TRF-00073,2026-05-18,SEO,CMP-007,India,Manufacturing,456,555,887.5,True
+TRF-00074,2026-05-18,SEO,CMP-007,North America,Consumer Electronics,222,299,443.75,True
+TRF-00075,2026-05-18,SEO,CMP-007,North America,Logistics & Supply Chain,227,319,443.75,True
+TRF-00076,2026-05-18,SEO,CMP-008,India,Manufacturing,169,216,429.55,True
+TRF-00077,2026-05-18,SEO,CMP-008,North America,Enterprise Distribution,175,239,429.55,True
+TRF-00078,2026-05-18,Search,CMP-005,Europe,Retail & E-Commerce,167,221,1631.82,True
+TRF-00079,2026-05-18,Search,CMP-005,North America,FMCG & CPG,146,199,1631.82,True
+TRF-00080,2026-05-18,Search,CMP-006,North America,Retail & E-Commerce,198,253,1883.33,True
+TRF-00081,2026-05-18,Webinars,CMP-009,APAC,FMCG & CPG,69,95,880.43,True
+TRF-00082,2026-05-18,Webinars,CMP-009,North America,FMCG & CPG,70,83,880.43,True
+TRF-00083,2026-05-18,Webinars,CMP-010,APAC,Retail & E-Commerce,47,62,960.0,True
+TRF-00084,2026-05-18,Webinars,CMP-010,LATAM,Enterprise Distribution,47,63,960.0,True
+TRF-00085,2026-05-25,Events,CMP-013,Europe,Consumer Electronics,48,66,4446.43,True
+TRF-00086,2026-05-25,LinkedIn,CMP-001,Europe,FMCG & CPG,111,136,1329.73,True
+TRF-00087,2026-05-25,LinkedIn,CMP-001,Europe,Retail & E-Commerce,84,104,1329.73,True
+TRF-00088,2026-05-25,LinkedIn,CMP-002,APAC,Manufacturing,90,111,745.69,True
+TRF-00089,2026-05-25,LinkedIn,CMP-002,Europe,Logistics & Supply Chain,72,87,745.69,True
+TRF-00090,2026-05-25,LinkedIn,CMP-002,Europe,Retail & E-Commerce,89,120,745.69,True
+TRF-00091,2026-05-25,LinkedIn,CMP-002,India,Retail & E-Commerce,90,122,745.69,True
+TRF-00092,2026-05-25,LinkedIn,CMP-003,North America,FMCG & CPG,76,106,1292.86,True
+TRF-00093,2026-05-25,Organic content,CMP-015,India,FMCG & CPG,159,210,600.0,True
+TRF-00094,2026-05-25,Organic content,CMP-016,India,Retail & E-Commerce,150,189,584.62,True
+TRF-00095,2026-05-25,SEO,CMP-007,LATAM,Retail & E-Commerce,233,306,443.75,True
+TRF-00096,2026-05-25,SEO,CMP-008,APAC,Enterprise Distribution,199,235,429.55,True
+TRF-00097,2026-05-25,SEO,CMP-008,APAC,Manufacturing,186,236,429.55,True
+TRF-00098,2026-05-25,SEO,CMP-008,India,Enterprise Distribution,176,224,429.55,True
+TRF-00099,2026-05-25,Webinars,CMP-009,India,FMCG & CPG,71,97,880.43,True
+TRF-00100,2026-05-25,Webinars,CMP-009,North America,FMCG & CPG,57,76,880.43,True
+TRF-00101,2026-06-01,Email,CMP-011,Europe,Retail & E-Commerce,62,79,597.62,True
+TRF-00102,2026-06-01,Email,CMP-011,North America,Manufacturing,73,100,597.62,True
+TRF-00103,2026-06-01,Email,CMP-012,APAC,Consumer Electronics,67,90,550.0,True
+TRF-00104,2026-06-01,Email,CMP-012,APAC,FMCG & CPG,81,96,550.0,True
+TRF-00105,2026-06-01,Email,CMP-012,LATAM,FMCG & CPG,67,92,550.0,True
+TRF-00106,2026-06-01,LinkedIn,CMP-001,North America,FMCG & CPG,82,104,1329.73,True
+TRF-00107,2026-06-01,LinkedIn,CMP-001,North America,Logistics & Supply Chain,111,150,1329.73,True
+TRF-00108,2026-06-01,LinkedIn,CMP-001,North America,Retail & E-Commerce,97,118,1329.73,True
+TRF-00109,2026-06-01,LinkedIn,CMP-002,Europe,FMCG & CPG,77,99,745.69,True
+TRF-00110,2026-06-01,LinkedIn,CMP-003,APAC,Consumer Electronics,79,104,1292.86,True
+TRF-00111,2026-06-01,Organic content,CMP-016,North America,FMCG & CPG,161,213,584.62,True
+TRF-00112,2026-06-01,SEO,CMP-007,APAC,FMCG & CPG,240,331,443.75,True
+TRF-00113,2026-06-01,SEO,CMP-007,India,FMCG & CPG,197,254,443.75,True
+TRF-00114,2026-06-01,SEO,CMP-007,LATAM,Logistics & Supply Chain,261,311,443.75,True
+TRF-00115,2026-06-01,SEO,CMP-007,North America,Retail & E-Commerce,234,292,443.75,True
+TRF-00116,2026-06-01,SEO,CMP-008,APAC,FMCG & CPG,187,249,429.55,True
+TRF-00117,2026-06-01,Search,CMP-004,Europe,FMCG & CPG,138,167,1502.63,True
+TRF-00118,2026-06-01,Search,CMP-004,LATAM,Retail & E-Commerce,142,188,1502.63,True
+TRF-00119,2026-06-01,Search,CMP-006,Europe,Retail & E-Commerce,202,244,1883.33,True
+TRF-00120,2026-06-01,Search,CMP-006,North America,FMCG & CPG,217,307,1883.33,True
+TRF-00121,2026-06-01,Webinars,CMP-009,APAC,FMCG & CPG,72,100,880.43,True
+TRF-00122,2026-06-01,Webinars,CMP-009,India,Retail & E-Commerce,65,87,880.43,True
+TRF-00123,2026-06-01,Webinars,CMP-009,North America,Logistics & Supply Chain,62,77,880.43,True
+TRF-00124,2026-06-01,Webinars,CMP-009,North America,Retail & E-Commerce,65,82,880.43,True
+TRF-00125,2026-06-08,Email,CMP-011,LATAM,Logistics & Supply Chain,65,86,597.62,True
+TRF-00126,2026-06-08,Email,CMP-011,North America,FMCG & CPG,59,79,597.62,True
+TRF-00127,2026-06-08,Email,CMP-011,North America,Retail & E-Commerce,62,83,597.62,True
+TRF-00128,2026-06-08,Events,CMP-013,APAC,FMCG & CPG,44,60,4446.43,True
+TRF-00129,2026-06-08,Events,CMP-014,Europe,Enterprise Distribution,51,69,4309.09,True
+TRF-00130,2026-06-08,Events,CMP-014,North America,Manufacturing,55,78,4309.09,True
+TRF-00131,2026-06-08,LinkedIn,CMP-001,Europe,Manufacturing,110,135,1329.73,True
+TRF-00132,2026-06-08,LinkedIn,CMP-001,North America,Manufacturing,92,114,1329.73,True
+TRF-00133,2026-06-08,LinkedIn,CMP-002,Europe,FMCG & CPG,175,239,1491.38,True
+TRF-00134,2026-06-08,LinkedIn,CMP-002,Europe,Manufacturing,73,91,745.69,True
+TRF-00135,2026-06-08,LinkedIn,CMP-002,India,Retail & E-Commerce,77,108,745.69,True
+TRF-00136,2026-06-08,LinkedIn,CMP-002,North America,Enterprise Distribution,67,81,745.69,True
+TRF-00137,2026-06-08,LinkedIn,CMP-002,North America,Logistics & Supply Chain,74,100,745.69,True
+TRF-00138,2026-06-08,LinkedIn,CMP-017,APAC,Manufacturing,92,128,1238.24,True
+TRF-00139,2026-06-08,Organic content,CMP-015,India,Consumer Electronics,194,234,600.0,True
+TRF-00140,2026-06-08,Organic content,CMP-016,India,Enterprise Distribution,160,225,584.62,True
+TRF-00141,2026-06-08,Organic content,CMP-016,North America,Manufacturing,166,217,584.62,True
+TRF-00142,2026-06-08,SEO,CMP-007,Europe,Consumer Electronics,219,308,443.75,True
+TRF-00143,2026-06-08,SEO,CMP-007,India,Enterprise Distribution,214,284,443.75,True
+TRF-00144,2026-06-08,SEO,CMP-007,India,FMCG & CPG,205,267,443.75,True
+TRF-00145,2026-06-08,SEO,CMP-007,North America,FMCG & CPG,237,319,443.75,True
+TRF-00146,2026-06-08,Search,CMP-004,North America,Retail & E-Commerce,160,205,1502.63,True
+TRF-00147,2026-06-08,Search,CMP-005,Europe,Manufacturing,164,210,1631.82,True
+TRF-00148,2026-06-08,Search,CMP-005,North America,Enterprise Distribution,177,239,1631.82,True
+TRF-00149,2026-06-08,Webinars,CMP-009,Europe,FMCG & CPG,66,82,880.43,True
+TRF-00150,2026-06-08,Webinars,CMP-010,India,Retail & E-Commerce,63,77,960.0,True
+TRF-00151,2026-06-15,Events,CMP-013,APAC,FMCG & CPG,39,51,4446.43,True
+TRF-00152,2026-06-15,LinkedIn,CMP-001,Europe,Consumer Electronics,98,138,1329.73,True
+TRF-00153,2026-06-15,LinkedIn,CMP-001,Europe,Retail & E-Commerce,100,119,1329.73,True
+TRF-00154,2026-06-15,LinkedIn,CMP-001,North America,FMCG & CPG,103,145,1329.73,True
+TRF-00155,2026-06-15,LinkedIn,CMP-001,North America,Retail & E-Commerce,93,123,1329.73,True
+TRF-00156,2026-06-15,LinkedIn,CMP-002,Europe,FMCG & CPG,173,213,1491.38,True
+TRF-00157,2026-06-15,LinkedIn,CMP-002,India,Consumer Electronics,76,97,745.69,True
+TRF-00158,2026-06-15,LinkedIn,CMP-002,India,FMCG & CPG,67,79,745.69,True
+TRF-00159,2026-06-15,LinkedIn,CMP-002,India,Manufacturing,67,79,745.69,True
+TRF-00160,2026-06-15,LinkedIn,CMP-002,North America,Logistics & Supply Chain,71,96,745.69,True
+TRF-00161,2026-06-15,LinkedIn,CMP-017,APAC,FMCG & CPG,110,156,1238.24,True
+TRF-00162,2026-06-15,LinkedIn,CMP-017,India,FMCG & CPG,120,151,1238.24,True
+TRF-00163,2026-06-15,LinkedIn,CMP-017,India,Manufacturing,104,144,1238.24,True
+TRF-00164,2026-06-15,Organic content,CMP-016,Europe,FMCG & CPG,158,219,584.62,True
+TRF-00165,2026-06-15,SEO,CMP-008,APAC,FMCG & CPG,214,299,429.55,True
+TRF-00166,2026-06-15,SEO,CMP-008,India,FMCG & CPG,189,260,429.55,True
+TRF-00167,2026-06-15,SEO,CMP-008,LATAM,Retail & E-Commerce,178,226,429.55,True
+TRF-00168,2026-06-15,SEO,CMP-008,North America,Manufacturing,162,212,429.55,True
+TRF-00169,2026-06-15,Search,CMP-004,Europe,Manufacturing,122,165,1502.63,True
+TRF-00170,2026-06-15,Search,CMP-004,India,Consumer Electronics,132,176,1502.63,True
+TRF-00171,2026-06-15,Search,CMP-004,North America,FMCG & CPG,118,147,1502.63,True
+TRF-00172,2026-06-15,Search,CMP-004,North America,Retail & E-Commerce,123,160,1502.63,True
+TRF-00173,2026-06-15,Webinars,CMP-009,North America,Logistics & Supply Chain,54,73,880.43,True
+TRF-00174,2026-06-15,Webinars,CMP-009,North America,Retail & E-Commerce,56,78,880.43,True
+TRF-00175,2026-06-15,Webinars,CMP-010,Europe,Consumer Electronics,50,71,960.0,True
+TRF-00176,2026-06-22,Email,CMP-012,Europe,Enterprise Distribution,64,87,550.0,True
+TRF-00177,2026-06-22,Events,CMP-013,India,Retail & E-Commerce,36,44,4446.43,True
+TRF-00178,2026-06-22,Events,CMP-013,North America,FMCG & CPG,92,131,8892.86,True
+TRF-00179,2026-06-22,Events,CMP-014,APAC,Logistics & Supply Chain,52,64,4309.09,True
+TRF-00180,2026-06-22,Events,CMP-014,LATAM,FMCG & CPG,51,69,4309.09,True
+TRF-00181,2026-06-22,LinkedIn,CMP-001,Europe,Retail & E-Commerce,311,417,3989.19,True
+TRF-00182,2026-06-22,LinkedIn,CMP-001,North America,FMCG & CPG,202,244,2659.46,True
+TRF-00183,2026-06-22,LinkedIn,CMP-002,Europe,Enterprise Distribution,84,105,745.69,True
+TRF-00184,2026-06-22,LinkedIn,CMP-002,North America,Retail & E-Commerce,78,101,745.69,True
+TRF-00185,2026-06-22,LinkedIn,CMP-017,APAC,FMCG & CPG,94,132,1238.24,True
+TRF-00186,2026-06-22,Organic content,CMP-015,APAC,Consumer Electronics,180,215,600.0,True
+TRF-00187,2026-06-22,Organic content,CMP-015,APAC,Logistics & Supply Chain,145,203,600.0,True
+TRF-00188,2026-06-22,Organic content,CMP-016,Europe,Consumer Electronics,136,162,584.62,True
+TRF-00189,2026-06-22,Organic content,CMP-016,North America,Enterprise Distribution,139,182,584.62,True
+TRF-00190,2026-06-22,SEO,CMP-007,North America,FMCG & CPG,230,307,443.75,True
+TRF-00191,2026-06-22,Search,CMP-005,North America,Logistics & Supply Chain,171,212,1631.82,True
+TRF-00192,2026-06-22,Webinars,CMP-009,APAC,FMCG & CPG,135,169,1760.87,True
+TRF-00193,2026-06-22,Webinars,CMP-009,India,Enterprise Distribution,65,84,880.43,True
+TRF-00194,2026-06-29,Events,CMP-013,Europe,Retail & E-Commerce,40,55,4446.43,True
+TRF-00195,2026-06-29,Events,CMP-014,Europe,Consumer Electronics,50,71,4309.09,True
+TRF-00196,2026-06-29,Events,CMP-014,India,FMCG & CPG,54,72,4309.09,True
+TRF-00197,2026-06-29,LinkedIn,CMP-001,Europe,Consumer Electronics,98,125,1329.73,True
+TRF-00198,2026-06-29,LinkedIn,CMP-002,APAC,FMCG & CPG,71,87,745.69,True
+TRF-00199,2026-06-29,LinkedIn,CMP-002,APAC,Retail & E-Commerce,91,124,745.69,True
+TRF-00200,2026-06-29,LinkedIn,CMP-002,India,Manufacturing,169,233,1491.38,True
+TRF-00201,2026-06-29,LinkedIn,CMP-002,LATAM,Consumer Electronics,70,89,745.69,True
+TRF-00202,2026-06-29,LinkedIn,CMP-003,India,Retail & E-Commerce,98,121,1292.86,True
+TRF-00203,2026-06-29,LinkedIn,CMP-003,North America,Retail & E-Commerce,81,105,1292.86,True
+TRF-00204,2026-06-29,LinkedIn,CMP-017,India,Manufacturing,116,146,1238.24,True
+TRF-00205,2026-06-29,SEO,CMP-007,Europe,Logistics & Supply Chain,220,274,443.75,True
+TRF-00206,2026-06-29,SEO,CMP-007,LATAM,FMCG & CPG,224,266,443.75,True
+TRF-00207,2026-06-29,SEO,CMP-007,LATAM,Retail & E-Commerce,226,314,443.75,True
+TRF-00208,2026-06-29,SEO,CMP-008,LATAM,Manufacturing,158,224,429.55,True
+TRF-00209,2026-06-29,Search,CMP-004,APAC,Enterprise Distribution,121,166,1502.63,True
+TRF-00210,2026-06-29,Search,CMP-004,North America,FMCG & CPG,148,193,1502.63,True
+TRF-00211,2026-06-29,Search,CMP-005,APAC,Enterprise Distribution,152,181,1631.82,True
+TRF-00212,2026-06-29,Search,CMP-005,LATAM,FMCG & CPG,165,223,1631.82,True
+TRF-00213,2026-06-29,Search,CMP-006,India,Logistics & Supply Chain,229,274,1883.33,True
+TRF-00214,2026-06-29,Webinars,CMP-009,APAC,Logistics & Supply Chain,63,83,880.43,True
+TRF-00215,2026-06-29,Webinars,CMP-009,Europe,Retail & E-Commerce,70,97,880.43,True
+TRF-00216,2026-07-06,Email,CMP-012,LATAM,Manufacturing,80,108,550.0,True
+TRF-00217,2026-07-06,Email,CMP-012,North America,FMCG & CPG,80,112,550.0,True
+TRF-00218,2026-07-06,Events,CMP-013,APAC,Logistics & Supply Chain,38,49,4446.43,True
+TRF-00219,2026-07-06,Events,CMP-014,APAC,Enterprise Distribution,51,67,4309.09,True
+TRF-00220,2026-07-06,Events,CMP-014,India,FMCG & CPG,45,64,4309.09,True
+TRF-00221,2026-07-06,Events,CMP-014,North America,FMCG & CPG,48,58,4309.09,True
+TRF-00222,2026-07-06,LinkedIn,CMP-001,North America,Logistics & Supply Chain,104,130,1329.73,True
+TRF-00223,2026-07-06,LinkedIn,CMP-001,North America,Retail & E-Commerce,104,147,1329.73,True
+TRF-00224,2026-07-06,LinkedIn,CMP-002,APAC,FMCG & CPG,85,109,745.69,True
+TRF-00225,2026-07-06,LinkedIn,CMP-002,Europe,FMCG & CPG,76,100,745.69,True
+TRF-00226,2026-07-06,LinkedIn,CMP-002,Europe,Retail & E-Commerce,84,101,745.69,True
+TRF-00227,2026-07-06,LinkedIn,CMP-002,India,Retail & E-Commerce,77,109,745.69,True
+TRF-00228,2026-07-06,LinkedIn,CMP-017,APAC,FMCG & CPG,101,141,1238.24,True
+TRF-00229,2026-07-06,Organic content,CMP-015,APAC,Retail & E-Commerce,149,194,600.0,True
+TRF-00230,2026-07-06,Organic content,CMP-016,North America,Logistics & Supply Chain,139,188,584.62,True
+TRF-00231,2026-07-06,SEO,CMP-007,North America,FMCG & CPG,253,342,443.75,True
+TRF-00232,2026-07-06,SEO,CMP-008,Europe,Consumer Electronics,204,266,429.55,True
+TRF-00233,2026-07-06,SEO,CMP-008,Europe,FMCG & CPG,188,258,429.55,True
+TRF-00234,2026-07-06,SEO,CMP-008,India,Retail & E-Commerce,161,202,429.55,True
+TRF-00235,2026-07-06,SEO,CMP-008,North America,FMCG & CPG,215,255,429.55,True
+TRF-00236,2026-07-06,Search,CMP-004,APAC,Logistics & Supply Chain,134,190,1502.63,True
+TRF-00237,2026-07-06,Search,CMP-004,APAC,Retail & E-Commerce,150,204,1502.63,True
+TRF-00238,2026-07-06,Search,CMP-004,India,Enterprise Distribution,143,192,1502.63,True
+TRF-00239,2026-07-06,Search,CMP-004,North America,FMCG & CPG,163,216,1502.63,True
+TRF-00240,2026-07-06,Search,CMP-005,North America,FMCG & CPG,181,240,1631.82,True
+TRF-00241,2026-07-06,Webinars,CMP-009,APAC,Enterprise Distribution,71,93,880.43,True
+TRF-00242,2026-07-06,Webinars,CMP-009,North America,FMCG & CPG,55,75,880.43,True
+TRF-00243,2026-07-06,Webinars,CMP-009,North America,Retail & E-Commerce,133,181,1760.87,True
+TRF-00244,2026-07-13,Email,CMP-012,North America,Enterprise Distribution,83,100,550.0,True
+TRF-00245,2026-07-13,Email,CMP-012,North America,FMCG & CPG,87,116,550.0,True
+TRF-00246,2026-07-13,Events,CMP-013,North America,Logistics & Supply Chain,39,50,4446.43,True
+TRF-00247,2026-07-13,Events,CMP-014,APAC,Logistics & Supply Chain,55,74,4309.09,True
+TRF-00248,2026-07-13,LinkedIn,CMP-001,North America,Consumer Electronics,98,117,1329.73,True
+TRF-00249,2026-07-13,LinkedIn,CMP-001,North America,FMCG & CPG,112,144,1329.73,True
+TRF-00250,2026-07-13,LinkedIn,CMP-002,Europe,Logistics & Supply Chain,83,112,745.69,True
+TRF-00251,2026-07-13,LinkedIn,CMP-003,North America,FMCG & CPG,76,95,1292.86,True
+TRF-00252,2026-07-13,LinkedIn,CMP-017,APAC,Enterprise Distribution,101,127,1238.24,True
+TRF-00253,2026-07-13,Search,CMP-004,APAC,FMCG & CPG,142,173,1502.63,True
+TRF-00254,2026-07-13,Search,CMP-004,Europe,FMCG & CPG,136,176,1502.63,True
+TRF-00255,2026-07-13,Search,CMP-004,North America,Manufacturing,136,180,1502.63,True
+TRF-00256,2026-07-13,Search,CMP-006,Europe,Manufacturing,234,311,1883.33,True
+TRF-00257,2026-07-13,Search,CMP-006,India,Consumer Electronics,218,267,1883.33,True
+TRF-00258,2026-07-13,Search,CMP-006,LATAM,Retail & E-Commerce,185,222,1883.33,True
+TRF-00259,2026-07-13,Webinars,CMP-009,North America,FMCG & CPG,66,81,880.43,True
+TRF-00260,2026-07-13,Webinars,CMP-009,North America,Retail & E-Commerce,60,85,880.43,True
+TRF-00261,2026-07-13,Webinars,CMP-010,North America,FMCG & CPG,55,70,960.0,True
+TRF-00262,2026-07-20,Email,CMP-011,North America,Consumer Electronics,58,72,597.62,True
+TRF-00263,2026-07-20,Email,CMP-011,North America,Retail & E-Commerce,71,101,597.62,True
+TRF-00264,2026-07-20,Email,CMP-012,India,FMCG & CPG,83,111,550.0,True
+TRF-00265,2026-07-20,LinkedIn,CMP-001,Europe,FMCG & CPG,101,133,1329.73,True
+TRF-00266,2026-07-20,LinkedIn,CMP-001,Europe,Retail & E-Commerce,92,121,1329.73,True
+TRF-00267,2026-07-20,LinkedIn,CMP-001,North America,Retail & E-Commerce,80,98,1329.73,True
+TRF-00268,2026-07-20,LinkedIn,CMP-002,Europe,Manufacturing,74,93,745.69,True
+TRF-00269,2026-07-20,LinkedIn,CMP-002,India,FMCG & CPG,89,120,745.69,True
+TRF-00270,2026-07-20,LinkedIn,CMP-002,North America,Consumer Electronics,72,93,745.69,True
+TRF-00271,2026-07-20,LinkedIn,CMP-002,North America,FMCG & CPG,86,114,745.69,True
+TRF-00272,2026-07-20,LinkedIn,CMP-002,North America,Logistics & Supply Chain,85,103,745.69,True
+TRF-00273,2026-07-20,LinkedIn,CMP-003,Europe,Consumer Electronics,95,119,1292.86,True
+TRF-00274,2026-07-20,LinkedIn,CMP-017,APAC,Consumer Electronics,117,159,1238.24,True
+TRF-00275,2026-07-20,LinkedIn,CMP-017,APAC,Enterprise Distribution,109,138,1238.24,True
+TRF-00276,2026-07-20,LinkedIn,CMP-017,APAC,FMCG & CPG,104,125,1238.24,True
+TRF-00277,2026-07-20,Organic content,CMP-015,North America,Consumer Electronics,162,228,600.0,True
+TRF-00278,2026-07-20,Organic content,CMP-015,North America,FMCG & CPG,155,209,600.0,True
+TRF-00279,2026-07-20,Organic content,CMP-016,North America,Enterprise Distribution,170,220,584.62,True
+TRF-00280,2026-07-20,SEO,CMP-007,LATAM,FMCG & CPG,254,328,443.75,True
+TRF-00281,2026-07-20,SEO,CMP-007,LATAM,Retail & E-Commerce,196,273,443.75,True
+TRF-00282,2026-07-20,SEO,CMP-007,North America,Consumer Electronics,252,329,443.75,True
+TRF-00283,2026-07-20,Search,CMP-004,LATAM,Manufacturing,149,198,1502.63,True
+TRF-00284,2026-07-20,Search,CMP-006,North America,Retail & E-Commerce,216,271,1883.33,True
+TRF-00285,2026-07-20,Webinars,CMP-009,LATAM,FMCG & CPG,57,81,880.43,True
+TRF-00286,2026-07-27,Email,CMP-011,APAC,FMCG & CPG,68,94,597.62,True
+TRF-00287,2026-07-27,Email,CMP-012,North America,Retail & E-Commerce,77,108,550.0,True
+TRF-00288,2026-07-27,Events,CMP-014,North America,Retail & E-Commerce,45,57,4309.09,True
+TRF-00289,2026-07-27,LinkedIn,CMP-001,North America,Logistics & Supply Chain,99,122,1329.73,True
+TRF-00290,2026-07-27,LinkedIn,CMP-002,APAC,FMCG & CPG,82,114,745.69,True
+TRF-00291,2026-07-27,LinkedIn,CMP-002,APAC,Manufacturing,81,112,745.69,True
+TRF-00292,2026-07-27,LinkedIn,CMP-002,Europe,Consumer Electronics,69,84,745.69,True
+TRF-00293,2026-07-27,LinkedIn,CMP-002,India,Consumer Electronics,91,127,745.69,True
+TRF-00294,2026-07-27,LinkedIn,CMP-002,India,Enterprise Distribution,77,93,745.69,True
+TRF-00295,2026-07-27,LinkedIn,CMP-002,LATAM,Enterprise Distribution,73,89,745.69,True
+TRF-00296,2026-07-27,LinkedIn,CMP-002,LATAM,Logistics & Supply Chain,81,114,745.69,True
+TRF-00297,2026-07-27,LinkedIn,CMP-003,LATAM,FMCG & CPG,73,92,1292.86,True
+TRF-00298,2026-07-27,Organic content,CMP-015,Europe,FMCG & CPG,162,199,600.0,True
+TRF-00299,2026-07-27,Organic content,CMP-015,North America,Logistics & Supply Chain,161,202,600.0,True
+TRF-00300,2026-07-27,Organic content,CMP-016,Europe,Consumer Electronics,128,151,584.62,True
+TRF-00301,2026-07-27,SEO,CMP-007,APAC,Retail & E-Commerce,210,286,443.75,True
+TRF-00302,2026-07-27,SEO,CMP-007,Europe,Retail & E-Commerce,263,346,443.75,True
+TRF-00303,2026-07-27,SEO,CMP-008,Europe,Enterprise Distribution,214,271,429.55,True
+TRF-00304,2026-07-27,Search,CMP-004,India,FMCG & CPG,131,162,1502.63,True
+TRF-00305,2026-07-27,Search,CMP-004,India,Logistics & Supply Chain,147,205,1502.63,True
+TRF-00306,2026-07-27,Webinars,CMP-009,North America,Retail & E-Commerce,53,65,880.43,True
+TRF-00307,2026-07-27,Webinars,CMP-010,Europe,FMCG & CPG,47,58,960.0,True
+TRF-00308,2026-08-03,Email,CMP-011,LATAM,Logistics & Supply Chain,79,110,597.62,True
+TRF-00309,2026-08-03,Events,CMP-013,APAC,Consumer Electronics,49,61,4446.43,True
+TRF-00310,2026-08-03,Events,CMP-013,India,Manufacturing,42,54,4446.43,True
+TRF-00311,2026-08-03,Events,CMP-013,North America,Retail & E-Commerce,44,62,4446.43,True
+TRF-00312,2026-08-03,Events,CMP-014,LATAM,FMCG & CPG,42,51,4309.09,True
+TRF-00313,2026-08-03,Events,CMP-014,North America,Enterprise Distribution,109,154,8618.18,True
+TRF-00314,2026-08-03,LinkedIn,CMP-001,North America,Logistics & Supply Chain,110,140,1329.73,True
+TRF-00315,2026-08-03,LinkedIn,CMP-001,North America,Manufacturing,109,140,1329.73,True
+TRF-00316,2026-08-03,LinkedIn,CMP-002,Europe,FMCG & CPG,76,102,745.69,True
+TRF-00317,2026-08-03,LinkedIn,CMP-002,India,Logistics & Supply Chain,78,100,745.69,True
+TRF-00318,2026-08-03,LinkedIn,CMP-002,India,Manufacturing,76,107,745.69,True
+TRF-00319,2026-08-03,SEO,CMP-007,Europe,Enterprise Distribution,262,357,443.75,True
+TRF-00320,2026-08-03,SEO,CMP-007,North America,Consumer Electronics,225,286,443.75,True
+TRF-00321,2026-08-03,SEO,CMP-008,Europe,Retail & E-Commerce,189,233,429.55,True
+TRF-00322,2026-08-03,Search,CMP-004,Europe,Enterprise Distribution,139,185,1502.63,True
+TRF-00323,2026-08-03,Search,CMP-004,Europe,Retail & E-Commerce,152,189,1502.63,True
+TRF-00324,2026-08-03,Search,CMP-004,North America,FMCG & CPG,132,171,1502.63,True
+TRF-00325,2026-08-03,Search,CMP-005,Europe,Retail & E-Commerce,178,230,1631.82,True
+TRF-00326,2026-08-03,Search,CMP-006,Europe,Retail & E-Commerce,227,320,1883.33,True
+TRF-00327,2026-08-03,Search,CMP-006,LATAM,Retail & E-Commerce,186,222,1883.33,True
+TRF-00328,2026-08-03,Webinars,CMP-009,Europe,FMCG & CPG,70,86,880.43,True
+TRF-00329,2026-08-03,Webinars,CMP-010,Europe,FMCG & CPG,51,63,960.0,True
+TRF-00330,2026-08-03,Webinars,CMP-010,Europe,Manufacturing,59,79,960.0,True
+TRF-00331,2026-08-03,Webinars,CMP-010,India,Consumer Electronics,64,85,960.0,True
+TRF-00332,2026-08-03,Webinars,CMP-010,India,Logistics & Supply Chain,47,56,960.0,True
+TRF-00333,2026-08-03,Webinars,CMP-010,LATAM,Logistics & Supply Chain,58,74,960.0,True
+TRF-00334,2026-08-10,Email,CMP-011,APAC,Manufacturing,67,82,597.62,True
+TRF-00335,2026-08-10,Email,CMP-011,Europe,Manufacturing,67,88,597.62,True
+TRF-00336,2026-08-10,Email,CMP-011,North America,Consumer Electronics,80,100,597.62,True
+TRF-00337,2026-08-10,Email,CMP-012,APAC,Consumer Electronics,65,78,550.0,True
+TRF-00338,2026-08-10,Email,CMP-012,North America,Consumer Electronics,81,112,550.0,True
+TRF-00339,2026-08-10,Events,CMP-014,India,Enterprise Distribution,55,76,4309.09,True
+TRF-00340,2026-08-10,LinkedIn,CMP-001,Europe,Consumer Electronics,82,107,1329.73,True
+TRF-00341,2026-08-10,LinkedIn,CMP-001,North America,FMCG & CPG,189,257,2659.46,True
+TRF-00342,2026-08-10,LinkedIn,CMP-002,APAC,FMCG & CPG,158,220,1491.38,True
+TRF-00343,2026-08-10,LinkedIn,CMP-002,Europe,FMCG & CPG,154,214,1491.38,True
+TRF-00344,2026-08-10,LinkedIn,CMP-002,Europe,Manufacturing,82,108,745.69,True
+TRF-00345,2026-08-10,LinkedIn,CMP-017,APAC,Manufacturing,113,151,1238.24,True
+TRF-00346,2026-08-10,Organic content,CMP-016,Europe,Retail & E-Commerce,129,153,584.62,True
+TRF-00347,2026-08-10,Organic content,CMP-016,North America,Enterprise Distribution,124,153,584.62,True
+TRF-00348,2026-08-10,SEO,CMP-007,Europe,FMCG & CPG,227,301,443.75,True
+TRF-00349,2026-08-10,SEO,CMP-007,India,Retail & E-Commerce,533,665,887.5,True
+TRF-00350,2026-08-10,SEO,CMP-007,LATAM,Manufacturing,207,246,443.75,True
+TRF-00351,2026-08-10,Search,CMP-004,India,Logistics & Supply Chain,161,211,1502.63,True
+TRF-00352,2026-08-10,Search,CMP-004,North America,Enterprise Distribution,164,196,1502.63,True
+TRF-00353,2026-08-10,Search,CMP-006,Europe,Retail & E-Commerce,187,230,1883.33,True
+TRF-00354,2026-08-10,Webinars,CMP-009,North America,Manufacturing,57,74,880.43,True
+TRF-00355,2026-08-10,Webinars,CMP-010,Europe,FMCG & CPG,54,71,960.0,True
+TRF-00356,2026-08-17,Email,CMP-011,Europe,Retail & E-Commerce,119,150,1195.24,True
+TRF-00357,2026-08-17,Email,CMP-011,India,Consumer Electronics,59,80,597.62,True
+TRF-00358,2026-08-17,Email,CMP-018,LATAM,Manufacturing,95,126,0.0,True
+TRF-00359,2026-08-17,Events,CMP-014,Europe,FMCG & CPG,52,73,4309.09,True
+TRF-00360,2026-08-17,Events,CMP-014,North America,Logistics & Supply Chain,46,65,4309.09,True
+TRF-00361,2026-08-17,LinkedIn,CMP-001,Europe,Manufacturing,99,138,1329.73,True
+TRF-00362,2026-08-17,LinkedIn,CMP-001,Europe,Retail & E-Commerce,109,133,1329.73,True
+TRF-00363,2026-08-17,LinkedIn,CMP-001,North America,Enterprise Distribution,168,204,2659.46,True
+TRF-00364,2026-08-17,LinkedIn,CMP-001,North America,FMCG & CPG,112,159,1329.73,True
+TRF-00365,2026-08-17,LinkedIn,CMP-002,Europe,FMCG & CPG,80,98,745.69,True
+TRF-00366,2026-08-17,LinkedIn,CMP-002,Europe,Retail & E-Commerce,90,116,745.69,True
+TRF-00367,2026-08-17,LinkedIn,CMP-002,India,Consumer Electronics,78,107,745.69,True
+TRF-00368,2026-08-17,LinkedIn,CMP-002,North America,Enterprise Distribution,86,117,745.69,True
+TRF-00369,2026-08-17,Organic content,CMP-016,Europe,Retail & E-Commerce,125,151,584.62,True
+TRF-00370,2026-08-17,SEO,CMP-008,APAC,Retail & E-Commerce,194,240,429.55,True
+TRF-00371,2026-08-17,Search,CMP-004,APAC,Logistics & Supply Chain,160,222,1502.63,True
+TRF-00372,2026-08-17,Search,CMP-004,North America,Consumer Electronics,118,160,1502.63,True
+TRF-00373,2026-08-17,Search,CMP-004,North America,Enterprise Distribution,159,211,1502.63,True
+TRF-00374,2026-08-17,Search,CMP-005,India,Logistics & Supply Chain,137,162,1631.82,True
+TRF-00375,2026-08-17,Search,CMP-005,LATAM,FMCG & CPG,137,174,1631.82,True
+TRF-00376,2026-08-17,Search,CMP-006,North America,FMCG & CPG,221,270,1883.33,True
+TRF-00377,2026-08-17,Webinars,CMP-009,Europe,Retail & E-Commerce,71,91,880.43,True
+TRF-00378,2026-08-17,Webinars,CMP-009,LATAM,Consumer Electronics,61,78,880.43,True
+TRF-00379,2026-08-17,Webinars,CMP-009,North America,Enterprise Distribution,65,79,880.43,True
+TRF-00380,2026-08-24,Email,CMP-011,North America,Consumer Electronics,72,94,597.62,True
+TRF-00381,2026-08-24,Email,CMP-012,APAC,Enterprise Distribution,165,207,1100.0,True
+TRF-00382,2026-08-24,Email,CMP-012,North America,Manufacturing,79,102,550.0,True
+TRF-00383,2026-08-24,Events,CMP-013,APAC,FMCG & CPG,97,129,8892.86,True
+TRF-00384,2026-08-24,Events,CMP-013,North America,FMCG & CPG,37,46,4446.43,True
+TRF-00385,2026-08-24,Events,CMP-014,Europe,Enterprise Distribution,51,66,4309.09,True
+TRF-00386,2026-08-24,LinkedIn,CMP-001,Europe,Consumer Electronics,111,131,1329.73,True
+TRF-00387,2026-08-24,LinkedIn,CMP-001,Europe,Retail & E-Commerce,105,127,1329.73,True
+TRF-00388,2026-08-24,LinkedIn,CMP-001,North America,FMCG & CPG,172,220,2659.46,True
+TRF-00389,2026-08-24,LinkedIn,CMP-001,North America,Manufacturing,103,126,1329.73,True
+TRF-00390,2026-08-24,LinkedIn,CMP-002,Europe,Enterprise Distribution,76,91,745.69,True
+TRF-00391,2026-08-24,LinkedIn,CMP-002,LATAM,FMCG & CPG,91,122,745.69,True
+TRF-00392,2026-08-24,LinkedIn,CMP-002,North America,Retail & E-Commerce,177,246,1491.38,True
+TRF-00393,2026-08-24,LinkedIn,CMP-003,North America,Consumer Electronics,96,136,1292.86,True
+TRF-00394,2026-08-24,LinkedIn,CMP-017,APAC,Consumer Electronics,103,130,1238.24,True
+TRF-00395,2026-08-24,LinkedIn,CMP-017,India,Logistics & Supply Chain,89,123,1238.24,True
+TRF-00396,2026-08-24,Organic content,CMP-015,North America,FMCG & CPG,177,225,600.0,True
+TRF-00397,2026-08-24,Organic content,CMP-015,North America,Manufacturing,158,188,600.0,True
+TRF-00398,2026-08-24,Organic content,CMP-016,North America,Logistics & Supply Chain,123,167,584.62,True
+TRF-00399,2026-08-24,SEO,CMP-007,Europe,Consumer Electronics,268,353,443.75,True
+TRF-00400,2026-08-24,SEO,CMP-007,LATAM,Enterprise Distribution,216,300,443.75,True
+TRF-00401,2026-08-24,SEO,CMP-007,North America,Retail & E-Commerce,203,272,443.75,True
+TRF-00402,2026-08-24,SEO,CMP-008,APAC,Consumer Electronics,207,273,429.55,True
+TRF-00403,2026-08-24,SEO,CMP-008,Europe,Consumer Electronics,171,224,429.55,True
+TRF-00404,2026-08-24,SEO,CMP-008,North America,Retail & E-Commerce,216,270,429.55,True
+TRF-00405,2026-08-24,Search,CMP-004,India,Consumer Electronics,147,183,1502.63,True
+TRF-00406,2026-08-24,Search,CMP-004,India,Manufacturing,130,155,1502.63,True
+TRF-00407,2026-08-24,Search,CMP-004,North America,Consumer Electronics,138,173,1502.63,True
+TRF-00408,2026-08-24,Search,CMP-004,North America,FMCG & CPG,163,224,1502.63,True
+TRF-00409,2026-08-24,Search,CMP-005,APAC,Retail & E-Commerce,131,156,1631.82,True
+TRF-00410,2026-08-24,Search,CMP-005,North America,Enterprise Distribution,160,216,1631.82,True
+TRF-00411,2026-08-24,Search,CMP-005,North America,FMCG & CPG,149,200,1631.82,True
+TRF-00412,2026-08-24,Search,CMP-005,North America,Retail & E-Commerce,159,189,1631.82,True
+TRF-00413,2026-08-24,Search,CMP-006,Europe,Manufacturing,247,317,1883.33,True
+TRF-00414,2026-08-24,Webinars,CMP-010,India,Enterprise Distribution,60,78,960.0,True
+TRF-00415,2026-08-24,Webinars,CMP-010,LATAM,Retail & E-Commerce,58,77,960.0,True
+TRF-00416,2026-08-24,Webinars,CMP-010,North America,Manufacturing,57,80,960.0,True
+TRF-00417,2026-08-31,Email,CMP-011,Europe,Logistics & Supply Chain,65,79,597.62,True
+TRF-00418,2026-08-31,Email,CMP-011,India,Retail & E-Commerce,75,98,597.62,True
+TRF-00419,2026-08-31,Email,CMP-012,LATAM,Consumer Electronics,72,96,550.0,True
+TRF-00420,2026-08-31,Email,CMP-018,India,Retail & E-Commerce,83,104,0.0,True
+TRF-00421,2026-08-31,Email,CMP-018,North America,FMCG & CPG,96,127,0.0,True
+TRF-00422,2026-08-31,Events,CMP-013,APAC,FMCG & CPG,41,56,4446.43,True
+TRF-00423,2026-08-31,Events,CMP-013,India,Consumer Electronics,44,61,4446.43,True
+TRF-00424,2026-08-31,LinkedIn,CMP-001,Europe,Enterprise Distribution,106,133,1329.73,True
+TRF-00425,2026-08-31,LinkedIn,CMP-001,North America,Retail & E-Commerce,198,264,2659.46,True
+TRF-00426,2026-08-31,LinkedIn,CMP-002,APAC,Consumer Electronics,66,79,745.69,True
+TRF-00427,2026-08-31,LinkedIn,CMP-002,India,Retail & E-Commerce,68,86,745.69,True
+TRF-00428,2026-08-31,LinkedIn,CMP-002,North America,Enterprise Distribution,86,118,745.69,True
+TRF-00429,2026-08-31,LinkedIn,CMP-017,APAC,Retail & E-Commerce,121,150,1238.24,True
+TRF-00430,2026-08-31,LinkedIn,CMP-017,India,FMCG & CPG,96,113,1238.24,True
+TRF-00431,2026-08-31,Organic content,CMP-015,APAC,Logistics & Supply Chain,164,220,600.0,True
+TRF-00432,2026-08-31,Organic content,CMP-015,LATAM,Manufacturing,151,209,600.0,True
+TRF-00433,2026-08-31,Organic content,CMP-015,North America,Retail & E-Commerce,181,220,600.0,True
+TRF-00434,2026-08-31,Organic content,CMP-016,APAC,Manufacturing,165,225,584.62,True
+TRF-00435,2026-08-31,Organic content,CMP-016,LATAM,Logistics & Supply Chain,127,155,584.62,True
+TRF-00436,2026-08-31,SEO,CMP-008,North America,FMCG & CPG,375,517,859.09,True
+TRF-00437,2026-08-31,Search,CMP-004,North America,FMCG & CPG,154,184,1502.63,True
+TRF-00438,2026-08-31,Search,CMP-005,LATAM,FMCG & CPG,306,375,3263.64,True
+TRF-00439,2026-08-31,Webinars,CMP-009,Europe,FMCG & CPG,57,72,880.43,True
+TRF-00440,2026-08-31,Webinars,CMP-010,Europe,FMCG & CPG,54,64,960.0,True
+TRF-00441,2026-09-07,Email,CMP-011,North America,Enterprise Distribution,57,74,597.62,True
+TRF-00442,2026-09-07,Email,CMP-011,North America,Retail & E-Commerce,64,77,597.62,True
+TRF-00443,2026-09-07,Email,CMP-012,India,Manufacturing,68,83,550.0,True
+TRF-00444,2026-09-07,Email,CMP-018,Europe,Retail & E-Commerce,82,115,0.0,True
+TRF-00445,2026-09-07,LinkedIn,CMP-001,Europe,Enterprise Distribution,102,134,1329.73,True
+TRF-00446,2026-09-07,LinkedIn,CMP-001,Europe,Retail & E-Commerce,103,134,1329.73,True
+TRF-00447,2026-09-07,LinkedIn,CMP-001,North America,FMCG & CPG,170,237,2659.46,True
+TRF-00448,2026-09-07,LinkedIn,CMP-002,APAC,Manufacturing,68,90,745.69,True
+TRF-00449,2026-09-07,LinkedIn,CMP-002,Europe,FMCG & CPG,135,160,1491.38,True
+TRF-00450,2026-09-07,LinkedIn,CMP-003,Europe,Retail & E-Commerce,94,118,1292.86,True
+TRF-00451,2026-09-07,LinkedIn,CMP-003,India,Manufacturing,96,117,1292.86,True
+TRF-00452,2026-09-07,LinkedIn,CMP-003,India,Retail & E-Commerce,90,109,1292.86,True
+TRF-00453,2026-09-07,LinkedIn,CMP-003,LATAM,Logistics & Supply Chain,84,119,1292.86,True
+TRF-00454,2026-09-07,LinkedIn,CMP-017,India,Consumer Electronics,95,120,1238.24,True
+TRF-00455,2026-09-07,LinkedIn,CMP-017,India,Logistics & Supply Chain,113,135,1238.24,True
+TRF-00456,2026-09-07,Organic content,CMP-015,North America,FMCG & CPG,143,178,600.0,True
+TRF-00457,2026-09-07,SEO,CMP-007,North America,Enterprise Distribution,237,308,443.75,True
+TRF-00458,2026-09-07,SEO,CMP-007,North America,FMCG & CPG,221,313,443.75,True
+TRF-00459,2026-09-07,Search,CMP-005,Europe,Logistics & Supply Chain,168,202,1631.82,True
+TRF-00460,2026-09-07,Search,CMP-006,North America,Logistics & Supply Chain,241,324,1883.33,True
+TRF-00461,2026-09-07,Webinars,CMP-009,North America,Consumer Electronics,56,69,880.43,True
+TRF-00462,2026-09-07,Webinars,CMP-010,Europe,Consumer Electronics,56,73,960.0,True
+TRF-00463,2026-09-07,Webinars,CMP-010,India,Retail & E-Commerce,58,77,960.0,True
+TRF-00464,2026-09-14,Email,CMP-011,APAC,Retail & E-Commerce,79,101,597.62,True
+TRF-00465,2026-09-14,Email,CMP-011,Europe,Retail & E-Commerce,60,79,597.62,True
+TRF-00466,2026-09-14,Email,CMP-011,North America,Logistics & Supply Chain,64,83,597.62,True
+TRF-00467,2026-09-14,Email,CMP-012,India,Retail & E-Commerce,79,99,550.0,True
+TRF-00468,2026-09-14,Email,CMP-012,North America,Logistics & Supply Chain,71,99,550.0,True
+TRF-00469,2026-09-14,Email,CMP-018,LATAM,Logistics & Supply Chain,85,113,0.0,True
+TRF-00470,2026-09-14,Events,CMP-013,LATAM,FMCG & CPG,37,47,4446.43,True
+TRF-00471,2026-09-14,Events,CMP-013,North America,FMCG & CPG,48,58,4446.43,True
+TRF-00472,2026-09-14,Events,CMP-014,India,FMCG & CPG,44,60,4309.09,True
+TRF-00473,2026-09-14,Events,CMP-014,North America,FMCG & CPG,93,111,8618.18,True
+TRF-00474,2026-09-14,LinkedIn,CMP-002,Europe,Retail & E-Commerce,89,125,745.69,True
+TRF-00475,2026-09-14,LinkedIn,CMP-002,India,FMCG & CPG,66,81,745.69,True
+TRF-00476,2026-09-14,LinkedIn,CMP-002,India,Retail & E-Commerce,79,111,745.69,True
+TRF-00477,2026-09-14,LinkedIn,CMP-002,North America,Consumer Electronics,75,105,745.69,True
+TRF-00478,2026-09-14,LinkedIn,CMP-002,North America,Enterprise Distribution,143,176,1491.38,True
+TRF-00479,2026-09-14,LinkedIn,CMP-002,North America,Manufacturing,82,116,745.69,True
+TRF-00480,2026-09-14,LinkedIn,CMP-002,North America,Retail & E-Commerce,88,125,745.69,True
+TRF-00481,2026-09-14,LinkedIn,CMP-003,Europe,Retail & E-Commerce,93,114,1292.86,True
+TRF-00482,2026-09-14,LinkedIn,CMP-003,India,FMCG & CPG,94,126,1292.86,True
+TRF-00483,2026-09-14,LinkedIn,CMP-003,LATAM,FMCG & CPG,89,122,1292.86,True
+TRF-00484,2026-09-14,LinkedIn,CMP-017,India,Logistics & Supply Chain,116,164,1238.24,True
+TRF-00485,2026-09-14,Organic content,CMP-015,APAC,Retail & E-Commerce,183,258,600.0,True
+TRF-00486,2026-09-14,Organic content,CMP-015,India,Manufacturing,185,219,600.0,True
+TRF-00487,2026-09-14,Organic content,CMP-015,North America,Consumer Electronics,165,199,600.0,True
+TRF-00488,2026-09-14,Organic content,CMP-015,North America,Logistics & Supply Chain,176,218,600.0,True
+TRF-00489,2026-09-14,SEO,CMP-007,North America,FMCG & CPG,200,257,443.75,True
+TRF-00490,2026-09-14,SEO,CMP-008,APAC,Manufacturing,173,229,429.55,True
+TRF-00491,2026-09-14,SEO,CMP-008,India,Logistics & Supply Chain,195,241,429.55,True
+TRF-00492,2026-09-14,SEO,CMP-008,North America,FMCG & CPG,208,287,429.55,True
+TRF-00493,2026-09-14,Search,CMP-004,APAC,Manufacturing,139,185,1502.63,True
+TRF-00494,2026-09-14,Webinars,CMP-009,Europe,FMCG & CPG,60,84,880.43,True
+TRF-00495,2026-09-14,Webinars,CMP-009,North America,Enterprise Distribution,67,80,880.43,True
+TRF-00496,2026-09-14,Webinars,CMP-010,Europe,Retail & E-Commerce,61,77,960.0,True
+TRF-00497,2026-09-21,Email,CMP-011,LATAM,FMCG & CPG,66,78,597.62,True
+TRF-00498,2026-09-21,Email,CMP-011,North America,FMCG & CPG,73,91,597.62,True
+TRF-00499,2026-09-21,Email,CMP-012,LATAM,Retail & E-Commerce,63,80,550.0,True
+TRF-00500,2026-09-21,Email,CMP-012,North America,Manufacturing,165,204,1100.0,True
+TRF-00501,2026-09-21,Events,CMP-013,North America,FMCG & CPG,47,61,4446.43,True
+TRF-00502,2026-09-21,LinkedIn,CMP-002,APAC,FMCG & CPG,174,221,1491.38,True
+TRF-00503,2026-09-21,LinkedIn,CMP-002,India,Consumer Electronics,86,103,745.69,True
+TRF-00504,2026-09-21,LinkedIn,CMP-002,North America,FMCG & CPG,68,93,745.69,True
+TRF-00505,2026-09-21,LinkedIn,CMP-002,North America,Retail & E-Commerce,66,85,745.69,True
+TRF-00506,2026-09-21,LinkedIn,CMP-003,North America,FMCG & CPG,75,102,1292.86,True
+TRF-00507,2026-09-21,LinkedIn,CMP-003,North America,Manufacturing,93,125,1292.86,True
+TRF-00508,2026-09-21,LinkedIn,CMP-017,APAC,FMCG & CPG,91,112,1238.24,True
+TRF-00509,2026-09-21,LinkedIn,CMP-017,APAC,Retail & E-Commerce,115,162,1238.24,True
+TRF-00510,2026-09-21,Organic content,CMP-015,Europe,Logistics & Supply Chain,145,206,600.0,True
+TRF-00511,2026-09-21,Organic content,CMP-015,North America,Logistics & Supply Chain,172,231,600.0,True
+TRF-00512,2026-09-21,SEO,CMP-007,Europe,Enterprise Distribution,224,287,443.75,True
+TRF-00513,2026-09-21,SEO,CMP-007,LATAM,Manufacturing,250,299,443.75,True
+TRF-00514,2026-09-21,SEO,CMP-007,North America,Manufacturing,233,329,443.75,True
+TRF-00515,2026-09-21,SEO,CMP-008,APAC,Enterprise Distribution,167,222,429.55,True
+TRF-00516,2026-09-21,SEO,CMP-008,India,FMCG & CPG,203,240,429.55,True
+TRF-00517,2026-09-21,Search,CMP-004,Europe,FMCG & CPG,164,223,1502.63,True
+TRF-00518,2026-09-21,Search,CMP-004,India,FMCG & CPG,128,161,1502.63,True
+TRF-00519,2026-09-21,Search,CMP-004,North America,FMCG & CPG,129,161,1502.63,True
+TRF-00520,2026-09-21,Search,CMP-005,APAC,FMCG & CPG,263,373,3263.64,True
+TRF-00521,2026-09-21,Search,CMP-005,North America,Retail & E-Commerce,310,424,3263.64,True
+TRF-00522,2026-09-21,Webinars,CMP-010,North America,Retail & E-Commerce,52,65,960.0,True
+TRF-00523,2026-09-28,Email,CMP-011,Europe,Logistics & Supply Chain,63,82,597.62,True
+TRF-00524,2026-09-28,Email,CMP-011,India,Logistics & Supply Chain,75,100,597.62,True
+TRF-00525,2026-09-28,Email,CMP-012,APAC,FMCG & CPG,76,101,550.0,True
+TRF-00526,2026-09-28,Email,CMP-012,Europe,Enterprise Distribution,86,105,550.0,True
+TRF-00527,2026-09-28,Events,CMP-013,Europe,Enterprise Distribution,41,56,4446.43,True
+TRF-00528,2026-09-28,Events,CMP-013,Europe,Manufacturing,43,52,4446.43,True
+TRF-00529,2026-09-28,Events,CMP-013,LATAM,Enterprise Distribution,38,47,4446.43,True
+TRF-00530,2026-09-28,Events,CMP-014,India,Enterprise Distribution,41,54,4309.09,True
+TRF-00531,2026-09-28,LinkedIn,CMP-001,Europe,Logistics & Supply Chain,108,136,1329.73,True
+TRF-00532,2026-09-28,LinkedIn,CMP-001,Europe,Manufacturing,81,98,1329.73,True
+TRF-00533,2026-09-28,LinkedIn,CMP-001,North America,Retail & E-Commerce,107,130,1329.73,True
+TRF-00534,2026-09-28,LinkedIn,CMP-002,APAC,FMCG & CPG,84,100,745.69,True
+TRF-00535,2026-09-28,LinkedIn,CMP-002,North America,FMCG & CPG,71,90,745.69,True
+TRF-00536,2026-09-28,LinkedIn,CMP-003,Europe,FMCG & CPG,86,109,1292.86,True
+TRF-00537,2026-09-28,LinkedIn,CMP-003,North America,Retail & E-Commerce,95,118,1292.86,True
+TRF-00538,2026-09-28,Organic content,CMP-015,APAC,Manufacturing,144,180,600.0,True
+TRF-00539,2026-09-28,Organic content,CMP-016,North America,Manufacturing,156,201,584.62,True
+TRF-00540,2026-09-28,SEO,CMP-007,APAC,FMCG & CPG,261,350,443.75,True
+TRF-00541,2026-09-28,SEO,CMP-007,North America,Retail & E-Commerce,239,295,443.75,True
+TRF-00542,2026-09-28,Search,CMP-004,APAC,Retail & E-Commerce,131,163,1502.63,True
+TRF-00543,2026-09-28,Search,CMP-004,Europe,FMCG & CPG,144,173,1502.63,True
+TRF-00544,2026-09-28,Search,CMP-004,India,Logistics & Supply Chain,149,190,1502.63,True
+TRF-00545,2026-09-28,Search,CMP-004,North America,Retail & E-Commerce,295,406,3005.26,True
+TRF-00546,2026-09-28,Search,CMP-005,Europe,Consumer Electronics,133,179,1631.82,True
+TRF-00547,2026-09-28,Search,CMP-005,North America,Enterprise Distribution,164,215,1631.82,True
+TRF-00548,2026-09-28,Search,CMP-005,North America,Retail & E-Commerce,171,230,1631.82,True
+TRF-00549,2026-09-28,Search,CMP-006,North America,Manufacturing,209,274,1883.33,True
+TRF-00550,2026-09-28,Webinars,CMP-009,North America,FMCG & CPG,67,89,880.43,True
+TRF-00551,2026-09-28,Webinars,CMP-010,Europe,FMCG & CPG,47,67,960.0,True
+TRF-00552,2026-10-05,Email,CMP-012,Europe,Enterprise Distribution,72,89,550.0,True
+TRF-00553,2026-10-05,Email,CMP-018,India,Manufacturing,76,93,0.0,True
+TRF-00554,2026-10-05,Email,CMP-018,North America,Manufacturing,95,126,0.0,True
+TRF-00555,2026-10-05,Email,CMP-018,North America,Retail & E-Commerce,78,97,0.0,True
+TRF-00556,2026-10-05,Events,CMP-013,APAC,FMCG & CPG,45,58,4446.43,True
+TRF-00557,2026-10-05,Events,CMP-013,LATAM,Enterprise Distribution,43,53,4446.43,True
+TRF-00558,2026-10-05,Events,CMP-013,North America,Retail & E-Commerce,38,50,4446.43,True
+TRF-00559,2026-10-05,LinkedIn,CMP-001,North America,Consumer Electronics,97,118,1329.73,True
+TRF-00560,2026-10-05,LinkedIn,CMP-002,India,FMCG & CPG,84,114,745.69,True
+TRF-00561,2026-10-05,LinkedIn,CMP-002,LATAM,FMCG & CPG,68,83,745.69,True
+TRF-00562,2026-10-05,LinkedIn,CMP-002,North America,Manufacturing,83,115,745.69,True
+TRF-00563,2026-10-05,LinkedIn,CMP-003,India,FMCG & CPG,98,130,1292.86,True
+TRF-00564,2026-10-05,LinkedIn,CMP-017,APAC,Enterprise Distribution,124,156,1238.24,True
+TRF-00565,2026-10-05,LinkedIn,CMP-017,APAC,FMCG & CPG,101,121,1238.24,True
+TRF-00566,2026-10-05,LinkedIn,CMP-017,APAC,Logistics & Supply Chain,124,169,1238.24,True
+TRF-00567,2026-10-05,SEO,CMP-007,APAC,Enterprise Distribution,239,295,443.75,True
+TRF-00568,2026-10-05,SEO,CMP-007,India,FMCG & CPG,251,309,443.75,True
+TRF-00569,2026-10-05,SEO,CMP-008,Europe,Manufacturing,179,232,429.55,True
+TRF-00570,2026-10-05,SEO,CMP-008,North America,Retail & E-Commerce,159,223,429.55,True
+TRF-00571,2026-10-05,Search,CMP-004,APAC,FMCG & CPG,161,203,1502.63,True
+TRF-00572,2026-10-05,Search,CMP-004,India,Enterprise Distribution,149,209,1502.63,True
+TRF-00573,2026-10-05,Search,CMP-004,India,Manufacturing,133,165,1502.63,True
+TRF-00574,2026-10-05,Search,CMP-006,North America,Retail & E-Commerce,179,223,1883.33,True
+TRF-00575,2026-10-05,Webinars,CMP-010,Europe,Consumer Electronics,63,87,960.0,True
+TRF-00576,2026-10-12,Email,CMP-011,North America,Enterprise Distribution,75,96,597.62,True
+TRF-00577,2026-10-12,Email,CMP-012,Europe,Manufacturing,71,91,550.0,True
+TRF-00578,2026-10-12,LinkedIn,CMP-001,North America,Consumer Electronics,100,128,1329.73,True
+TRF-00579,2026-10-12,LinkedIn,CMP-002,Europe,Manufacturing,87,108,745.69,True
+TRF-00580,2026-10-12,LinkedIn,CMP-002,North America,Manufacturing,88,107,745.69,True
+TRF-00581,2026-10-12,LinkedIn,CMP-003,Europe,Retail & E-Commerce,98,131,1292.86,True
+TRF-00582,2026-10-12,LinkedIn,CMP-003,India,Consumer Electronics,99,129,1292.86,True
+TRF-00583,2026-10-12,LinkedIn,CMP-017,APAC,Logistics & Supply Chain,120,144,1238.24,True
+TRF-00584,2026-10-12,SEO,CMP-007,North America,FMCG & CPG,259,362,443.75,True
+TRF-00585,2026-10-12,SEO,CMP-008,APAC,FMCG & CPG,213,261,429.55,True
+TRF-00586,2026-10-12,SEO,CMP-008,APAC,Logistics & Supply Chain,193,254,429.55,True
+TRF-00587,2026-10-12,SEO,CMP-008,APAC,Retail & E-Commerce,169,233,429.55,True
+TRF-00588,2026-10-12,SEO,CMP-008,LATAM,Retail & E-Commerce,216,259,429.55,True
+TRF-00589,2026-10-12,SEO,CMP-008,North America,Manufacturing,198,252,429.55,True
+TRF-00590,2026-10-12,Search,CMP-004,Europe,Logistics & Supply Chain,128,170,1502.63,True
+TRF-00591,2026-10-12,Search,CMP-004,India,Manufacturing,278,391,3005.26,True
+TRF-00592,2026-10-12,Search,CMP-004,LATAM,Consumer Electronics,118,158,1502.63,True
+TRF-00593,2026-10-12,Search,CMP-004,LATAM,Logistics & Supply Chain,149,179,1502.63,True
+TRF-00594,2026-10-12,Search,CMP-004,North America,FMCG & CPG,124,169,1502.63,True
+TRF-00595,2026-10-12,Search,CMP-006,North America,Logistics & Supply Chain,215,271,1883.33,True
+TRF-00596,2026-10-12,Webinars,CMP-009,North America,FMCG & CPG,68,90,880.43,True
+TRF-00597,2026-10-12,Webinars,CMP-010,North America,Consumer Electronics,53,74,960.0,True
+TRF-00598,2026-10-19,Email,CMP-018,Europe,Retail & E-Commerce,104,146,0.0,True
+TRF-00599,2026-10-19,Email,CMP-018,North America,FMCG & CPG,84,109,0.0,True
+TRF-00600,2026-10-19,LinkedIn,CMP-001,North America,Retail & E-Commerce,184,223,2659.46,True
+TRF-00601,2026-10-19,LinkedIn,CMP-002,APAC,FMCG & CPG,161,204,1491.38,True
+TRF-00602,2026-10-19,LinkedIn,CMP-002,APAC,Manufacturing,87,112,745.69,True
+TRF-00603,2026-10-19,LinkedIn,CMP-002,Europe,Consumer Electronics,83,104,745.69,True
+TRF-00604,2026-10-19,LinkedIn,CMP-002,North America,Logistics & Supply Chain,74,101,745.69,True
+TRF-00605,2026-10-19,LinkedIn,CMP-002,North America,Retail & E-Commerce,132,180,1491.38,True
+TRF-00606,2026-10-19,Organic content,CMP-015,LATAM,Consumer Electronics,163,205,600.0,True
+TRF-00607,2026-10-19,Organic content,CMP-015,North America,FMCG & CPG,194,268,600.0,True
+TRF-00608,2026-10-19,SEO,CMP-007,APAC,Consumer Electronics,270,340,443.75,True
+TRF-00609,2026-10-19,SEO,CMP-007,APAC,Retail & E-Commerce,217,302,443.75,True
+TRF-00610,2026-10-19,SEO,CMP-007,Europe,Consumer Electronics,264,349,443.75,True
+TRF-00611,2026-10-19,SEO,CMP-007,North America,FMCG & CPG,218,282,443.75,True
+TRF-00612,2026-10-19,SEO,CMP-007,North America,Logistics & Supply Chain,205,272,443.75,True
+TRF-00613,2026-10-19,SEO,CMP-008,North America,Manufacturing,205,282,429.55,True
+TRF-00614,2026-10-19,Search,CMP-004,APAC,Enterprise Distribution,132,179,1502.63,True
+TRF-00615,2026-10-19,Search,CMP-004,APAC,Logistics & Supply Chain,160,218,1502.63,True
+TRF-00616,2026-10-19,Search,CMP-004,Europe,FMCG & CPG,145,175,1502.63,True
+TRF-00617,2026-10-19,Search,CMP-004,LATAM,FMCG & CPG,137,168,1502.63,True
+TRF-00618,2026-10-19,Search,CMP-005,APAC,FMCG & CPG,183,260,1631.82,True
+TRF-00619,2026-10-19,Search,CMP-005,Europe,Consumer Electronics,164,200,1631.82,True
+TRF-00620,2026-10-19,Search,CMP-005,North America,FMCG & CPG,163,225,1631.82,True
+TRF-00621,2026-10-19,Search,CMP-006,Europe,Manufacturing,189,229,1883.33,True
+TRF-00622,2026-10-19,Webinars,CMP-009,North America,Manufacturing,72,86,880.43,True
+TRF-00623,2026-10-19,Webinars,CMP-010,India,FMCG & CPG,56,78,960.0,True
+TRF-00624,2026-10-26,Email,CMP-011,North America,Logistics & Supply Chain,66,90,597.62,True
+TRF-00625,2026-10-26,LinkedIn,CMP-001,Europe,Manufacturing,85,116,1329.73,True
+TRF-00626,2026-10-26,LinkedIn,CMP-001,North America,FMCG & CPG,104,146,1329.73,True
+TRF-00627,2026-10-26,LinkedIn,CMP-002,APAC,Logistics & Supply Chain,89,126,745.69,True
+TRF-00628,2026-10-26,LinkedIn,CMP-002,India,Enterprise Distribution,87,124,745.69,True
+TRF-00629,2026-10-26,LinkedIn,CMP-002,North America,Enterprise Distribution,77,96,745.69,True
+TRF-00630,2026-10-26,LinkedIn,CMP-003,North America,Enterprise Distribution,86,121,1292.86,True
+TRF-00631,2026-10-26,Organic content,CMP-015,India,Consumer Electronics,160,210,600.0,True
+TRF-00632,2026-10-26,Organic content,CMP-016,India,FMCG & CPG,144,178,584.62,True
+TRF-00633,2026-10-26,Organic content,CMP-016,North America,Manufacturing,146,197,584.62,True
+TRF-00634,2026-10-26,SEO,CMP-007,LATAM,FMCG & CPG,259,333,443.75,True
+TRF-00635,2026-10-26,SEO,CMP-007,North America,FMCG & CPG,215,262,443.75,True
+TRF-00636,2026-10-26,SEO,CMP-007,North America,Manufacturing,266,350,443.75,True
+TRF-00637,2026-10-26,Search,CMP-004,North America,Manufacturing,143,195,1502.63,True
+TRF-00638,2026-10-26,Webinars,CMP-009,APAC,FMCG & CPG,69,85,880.43,True
+TRF-00639,2026-11-02,Email,CMP-011,North America,Consumer Electronics,76,102,597.62,True
+TRF-00640,2026-11-02,Email,CMP-011,North America,Retail & E-Commerce,68,83,597.62,True
+TRF-00641,2026-11-02,Email,CMP-012,India,Retail & E-Commerce,72,92,550.0,True
+TRF-00642,2026-11-02,LinkedIn,CMP-001,Europe,FMCG & CPG,96,116,1329.73,True
+TRF-00643,2026-11-02,LinkedIn,CMP-001,North America,Manufacturing,106,128,1329.73,True
+TRF-00644,2026-11-02,LinkedIn,CMP-002,Europe,Consumer Electronics,90,120,745.69,True
+TRF-00645,2026-11-02,LinkedIn,CMP-002,India,Consumer Electronics,87,116,745.69,True
+TRF-00646,2026-11-02,LinkedIn,CMP-002,LATAM,Manufacturing,69,95,745.69,True
+TRF-00647,2026-11-02,LinkedIn,CMP-002,North America,FMCG & CPG,66,86,745.69,True
+TRF-00648,2026-11-02,LinkedIn,CMP-003,India,Logistics & Supply Chain,74,102,1292.86,True
+TRF-00649,2026-11-02,LinkedIn,CMP-017,APAC,FMCG & CPG,116,139,1238.24,True
+TRF-00650,2026-11-02,LinkedIn,CMP-017,APAC,Manufacturing,102,128,1238.24,True
+TRF-00651,2026-11-02,SEO,CMP-008,APAC,Manufacturing,177,211,429.55,True
+TRF-00652,2026-11-02,Search,CMP-004,North America,Enterprise Distribution,124,172,1502.63,True
+TRF-00653,2026-11-02,Search,CMP-004,North America,Manufacturing,139,166,1502.63,True
+TRF-00654,2026-11-02,Search,CMP-005,North America,Retail & E-Commerce,178,251,1631.82,True
+TRF-00655,2026-11-02,Webinars,CMP-009,North America,Manufacturing,55,72,880.43,True
+TRF-00656,2026-11-02,Webinars,CMP-010,APAC,Retail & E-Commerce,63,82,960.0,True
+TRF-00657,2026-11-02,Webinars,CMP-010,Europe,FMCG & CPG,58,70,960.0,True
+TRF-00658,2026-11-02,Webinars,CMP-010,North America,Consumer Electronics,59,80,960.0,True
+TRF-00659,2026-11-09,Email,CMP-011,Europe,Logistics & Supply Chain,65,89,597.62,True
+TRF-00660,2026-11-09,Email,CMP-011,India,Retail & E-Commerce,66,82,597.62,True
+TRF-00661,2026-11-09,Email,CMP-011,North America,Logistics & Supply Chain,79,95,597.62,True
+TRF-00662,2026-11-09,Email,CMP-012,APAC,Consumer Electronics,81,96,550.0,True
+TRF-00663,2026-11-09,Email,CMP-012,North America,Enterprise Distribution,73,88,550.0,True
+TRF-00664,2026-11-09,LinkedIn,CMP-001,Europe,Retail & E-Commerce,81,102,1329.73,True
+TRF-00665,2026-11-09,LinkedIn,CMP-001,North America,FMCG & CPG,100,128,1329.73,True
+TRF-00666,2026-11-09,LinkedIn,CMP-001,North America,Retail & E-Commerce,103,145,1329.73,True
+TRF-00667,2026-11-09,LinkedIn,CMP-002,India,Enterprise Distribution,86,103,745.69,True
+TRF-00668,2026-11-09,LinkedIn,CMP-002,LATAM,Manufacturing,85,112,745.69,True
+TRF-00669,2026-11-09,LinkedIn,CMP-003,APAC,Retail & E-Commerce,86,121,1292.86,True
+TRF-00670,2026-11-09,LinkedIn,CMP-003,Europe,Enterprise Distribution,89,114,1292.86,True
+TRF-00671,2026-11-09,LinkedIn,CMP-017,APAC,FMCG & CPG,109,152,1238.24,True
+TRF-00672,2026-11-09,LinkedIn,CMP-017,India,Consumer Electronics,103,124,1238.24,True
+TRF-00673,2026-11-09,LinkedIn,CMP-017,India,Manufacturing,108,143,1238.24,True
+TRF-00674,2026-11-09,Organic content,CMP-015,APAC,Consumer Electronics,184,253,600.0,True
+TRF-00675,2026-11-09,Organic content,CMP-016,Europe,Consumer Electronics,166,234,584.62,True
+TRF-00676,2026-11-09,Organic content,CMP-016,North America,FMCG & CPG,274,333,1169.23,True
+TRF-00677,2026-11-09,SEO,CMP-007,APAC,Retail & E-Commerce,196,265,443.75,True
+TRF-00678,2026-11-09,SEO,CMP-007,Europe,Retail & E-Commerce,257,332,443.75,True
+TRF-00679,2026-11-09,SEO,CMP-007,India,Manufacturing,262,316,443.75,True
+TRF-00680,2026-11-09,SEO,CMP-007,LATAM,Retail & E-Commerce,221,293,443.75,True
+TRF-00681,2026-11-09,SEO,CMP-007,North America,Enterprise Distribution,238,318,443.75,True
+TRF-00682,2026-11-09,SEO,CMP-007,North America,Logistics & Supply Chain,245,308,443.75,True
+TRF-00683,2026-11-09,SEO,CMP-008,North America,Consumer Electronics,196,238,429.55,True
+TRF-00684,2026-11-09,Search,CMP-004,Europe,Consumer Electronics,128,155,1502.63,True
+TRF-00685,2026-11-09,Search,CMP-004,LATAM,Consumer Electronics,154,214,1502.63,True
+TRF-00686,2026-11-09,Search,CMP-005,Europe,FMCG & CPG,149,194,1631.82,True
+TRF-00687,2026-11-09,Webinars,CMP-009,LATAM,Manufacturing,53,73,880.43,True
+TRF-00688,2026-11-09,Webinars,CMP-009,LATAM,Retail & E-Commerce,59,82,880.43,True
+TRF-00689,2026-11-09,Webinars,CMP-010,North America,FMCG & CPG,61,78,960.0,True
+TRF-00690,2026-11-16,Email,CMP-018,LATAM,Manufacturing,95,128,0.0,True
+TRF-00691,2026-11-16,Email,CMP-018,North America,FMCG & CPG,89,109,0.0,True
+TRF-00692,2026-11-16,LinkedIn,CMP-002,Europe,Enterprise Distribution,71,85,745.69,True
+TRF-00693,2026-11-16,LinkedIn,CMP-002,India,FMCG & CPG,89,109,745.69,True
+TRF-00694,2026-11-16,LinkedIn,CMP-002,North America,Retail & E-Commerce,79,111,745.69,True
+TRF-00695,2026-11-16,LinkedIn,CMP-017,India,Consumer Electronics,115,149,1238.24,True
+TRF-00696,2026-11-16,LinkedIn,CMP-017,India,Logistics & Supply Chain,118,148,1238.24,True
+TRF-00697,2026-11-16,Organic content,CMP-015,APAC,FMCG & CPG,152,182,600.0,True
+TRF-00698,2026-11-16,Organic content,CMP-015,APAC,Logistics & Supply Chain,148,189,600.0,True
+TRF-00699,2026-11-16,Organic content,CMP-015,Europe,Retail & E-Commerce,151,204,600.0,True
+TRF-00700,2026-11-16,Organic content,CMP-015,North America,FMCG & CPG,177,246,600.0,True
+TRF-00701,2026-11-16,Organic content,CMP-016,APAC,FMCG & CPG,155,197,584.62,True
+TRF-00702,2026-11-16,Organic content,CMP-016,Europe,FMCG & CPG,155,184,584.62,True
+TRF-00703,2026-11-16,Organic content,CMP-016,North America,FMCG & CPG,133,172,584.62,True
+TRF-00704,2026-11-16,SEO,CMP-007,Europe,Logistics & Supply Chain,237,288,443.75,True
+TRF-00705,2026-11-16,SEO,CMP-008,Europe,Consumer Electronics,200,248,429.55,True
+TRF-00706,2026-11-16,Search,CMP-004,APAC,Enterprise Distribution,158,197,1502.63,True
+TRF-00707,2026-11-16,Search,CMP-004,North America,Retail & E-Commerce,124,162,1502.63,True
+TRF-00708,2026-11-16,Search,CMP-005,Europe,Retail & E-Commerce,134,183,1631.82,True
+TRF-00709,2026-11-16,Search,CMP-005,India,FMCG & CPG,134,182,1631.82,True
+TRF-00710,2026-11-23,Email,CMP-011,North America,Manufacturing,69,94,597.62,True
+TRF-00711,2026-11-23,Email,CMP-012,APAC,Consumer Electronics,86,104,550.0,True
+TRF-00712,2026-11-23,LinkedIn,CMP-001,Europe,FMCG & CPG,83,110,1329.73,True
+TRF-00713,2026-11-23,LinkedIn,CMP-001,Europe,Manufacturing,95,133,1329.73,True
+TRF-00714,2026-11-23,LinkedIn,CMP-001,North America,FMCG & CPG,107,149,1329.73,True
+TRF-00715,2026-11-23,LinkedIn,CMP-001,North America,Manufacturing,108,150,1329.73,True
+TRF-00716,2026-11-23,LinkedIn,CMP-002,APAC,Consumer Electronics,81,109,745.69,True
+TRF-00717,2026-11-23,LinkedIn,CMP-002,APAC,FMCG & CPG,78,110,745.69,True
+TRF-00718,2026-11-23,LinkedIn,CMP-002,India,FMCG & CPG,84,102,745.69,True
+TRF-00719,2026-11-23,LinkedIn,CMP-002,India,Retail & E-Commerce,88,124,745.69,True
+TRF-00720,2026-11-23,LinkedIn,CMP-002,North America,Manufacturing,90,112,745.69,True
+TRF-00721,2026-11-23,LinkedIn,CMP-017,APAC,Enterprise Distribution,93,129,1238.24,True
+TRF-00722,2026-11-23,LinkedIn,CMP-017,India,Consumer Electronics,90,114,1238.24,True
+TRF-00723,2026-11-23,Organic content,CMP-015,APAC,FMCG & CPG,144,199,600.0,True
+TRF-00724,2026-11-23,Organic content,CMP-015,India,FMCG & CPG,346,463,1200.0,True
+TRF-00725,2026-11-23,SEO,CMP-007,Europe,Consumer Electronics,247,339,443.75,True
+TRF-00726,2026-11-23,SEO,CMP-007,India,FMCG & CPG,236,280,443.75,True
+TRF-00727,2026-11-23,SEO,CMP-007,North America,Manufacturing,231,303,443.75,True
+TRF-00728,2026-11-23,SEO,CMP-008,APAC,Consumer Electronics,164,201,429.55,True
+TRF-00729,2026-11-23,Search,CMP-004,APAC,FMCG & CPG,154,207,1502.63,True
+TRF-00730,2026-11-23,Search,CMP-004,North America,FMCG & CPG,118,155,1502.63,True
+TRF-00731,2026-11-23,Search,CMP-005,India,Logistics & Supply Chain,158,197,1631.82,True
+TRF-00732,2026-11-23,Search,CMP-005,India,Retail & E-Commerce,138,170,1631.82,True
+TRF-00733,2026-11-23,Search,CMP-005,North America,Manufacturing,160,203,1631.82,True

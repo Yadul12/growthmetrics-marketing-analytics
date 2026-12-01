@@ -1,0 +1,789 @@
+lead_id,company_id,company_name,industry,geography,creation_date,acquisition_source,channel,campaign_id,utm_source,utm_medium,utm_campaign,utm_term,utm_content,mql_date,sql_date,opportunity_date,customer_conversion_date,is_synthetic
+LD-0001,COMP-0245,Atlas Retail Group,FMCG & CPG,North America,2026-11-29T08:14:08Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v1_linkedin,2026-11-26T09:15:00Z,,,,True
+LD-0002,COMP-0623,Keystone Brands Global,Retail & E-Commerce,Europe,2026-06-18T20:11:56Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v1_linkedin,2026-06-15T09:15:00Z,,,,True
+LD-0003,COMP-0768,Monarch Manufacturing,Retail & E-Commerce,North America,2026-10-22T16:08:34Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,,,,,True
+LD-0004,COMP-0823,Redwood Enterprises,FMCG & CPG,North America,2026-08-19T14:13:45Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v1_linkedin,,,,,True
+LD-0005,COMP-0123,Stratos Logistics,Manufacturing,Europe,2026-11-26T08:55:20Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v3_linkedin,,,,,True
+LD-0006,COMP-0342,Solstice Foods Corp,FMCG & CPG,North America,2026-06-27T14:49:44Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v3_linkedin,,,,,True
+LD-0007,COMP-0542,Atlas Distribution,Manufacturing,Europe,2026-10-27T15:51:20Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,,,,,True
+LD-0008,COMP-0637,Cobalt Holdings,Retail & E-Commerce,North America,2026-06-17T17:16:31Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v3_linkedin,2026-06-14T09:15:00Z,,,,True
+LD-0009,COMP-0168,Apex Merchandising,FMCG & CPG,North America,2026-08-10T17:17:34Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v3_linkedin,2026-08-07T09:15:00Z,,,,True
+LD-0010,COMP-0564,Lumen Supply Co,Retail & E-Commerce,North America,2026-11-11T11:53:09Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v3_linkedin,,,,,True
+LD-0011,COMP-0923,Harbor Manufacturing,FMCG & CPG,North America,2026-10-26T13:51:45Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social, LINKEDIN-CPG-ABM-2026 ,,v3_linkedin,2026-10-30T16:49:18Z,2026-11-11T09:36:47Z,2026-11-17T19:49:55Z,,True
+LD-0012,COMP-0372,Kestrel Brands Global,Enterprise Distribution,Europe,2026-05-15T08:12:14Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v3_linkedin,,,,,True
+LD-0013,COMP-0558,Pacific Brands Global,Consumer Electronics,Europe,2026-08-14T07:27:55Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v1_linkedin,2026-08-11T09:15:00Z,,,,True
+LD-0014,COMP-0663,Titan Brands Global,Retail & E-Commerce,North America,2026-07-21T14:11:07Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,2026-07-22T18:58:50Z,,,,True
+LD-0015,COMP-0835,Harbor Merchandising,FMCG & CPG,Europe,2026-05-13T14:43:18Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v1_linkedin,,,,,True
+LD-0016,COMP-0352,Meridian Merchandising,Consumer Electronics,North America,2026-10-16T09:47:48Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v1_linkedin,2026-10-30T13:16:31Z,,,,True
+LD-0017,COMP-0876,Apex Logistics,FMCG & CPG,North America,2026-06-17T20:25:57Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v3_linkedin,,,,,True
+LD-0018,COMP-0954,Solstice Holdings,Retail & E-Commerce,North America,2026-09-01T08:56:18Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v3_linkedin,,,,,True
+LD-0019,COMP-0671,Evergreen Merchandising,Enterprise Distribution,North America,2026-08-23T16:03:04Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,,,,,True
+LD-0020,COMP-0118,Monarch Merchandising,FMCG & CPG,Europe,2026-11-07T07:39:56Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v1_linkedin,,2026-11-26T14:15:35Z,,,True
+LD-0021,COMP-0362,Quantum Holdings,FMCG & CPG,North America,2026-09-07T15:23:37Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v3_linkedin,2026-09-10T14:41:35Z,,,,True
+LD-0022,COMP-0286,Glacier Commerce,Retail & E-Commerce,Europe,2026-06-22T13:47:27Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,,,,,True
+LD-0023,COMP-0460,Titan Consumer Goods,Retail & E-Commerce,Europe,2026-07-25T08:05:57Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,,,,,True
+LD-0024,COMP-0756,Atlas Manufacturing,Logistics & Supply Chain,North America,2026-07-08T17:57:30Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social, LINKEDIN-CPG-ABM-2026 ,,v2_linkedin,2026-07-17T18:58:23Z,2026-08-01T19:27:11Z,2026-08-24T08:14:45Z,,True
+LD-0025,COMP-0508,Valiant Beverages,Logistics & Supply Chain,Europe,2026-09-29T17:40:56Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v1_linkedin,,,,,True
+LD-0026,COMP-0640,Apex CPG Partners,Enterprise Distribution,North America,2026-08-22T10:10:08Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,2026-08-23T20:54:31Z,2026-08-27T19:42:57Z,2026-09-16T12:43:27Z,,True
+LD-0027,COMP-0930,Lumen Holdings,FMCG & CPG,North America,2026-08-25T20:02:04Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,,,,,True
+LD-0028,COMP-0524,Meridian Logistics,Enterprise Distribution,Europe,2026-09-05T20:02:27Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v1_linkedin,2026-09-06T10:02:50Z,,,,True
+LD-0029,COMP-0514,Horizon Holdings,FMCG & CPG,North America,2026-04-25T20:26:30Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,,,,,True
+LD-0030,COMP-0215,Valiant Foods Corp,Manufacturing,North America,2026-06-08T19:02:07Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,,2026-06-25T10:01:57Z,,,True
+LD-0031,COMP-0513,Glacier Brands Global,Retail & E-Commerce,Europe,2026-06-23T07:21:52Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,,,,,True
+LD-0032,COMP-0375,Northstar CPG Partners,FMCG & CPG,North America,2026-06-25T11:38:56Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,,,,,True
+LD-0033,COMP-0681,Boreal Enterprises,Retail & E-Commerce,North America,2026-04-27T08:34:51Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v3_linkedin,,,,,True
+LD-0034,COMP-0383,Solstice Retail Group,Retail & E-Commerce,North America,2026-10-02T09:09:15Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,,,,,True
+LD-0035,COMP-0347,Summit Commerce,Manufacturing,North America,2026-04-15T17:25:14Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v1_linkedin,2026-04-20T15:03:47Z,,,,True
+LD-0036,COMP-0388,Lumen Holdings,Logistics & Supply Chain,North America,2026-05-14T19:15:47Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v1_linkedin,2026-05-21T11:38:13Z,,,,True
+LD-0037,COMP-0524,Horizon Foods Corp,Logistics & Supply Chain,North America,2026-06-06T16:41:40Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social, LINKEDIN-CPG-ABM-2026 ,,v1_linkedin,2026-06-10T10:11:23Z,,,,True
+LD-0038,COMP-0505,Solstice Distribution,Retail & E-Commerce,North America,2026-07-12T19:20:03Z,Paid Social,LinkedIn,CMP-001,linkedin,,linkedin_cpg_abm_2026,,v1_linkedin,,,,,True
+LD-0039,COMP-0730,Aurora CPG Partners,Manufacturing,North America,2026-11-24T20:59:55Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,,,,,True
+LD-0040,COMP-0153,Valiant Industries,Retail & E-Commerce,Europe,2026-08-26T14:49:50Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,2026-08-31T15:58:09Z,2026-09-15T12:07:31Z,2026-09-20T07:53:32Z,,True
+LD-0041,COMP-0656,Nexus Enterprises,FMCG & CPG,North America,2026-06-03T09:58:08Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v3_linkedin,2026-06-10T17:45:21Z,2026-06-22T18:03:36Z,2026-07-03T15:46:48Z,,True
+LD-0042,COMP-0763,Nexus Supply Co,Consumer Electronics,North America,2026-07-19T09:36:29Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v1_linkedin,,,,,True
+LD-0043,COMP-0759,Veritas Enterprises,Consumer Electronics,Europe,2026-06-15T18:36:33Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,2026-06-17T10:05:27Z,,,,True
+LD-0044,COMP-0867,Canyon Foods Corp,Consumer Electronics,Europe,2026-08-24T19:06:48Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,2026-08-29T18:45:22Z,2026-09-13T18:39:00Z,2026-09-17T10:56:12Z,,True
+LD-0045,COMP-0763,Vanguard Consumer Goods,FMCG & CPG,Europe,2026-07-20T16:18:05Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v3_linkedin,2026-07-24T15:28:06Z,,,,True
+LD-0046,COMP-0599,Crestline Consumer Goods,Retail & E-Commerce,North America,2026-09-04T11:46:38Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,2026-09-11T09:21:42Z,,,,True
+LD-0047,COMP-0166,Veritas Consumer Goods,Manufacturing,North America,2026-08-04T17:46:34Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v3_linkedin,2026-08-06T14:35:54Z,,,,True
+LD-0048,COMP-0670,Crestline Supply Co,Retail & E-Commerce,North America,2026-10-23T15:14:38Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,2026-11-06T08:01:27Z,,,,True
+LD-0049,COMP-0750,Lumen Distribution,Retail & E-Commerce,North America,2026-06-06T19:21:01Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,,2026-06-20T09:53:46Z,,,True
+LD-0050,COMP-0380,Pacific Merchandising,Retail & E-Commerce,Europe,2026-05-31T19:56:38Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social, LINKEDIN-CPG-ABM-2026 ,,v2_linkedin,,,,,True
+LD-0051,COMP-0502,Quantum Logistics,FMCG & CPG,North America,2026-08-24T09:56:35Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v1_linkedin,,2026-09-20T14:29:22Z,,,True
+LD-0052,COMP-0486,Sequoia Retail Group,Consumer Electronics,Europe,2026-06-30T13:20:03Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,2026-07-11T08:22:55Z,,,,True
+LD-0053,COMP-0522,Titan Retail Group,Manufacturing,North America,2026-08-29T07:27:17Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v3_linkedin,2026-08-31T13:43:02Z,,,,True
+LD-0054,COMP-0597,Redwood Merchandising,Manufacturing,Europe,2026-04-14T11:31:37Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,2026-04-17T17:09:32Z,2026-05-08T10:43:23Z,2026-05-22T20:25:01Z,,True
+LD-0055,COMP-0302,Foundry Retail Group,Retail & E-Commerce,Europe,2026-06-23T10:01:42Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,2026-07-03T13:51:15Z,2026-07-23T09:52:23Z,2026-08-14T17:31:51Z,,True
+LD-0056,COMP-0341,Kestrel Brands Global,Manufacturing,Europe,2026-08-18T08:59:21Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v1_linkedin,,,,,True
+LD-0057,COMP-0400,Atlas Industries,Logistics & Supply Chain,North America,2026-07-30T12:02:32Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v3_linkedin,,,,,True
+LD-0058,COMP-0334,Pinnacle Merchandising,Consumer Electronics,North America,2026-10-10T10:24:42Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v1_linkedin,2026-10-21T17:20:33Z,,,,True
+LD-0059,COMP-0205,Westbrook CPG Partners,Enterprise Distribution,Europe,2026-09-13T09:47:25Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,,,,,True
+LD-0060,COMP-0246,Solstice Foods Corp,FMCG & CPG,North America,2026-07-16T17:05:10Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,2026-07-29T09:47:34Z,,,,True
+LD-0061,COMP-0608,Harbor Enterprises,FMCG & CPG,North America,2026-09-13T19:08:45Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v1_linkedin,2026-09-20T12:10:15Z,,,,True
+LD-0062,COMP-0612,Evergreen Merchandising,Logistics & Supply Chain,North America,2026-08-07T16:34:44Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,2026-08-20T18:47:06Z,,,,True
+LD-0063,COMP-0382,Horizon CPG Partners,Manufacturing,Europe,2026-06-11T14:09:02Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social, LINKEDIN-CPG-ABM-2026 ,,v3_linkedin,2026-06-13T12:09:59Z,2026-07-02T19:29:35Z,,,True
+LD-0064,COMP-0851,Caliber Beverages,FMCG & CPG,North America,2026-08-15T08:07:28Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,,,,,True
+LD-0065,COMP-0470,Solstice Consumer Goods,FMCG & CPG,Europe,2026-11-23T14:57:07Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v1_linkedin,,,,,True
+LD-0066,COMP-0446,Sequoia Industries,Manufacturing,North America,2026-11-02T15:07:24Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v3_linkedin,2026-11-09T08:08:50Z,,,,True
+LD-0067,COMP-0513,Aurora Merchandising,FMCG & CPG,North America,2026-11-14T18:47:31Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v1_linkedin,,,,,True
+LD-0068,COMP-0600,Apex Distribution,Retail & E-Commerce,Europe,2026-11-13T20:30:48Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v3_linkedin,2026-11-22T10:04:40Z,,,,True
+LD-0069,COMP-0614,Stratos Brands Global,FMCG & CPG,North America,2026-04-25T13:33:39Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,,,,,True
+LD-0070,COMP-0557,Canyon Brands Global,Retail & E-Commerce,Europe,2026-09-11T11:47:05Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,2026-09-22T14:27:44Z,2026-10-06T11:59:38Z,2026-10-16T16:37:06Z,2026-11-20T10:48:11Z,True
+LD-0071,COMP-0808,Nexus Logistics,Manufacturing,Europe,2026-10-04T14:13:50Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v1_linkedin,,,,,True
+LD-0072,COMP-0956,Northstar Commerce,Retail & E-Commerce,Europe,2026-08-17T14:21:48Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v3_linkedin,,,,,True
+LD-0073,COMP-0242,Oakhaven Holdings,Consumer Electronics,North America,2026-05-07T12:34:51Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v2_linkedin,,,,,True
+LD-0074,COMP-0249,Lumen Industries,FMCG & CPG,Europe,2026-05-29T19:19:24Z,Paid Social,LinkedIn,CMP-001,linkedin,paid_social,linkedin_cpg_abm_2026,,v1_linkedin,,,,,True
+LD-0075,COMP-0758,Apex Holdings,Retail & E-Commerce,North America,2026-06-27T19:12:57Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0076,COMP-0773,Pinnacle Manufacturing,Manufacturing,North America,2026-09-18T14:54:08Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social, LINKEDIN-BROAD-EBOOK-2026 ,,v2_linkedin,,,,,True
+LD-0077,COMP-0289,Solstice Foods Corp,Logistics & Supply Chain,North America,2026-06-08T20:53:53Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0078,COMP-0182,Pacific Retail Group,Enterprise Distribution,North America,2026-06-12T17:36:18Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0079,COMP-0860,Nexus CPG Partners,Consumer Electronics,India,2026-08-17T18:24:46Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0080,COMP-0162,Caliber CPG Partners,Retail & E-Commerce,India,2026-11-24T19:01:38Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0081,COMP-0945,Sequoia Enterprises,FMCG & CPG,APAC,2026-08-10T15:08:37Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0082,COMP-0655,Redwood Retail Group,Retail & E-Commerce,India,2026-08-31T07:53:01Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0083,COMP-0204,Oakhaven Foods Corp,FMCG & CPG,LATAM,2026-10-09T18:52:11Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0084,COMP-0972,Redwood Merchandising,Retail & E-Commerce,Europe,2026-09-19T07:40:17Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0085,COMP-0313,Lumen Industries,Retail & E-Commerce,India,2026-05-26T18:25:44Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0086,COMP-0865,Northstar Retail Group,FMCG & CPG,Europe,2026-08-05T13:19:51Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0087,COMP-0196,Cobalt Commerce,Logistics & Supply Chain,North America,2026-06-20T13:24:46Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,2026-06-30T07:07:40Z,,,,True
+LD-0088,COMP-0529,Lumen Beverages,Enterprise Distribution,India,2026-08-02T17:15:49Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0089,COMP-0314,Canyon Merchandising,Logistics & Supply Chain,Europe,2026-05-26T20:07:47Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0090,COMP-0663,Valiant Holdings,Manufacturing,APAC,2026-09-11T09:14:51Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0091,COMP-0330,Atlas Brands Global,Manufacturing,India,2026-07-03T20:22:23Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0092,COMP-0864,Westbrook Beverages,FMCG & CPG,North America,2026-07-21T10:43:14Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,2026-07-25T16:05:44Z,,,,True
+LD-0093,COMP-0986,Monarch Distribution,Consumer Electronics,India,2026-07-30T20:32:46Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0094,COMP-0638,Cobalt Merchandising,FMCG & CPG,Europe,2026-09-09T12:27:44Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0095,COMP-0436,Nexus Enterprises,FMCG & CPG,Europe,2026-06-07T12:23:51Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0096,COMP-0527,Crestline Beverages,Retail & E-Commerce,Europe,2026-05-13T18:36:42Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0097,COMP-0559,Helios Holdings,FMCG & CPG,APAC,2026-08-12T13:56:44Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0098,COMP-0240,Veritas Supply Co,Logistics & Supply Chain,North America,2026-10-24T19:47:09Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0099,COMP-0152,Crestline Holdings,Manufacturing,India,2026-06-16T15:06:32Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0100,COMP-0878,Atlas CPG Partners,Manufacturing,India,2026-07-04T08:09:44Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0101,COMP-0499,Quantum Foods Corp,Consumer Electronics,North America,2026-07-23T17:41:46Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0102,COMP-0232,Veritas Distribution,Manufacturing,LATAM,2026-11-14T10:05:20Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0103,COMP-0565,Caliber Beverages,Logistics & Supply Chain,LATAM,2026-07-31T14:26:56Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0104,COMP-0989,Aurora CPG Partners,Logistics & Supply Chain,North America,2026-05-23T07:56:53Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0105,COMP-0120,Glacier Retail Group,FMCG & CPG,LATAM,2026-08-28T13:43:28Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0106,COMP-0985,Veritas Distribution,Enterprise Distribution,Europe,2026-11-19T19:58:48Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0107,COMP-0135,Harbor Merchandising,Manufacturing,India,2026-05-07T07:36:04Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0108,COMP-0716,Evergreen Brands Global,Manufacturing,North America,2026-11-29T13:46:09Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0109,COMP-0277,Apex Consumer Goods,Retail & E-Commerce,Europe,2026-05-27T16:21:48Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0110,COMP-0231,Canyon CPG Partners,Logistics & Supply Chain,India,2026-08-04T15:33:05Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0111,COMP-0265,Valiant Distribution,FMCG & CPG,APAC,2026-09-28T08:48:58Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0112,COMP-0153,Oakhaven Brands Global,Enterprise Distribution,North America,2026-10-30T19:19:05Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0113,COMP-0415,Northstar Holdings,FMCG & CPG,APAC,2026-09-21T20:33:49Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,,,v3_linkedin,2026-09-23T09:03:21Z,,,,True
+LD-0114,COMP-0633,Quantum Supply Co,Consumer Electronics,LATAM,2026-06-30T20:53:19Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0115,COMP-0284,Summit Commerce,Retail & E-Commerce,India,2026-06-10T08:37:02Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0116,COMP-0149,Summit CPG Partners,FMCG & CPG,Europe,2026-07-10T20:02:26Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0117,COMP-0941,Sequoia Logistics,Manufacturing,India,2026-08-05T14:18:02Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,2026-08-13T08:15:31Z,,,,True
+LD-0118,COMP-0335,Horizon CPG Partners,Enterprise Distribution,North America,2026-08-23T16:05:42Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0119,COMP-0883,Veritas Consumer Goods,FMCG & CPG,Europe,2026-08-10T15:38:07Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0120,COMP-0826,Keystone Brands Global,Logistics & Supply Chain,North America,2026-07-26T17:56:01Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,2026-07-30T14:18:01Z,,,,True
+LD-0121,COMP-0688,Lumen Supply Co,FMCG & CPG,Europe,2026-06-09T20:17:53Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0122,COMP-0836,Kestrel Industries,Consumer Electronics,Europe,2026-05-18T11:11:59Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0123,COMP-0178,Boreal Foods Corp,FMCG & CPG,North America,2026-09-24T16:13:37Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,2026-10-06T07:10:01Z,,,,True
+LD-0124,COMP-0278,Lumen Merchandising,Manufacturing,Europe,2026-10-12T14:02:21Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0125,COMP-0653,Summit Manufacturing,Enterprise Distribution,Europe,2026-06-25T15:43:58Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0126,COMP-0238,Apex Enterprises,FMCG & CPG,APAC,2026-11-24T20:58:54Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,2026-11-30T10:38:44Z,,,,True
+LD-0127,COMP-0582,Summit Merchandising,Enterprise Distribution,India,2026-10-30T13:24:29Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0128,COMP-0192,Lumen Industries,Consumer Electronics,Europe,2026-11-06T14:59:04Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0129,COMP-0297,Kestrel Manufacturing,Consumer Electronics,North America,2026-09-20T12:01:35Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0130,COMP-0609,Atlas Distribution,Consumer Electronics,Europe,2026-10-23T19:38:29Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0131,COMP-0537,Stratos Brands Global,Consumer Electronics,India,2026-09-25T09:22:32Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0132,COMP-0613,Apex Retail Group,FMCG & CPG,APAC,2026-07-05T11:49:28Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0133,COMP-0230,Oakhaven Distribution,FMCG & CPG,APAC,2026-09-21T11:57:18Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0134,COMP-0643,Helios CPG Partners,Retail & E-Commerce,North America,2026-04-15T17:40:45Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0135,COMP-0167,Vanguard Beverages,Retail & E-Commerce,North America,2026-10-20T16:32:46Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0136,COMP-0950,Pacific Foods Corp,Retail & E-Commerce,APAC,2026-05-18T09:20:45Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0137,COMP-0206,Horizon Foods Corp,Manufacturing,APAC,2026-10-19T15:58:16Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0138,COMP-0304,Canyon Retail Group,Consumer Electronics,India,2026-11-05T16:59:46Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0139,COMP-0352,Atlas Enterprises,Consumer Electronics,APAC,2026-11-27T15:44:05Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0140,COMP-0452,Aurora Merchandising,Consumer Electronics,Europe,2026-07-28T07:57:46Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,2026-08-11T07:26:54Z,,,,True
+LD-0141,COMP-0493,Aurora Logistics,FMCG & CPG,APAC,2026-07-08T15:49:40Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0142,COMP-0964,Cobalt Commerce,FMCG & CPG,India,2026-10-11T12:18:45Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0143,COMP-0874,Harbor Distribution,Retail & E-Commerce,North America,2026-09-25T11:13:51Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0144,COMP-0588,Atlas Merchandising,FMCG & CPG,India,2026-09-19T08:34:07Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,2026-09-29T18:24:53Z,,,,True
+LD-0145,COMP-0887,Crestline Beverages,FMCG & CPG,APAC,2026-10-24T16:44:33Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0146,COMP-0753,Pacific Manufacturing,Consumer Electronics,APAC,2026-09-06T17:00:35Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0147,COMP-0762,Pacific Distribution,FMCG & CPG,Europe,2026-06-20T09:19:59Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0148,COMP-0287,Northstar Distribution,Manufacturing,APAC,2026-05-27T09:47:54Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,2026-05-31T11:52:12Z,,,,True
+LD-0149,COMP-0803,Meridian Supply Co,Retail & E-Commerce,APAC,2026-06-30T17:19:24Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0150,COMP-0302,Titan Holdings,FMCG & CPG,Europe,2026-06-11T14:26:57Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0151,COMP-0198,Keystone Brands Global,Retail & E-Commerce,Europe,2026-07-09T17:50:56Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,2026-07-18T20:08:25Z,,,,True
+LD-0152,COMP-0353,Harbor Manufacturing,FMCG & CPG,APAC,2026-08-02T13:58:59Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,2026-08-06T09:17:01Z,,,,True
+LD-0153,COMP-0788,Valiant Merchandising,FMCG & CPG,Europe,2026-05-14T09:15:38Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0154,COMP-0203,Horizon Holdings,Retail & E-Commerce,North America,2026-08-28T08:03:53Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0155,COMP-0815,Foundry Enterprises,Enterprise Distribution,Europe,2026-08-24T09:26:26Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0156,COMP-0198,Pacific Foods Corp,Retail & E-Commerce,India,2026-09-19T13:32:02Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0157,COMP-0566,Valiant Logistics,Enterprise Distribution,India,2026-11-15T14:01:20Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,2026-11-18T16:52:53Z,,,,True
+LD-0158,COMP-0656,Lumen Consumer Goods,FMCG & CPG,Europe,2026-09-08T12:49:27Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,2026-09-12T07:07:00Z,,,,True
+LD-0159,COMP-0625,Northstar Consumer Goods,FMCG & CPG,India,2026-11-16T15:36:51Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0160,COMP-0501,Vanguard CPG Partners,FMCG & CPG,APAC,2026-10-24T10:05:33Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,2026-10-26T13:03:37Z,,,,True
+LD-0161,COMP-0643,Harbor Foods Corp,Retail & E-Commerce,North America,2026-05-20T13:58:33Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,2026-05-24T12:34:23Z,,,,True
+LD-0162,COMP-0681,Apex Supply Co,FMCG & CPG,India,2026-06-15T18:31:50Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0163,COMP-0784,Evergreen Supply Co,FMCG & CPG,Europe,2026-08-11T08:34:02Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,2026-08-21T16:30:28Z,,,,True
+LD-0164,COMP-0460,Northstar Industries,Manufacturing,Europe,2026-06-08T19:33:21Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0165,COMP-0193,Boreal Foods Corp,FMCG & CPG,APAC,2026-04-18T15:03:32Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0166,COMP-0278,Evergreen Holdings,Retail & E-Commerce,North America,2026-11-18T17:30:53Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,2026-11-22T14:09:07Z,,,,True
+LD-0167,COMP-0242,Harbor Industries,Retail & E-Commerce,North America,2026-10-22T15:54:13Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0168,COMP-0332,Caliber Consumer Goods,Manufacturing,North America,2026-10-06T16:16:51Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0169,COMP-0915,Aurora Logistics,Retail & E-Commerce,India,2026-07-12T10:18:32Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0170,COMP-0323,Summit Consumer Goods,Manufacturing,Europe,2026-07-24T18:21:27Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0171,COMP-0908,Summit Supply Co,Logistics & Supply Chain,APAC,2026-10-27T15:53:02Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0172,COMP-0609,Titan Holdings,Retail & E-Commerce,North America,2026-09-20T18:32:03Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0173,COMP-0109,Westbrook Brands Global,FMCG & CPG,Europe,2026-08-20T09:22:50Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0174,COMP-0644,Apex Enterprises,FMCG & CPG,Europe,2026-06-21T16:40:26Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0175,COMP-0257,Nexus Brands Global,Consumer Electronics,India,2026-06-19T13:38:03Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0176,COMP-0481,Monarch Brands Global,Manufacturing,LATAM,2026-11-08T16:24:32Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0177,COMP-0377,Meridian Industries,Retail & E-Commerce,North America,2026-08-25T14:30:13Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0178,COMP-0411,Westbrook Consumer Goods,FMCG & CPG,North America,2026-10-03T09:15:45Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0179,COMP-0769,Lumen Logistics,Manufacturing,APAC,2026-08-01T08:42:43Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0180,COMP-0671,Canyon Commerce,Manufacturing,Europe,2026-08-16T17:36:03Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,2026-08-22T13:49:12Z,,,,True
+LD-0181,COMP-0783,Northstar Supply Co,FMCG & CPG,India,2026-07-25T20:59:15Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v1_linkedin,,,,,True
+LD-0182,COMP-0467,Northstar CPG Partners,Retail & E-Commerce,Europe,2026-08-23T14:41:23Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0183,COMP-0631,Solstice Enterprises,Manufacturing,North America,2026-10-14T13:47:39Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0184,COMP-0140,Quantum Supply Co,Enterprise Distribution,North America,2026-09-04T07:12:05Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0185,COMP-0168,Pacific Foods Corp,Enterprise Distribution,North America,2026-09-14T14:08:50Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0186,COMP-0279,Crestline Foods Corp,Enterprise Distribution,North America,2026-09-19T12:34:39Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0187,COMP-0290,Kestrel Supply Co,Enterprise Distribution,LATAM,2026-07-30T08:23:41Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0188,COMP-0306,Caliber Manufacturing,FMCG & CPG,North America,2026-11-08T14:14:23Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0189,COMP-0376,Foundry Logistics,FMCG & CPG,India,2026-11-24T08:28:36Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0190,COMP-0737,Stratos Logistics,Logistics & Supply Chain,Europe,2026-07-15T12:25:33Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,2026-07-19T08:47:41Z,,,,True
+LD-0191,COMP-0554,Cobalt Distribution,Logistics & Supply Chain,India,2026-11-08T12:08:44Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v1_linkedin,,,,,True
+LD-0192,COMP-0910,Westbrook Foods Corp,Logistics & Supply Chain,North America,2026-05-05T17:06:32Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v2_linkedin,2026-05-09T09:01:50Z,,,,True
+LD-0193,COMP-0871,Stratos Commerce,Retail & E-Commerce,North America,2026-07-02T10:13:44Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v3_linkedin,2026-07-09T08:48:29Z,2026-07-18T17:42:10Z,2026-08-03T09:16:38Z,,True
+LD-0194,COMP-0707,Monarch Supply Co,Retail & E-Commerce,India,2026-09-13T08:15:03Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v3_linkedin,,,,,True
+LD-0195,COMP-0781,Crestline Manufacturing,Retail & E-Commerce,India,2026-07-05T19:26:52Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v1_linkedin,2026-07-15T14:35:25Z,2026-07-24T13:27:00Z,2026-08-12T12:29:40Z,2026-09-12T12:26:23Z,True
+LD-0196,COMP-0189,Meridian Enterprises,FMCG & CPG,North America,2026-09-25T15:05:01Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v3_linkedin,2026-09-28T14:02:32Z,2026-10-10T07:24:38Z,2026-10-23T20:33:33Z,,True
+LD-0197,COMP-0909,Helios Commerce,Manufacturing,North America,2026-09-26T19:25:57Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v3_linkedin,,,,,True
+LD-0198,COMP-0487,Boreal Manufacturing,Consumer Electronics,Europe,2026-07-25T12:35:56Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v2_linkedin,2026-07-31T18:03:06Z,,,,True
+LD-0199,COMP-0687,Kestrel Holdings,Retail & E-Commerce,APAC,2026-11-10T14:06:05Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v1_linkedin,,,,,True
+LD-0200,COMP-0428,Boreal Retail Group,Retail & E-Commerce,Europe,2026-09-11T13:52:05Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v1_linkedin,2026-09-12T15:30:50Z,,,,True
+LD-0201,COMP-0980,Harbor CPG Partners,Logistics & Supply Chain,LATAM,2026-09-12T14:02:15Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v3_linkedin,2026-09-21T17:09:27Z,2026-10-07T11:39:21Z,2026-10-17T18:14:39Z,2026-11-25T12:39:00Z,True
+LD-0202,COMP-0670,Boreal Supply Co,Manufacturing,APAC,2026-05-11T16:23:57Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v1_linkedin,,,,,True
+LD-0203,COMP-0995,Kestrel Enterprises,Enterprise Distribution,Europe,2026-11-11T16:51:27Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v1_linkedin,2026-11-25T20:40:25Z,,,,True
+LD-0204,COMP-0935,Canyon Enterprises,Retail & E-Commerce,North America,2026-10-04T16:56:58Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v3_linkedin,2026-10-08T17:07:37Z,2026-10-28T12:37:16Z,2026-11-10T08:00:07Z,,True
+LD-0205,COMP-0867,Canyon Holdings,Manufacturing,India,2026-09-13T10:49:17Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v2_linkedin,2026-09-25T19:47:00Z,,,,True
+LD-0206,COMP-0581,Boreal Consumer Goods,Enterprise Distribution,North America,2026-11-01T19:21:10Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v3_linkedin,2026-11-02T16:11:11Z,2026-11-09T10:55:11Z,,,True
+LD-0207,COMP-0532,Pinnacle Retail Group,FMCG & CPG,LATAM,2026-08-01T08:23:50Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v3_linkedin,,,,,True
+LD-0208,COMP-0588,Canyon Beverages,FMCG & CPG,India,2026-09-20T15:07:35Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v3_linkedin,2026-09-30T16:34:38Z,2026-10-05T15:31:15Z,,,True
+LD-0209,COMP-0350,Pacific CPG Partners,Retail & E-Commerce,Europe,2026-10-14T13:46:04Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v3_linkedin,2026-10-22T10:53:12Z,2026-11-12T09:24:48Z,,,True
+LD-0210,COMP-0917,Pinnacle Merchandising,Retail & E-Commerce,Europe,2026-09-14T14:28:53Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v2_linkedin,2026-09-19T09:02:08Z,,,,True
+LD-0211,COMP-0370,Nexus CPG Partners,FMCG & CPG,LATAM,2026-09-19T08:57:21Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v1_linkedin,2026-09-25T07:39:22Z,2026-10-14T16:03:36Z,2026-10-18T14:36:50Z,2026-11-29T10:56:35Z,True
+LD-0212,COMP-0257,Crestline Logistics,FMCG & CPG,India,2026-10-08T20:43:59Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v2_linkedin,2026-10-22T09:24:25Z,,,,True
+LD-0213,COMP-0622,Keystone Brands Global,FMCG & CPG,Europe,2026-09-29T11:06:52Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v1_linkedin,,,,,True
+LD-0214,COMP-0644,Sequoia Distribution,Consumer Electronics,India,2026-10-12T12:01:00Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v2_linkedin,,,,,True
+LD-0215,COMP-0947,Westbrook Holdings,Consumer Electronics,North America,2026-08-25T16:44:11Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v3_linkedin,2026-08-27T12:20:09Z,2026-09-07T09:43:13Z,,,True
+LD-0216,COMP-0621,Foundry Consumer Goods,FMCG & CPG,North America,2026-07-13T12:21:08Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v1_linkedin,2026-07-25T16:14:00Z,2026-07-31T11:43:46Z,2026-08-08T12:03:13Z,2026-09-03T19:44:09Z,True
+LD-0217,COMP-0908,Lumen CPG Partners,FMCG & CPG,North America,2026-05-26T18:39:33Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v2_linkedin,2026-06-03T07:57:32Z,2026-06-12T16:15:19Z,2026-06-30T19:17:26Z,2026-08-10T18:22:49Z,True
+LD-0218,COMP-0552,Glacier Beverages,Consumer Electronics,APAC,2026-06-06T08:42:01Z,Paid Social,LinkedIn,CMP-003,linkedin,paid_social,linkedin_retarget_demo,,v2_linkedin,,,,,True
+LD-0219,COMP-0629,Lumen Manufacturing,Retail & E-Commerce,LATAM,2026-06-03T08:37:42Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,retail_saas,v3_search,2026-06-04T16:07:09Z,,,,True
+LD-0220,COMP-0239,Redwood CPG Partners,Consumer Electronics,India,2026-06-18T14:44:17Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,consumer_saas,v2_search,2026-06-28T19:02:10Z,,,,True
+LD-0221,COMP-0507,Veritas Brands Global,Logistics & Supply Chain,India,2026-07-28T11:55:02Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,logistics_saas,v2_search,,,,,True
+LD-0222,COMP-0290,Harbor Manufacturing,FMCG & CPG,North America,2026-08-25T19:39:14Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v3_search,2026-08-26T18:42:25Z,,,,True
+LD-0223,COMP-0174,Crestline Logistics,FMCG & CPG,Europe,2026-10-23T09:45:38Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v3_search,,,,,True
+LD-0224,COMP-0574,Glacier Consumer Goods,Manufacturing,India,2026-10-06T15:08:46Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,manufacturing_saas,v3_search,,,,,True
+LD-0225,COMP-0727,Sequoia Holdings,Logistics & Supply Chain,Europe,2026-10-12T18:48:12Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,logistics_saas,v3_search,2026-10-15T18:26:07Z,,,,True
+LD-0226,COMP-0209,Northstar Logistics,Consumer Electronics,North America,2026-08-23T08:56:56Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,consumer_saas,v1_search,2026-08-24T16:45:52Z,2026-09-12T18:04:32Z,2026-09-22T17:30:20Z,2026-11-03T11:18:24Z,True
+LD-0227,COMP-0178,Summit Consumer Goods,FMCG & CPG,North America,2026-09-22T12:45:30Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v2_search,2026-09-27T14:21:28Z,2026-10-07T12:04:50Z,2026-10-26T11:28:37Z,,True
+LD-0228,COMP-0931,Apex Industries,Manufacturing,Europe,2026-06-15T07:51:59Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,manufacturing_saas,v2_search,2026-06-23T10:43:13Z,2026-07-04T12:33:10Z,2026-07-15T20:17:01Z,,True
+LD-0229,COMP-0306,Summit Industries,Retail & E-Commerce,North America,2026-11-21T20:00:35Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,retail_saas,v3_search,,,,,True
+LD-0230,COMP-0127,Vanguard Merchandising,Manufacturing,North America,2026-11-04T17:18:39Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,manufacturing_saas,v3_search,2026-11-17T18:32:33Z,,,,True
+LD-0231,COMP-0581,Stratos Supply Co,FMCG & CPG,Europe,2026-06-05T13:44:24Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v1_search,2026-06-18T13:06:57Z,,,,True
+LD-0232,COMP-0838,Aurora Manufacturing,FMCG & CPG,North America,2026-09-03T09:06:51Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v2_search,2026-09-07T12:43:05Z,2026-09-13T08:32:02Z,2026-09-17T12:28:25Z,,True
+LD-0233,COMP-0344,Lumen Brands Global,Retail & E-Commerce,North America,2026-09-28T15:22:10Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,retail_saas,v2_search,,,,,True
+LD-0234,COMP-0107,Atlas Manufacturing,Enterprise Distribution,LATAM,2026-05-07T09:26:06Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,enterprise_saas,v3_search,2026-05-08T18:35:58Z,,,,True
+LD-0235,COMP-0360,Titan Merchandising,Logistics & Supply Chain,APAC,2026-10-23T16:44:04Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,logistics_saas,v3_search,2026-11-06T09:56:51Z,2026-11-15T19:38:24Z,,,True
+LD-0236,COMP-0717,Keystone Foods Corp,Enterprise Distribution,North America,2026-08-12T09:17:09Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,enterprise_saas,v2_search,2026-08-18T10:13:08Z,2026-08-24T11:20:57Z,,,True
+LD-0237,COMP-0406,Stratos Retail Group,Retail & E-Commerce,North America,2026-06-13T07:50:09Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,retail_saas,v3_search,,,,,True
+LD-0238,COMP-0470,Caliber Consumer Goods,FMCG & CPG,North America,2026-11-24T15:08:33Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v2_search,,,,,True
+LD-0239,COMP-0476,Harbor Retail Group,FMCG & CPG,North America,2026-06-17T08:50:27Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v3_search,2026-06-26T14:38:20Z,2026-07-13T13:34:21Z,2026-08-05T14:47:54Z,,True
+LD-0240,COMP-0213,Crestline Enterprises,Consumer Electronics,APAC,2026-05-16T19:05:17Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,consumer_saas,v2_search,,,,,True
+LD-0241,COMP-0615,Meridian Beverages,FMCG & CPG,APAC,2026-11-23T10:02:45Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v3_search,,,,,True
+LD-0242,COMP-0957,Cobalt Enterprises,Manufacturing,India,2026-10-16T11:36:26Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,manufacturing_saas,v2_search,,,,,True
+LD-0243,COMP-0418,Oakhaven Industries,Consumer Electronics,Europe,2026-11-14T19:58:02Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,consumer_saas,v1_search,,,,,True
+LD-0244,COMP-0387,Summit Manufacturing,FMCG & CPG,Europe,2026-09-22T20:31:14Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v1_search,2026-09-23T14:55:10Z,,,,True
+LD-0245,COMP-0660,Crestline Foods Corp,FMCG & CPG,North America,2026-07-03T19:54:59Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v2_search,2026-07-06T16:59:44Z,2026-07-27T11:40:19Z,2026-08-20T15:33:01Z,,True
+LD-0246,COMP-0749,Glacier CPG Partners,Logistics & Supply Chain,APAC,2026-07-10T14:54:53Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,logistics_saas,v1_search,,,,,True
+LD-0247,COMP-0626,Solstice Manufacturing,Manufacturing,APAC,2026-09-16T20:46:52Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,manufacturing_saas,v1_search,2026-09-19T18:38:35Z,2026-09-24T12:38:45Z,,,True
+LD-0248,COMP-0376,Canyon Holdings,FMCG & CPG,North America,2026-07-06T10:22:14Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v2_search,2026-07-16T09:45:04Z,2026-07-26T10:40:52Z,2026-08-10T10:14:51Z,,True
+LD-0249,COMP-0115,Monarch Beverages,Retail & E-Commerce,Europe,2026-05-04T16:13:19Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,retail_saas,v3_search,2026-05-18T14:14:30Z,2026-05-21T14:04:20Z,2026-06-11T12:39:01Z,,True
+LD-0250,COMP-0710,Valiant Enterprises,Retail & E-Commerce,North America,2026-06-18T08:42:52Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,retail_saas,v1_search,2026-06-23T10:39:52Z,2026-07-12T16:31:43Z,2026-07-28T09:51:07Z,2026-09-11T11:34:43Z,True
+LD-0251,COMP-0546,Pacific Supply Co,FMCG & CPG,North America,2026-04-20T20:08:15Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v1_search,2026-04-21T08:32:19Z,2026-04-24T08:58:35Z,2026-05-16T19:46:12Z,,True
+LD-0252,COMP-0916,Oakhaven Retail Group,Manufacturing,North America,2026-10-26T19:41:24Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,manufacturing_saas,v2_search,,,,,True
+LD-0253,COMP-0974,Caliber Retail Group,Consumer Electronics,LATAM,2026-11-15T12:14:12Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,consumer_saas,v2_search,2026-11-25T10:36:43Z,,,,True
+LD-0254,COMP-0138,Atlas Commerce,FMCG & CPG,LATAM,2026-10-19T07:27:00Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v2_search,2026-10-31T09:39:07Z,2026-11-04T10:46:09Z,2026-11-25T11:25:05Z,,True
+LD-0255,COMP-0653,Veritas Supply Co,Retail & E-Commerce,Europe,2026-08-04T18:23:05Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,retail_saas,v3_search,2026-08-14T08:24:58Z,2026-08-28T14:14:30Z,,,True
+LD-0256,COMP-0425,Evergreen Consumer Goods,Enterprise Distribution,North America,2026-08-22T08:51:43Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,enterprise_saas,v1_search,,,,,True
+LD-0257,COMP-0377,Veritas Consumer Goods,Retail & E-Commerce,India,2026-05-07T10:18:07Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,retail_saas,v2_search,2026-05-17T08:01:15Z,2026-06-03T16:12:42Z,2026-06-07T07:15:27Z,2026-08-12T18:02:57Z,True
+LD-0258,COMP-0750,Redwood Foods Corp,Enterprise Distribution,APAC,2026-07-05T19:33:38Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,enterprise_saas,v1_search,,,,,True
+LD-0259,COMP-0416,Pacific Supply Co,Retail & E-Commerce,APAC,2026-10-04T18:42:22Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,retail_saas,v2_search,,,,,True
+LD-0260,COMP-0621,Solstice Merchandising,Logistics & Supply Chain,LATAM,2026-05-04T20:33:07Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,logistics_saas,v2_search,,,,,True
+LD-0261,COMP-0336,Kestrel Consumer Goods,FMCG & CPG,North America,2026-04-12T20:07:06Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v1_search,2026-04-20T13:55:08Z,,,,True
+LD-0262,COMP-0882,Quantum Supply Co,Manufacturing,LATAM,2026-07-22T11:29:36Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,manufacturing_saas,v1_search,2026-08-02T10:12:07Z,2026-08-09T08:14:34Z,,,True
+LD-0263,COMP-0360,Horizon Commerce,Manufacturing,India,2026-05-10T15:16:44Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,manufacturing_saas,v3_search,2026-05-17T09:55:52Z,2026-05-30T09:05:26Z,2026-06-15T18:43:14Z,2026-08-02T11:00:48Z,True
+LD-0264,COMP-0946,Westbrook Industries,FMCG & CPG,India,2026-07-30T15:30:10Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v1_search,2026-08-02T11:28:00Z,2026-08-12T18:26:29Z,2026-08-24T19:36:21Z,,True
+LD-0265,COMP-0580,Apex CPG Partners,Retail & E-Commerce,North America,2026-10-04T14:39:15Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,retail_saas,v3_search,,,,,True
+LD-0266,COMP-0894,Lumen Distribution,Consumer Electronics,North America,2026-08-26T12:09:44Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,consumer_saas,v3_search,2026-09-06T10:00:10Z,2026-09-23T13:32:37Z,2026-10-04T17:31:18Z,2026-11-24T09:35:55Z,True
+LD-0267,COMP-0871,Nexus Commerce,Retail & E-Commerce,Europe,2026-05-11T07:16:54Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,retail_saas,v3_search,,,,,True
+LD-0268,COMP-0213,Titan Logistics,FMCG & CPG,LATAM,2026-05-17T11:59:43Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v3_search,2026-05-21T11:13:19Z,2026-05-31T16:02:02Z,2026-06-06T11:54:54Z,2026-07-13T13:36:55Z,True
+LD-0269,COMP-0755,Crestline Industries,Consumer Electronics,LATAM,2026-10-14T11:04:10Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,consumer_saas,v2_search,,,,,True
+LD-0270,COMP-0572,Northstar Logistics,FMCG & CPG,Europe,2026-10-02T20:48:07Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v3_search,,,,,True
+LD-0271,COMP-0306,Summit Merchandising,FMCG & CPG,North America,2026-10-15T12:38:25Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v1_search,,,,,True
+LD-0272,COMP-0348,Cobalt Consumer Goods,FMCG & CPG,APAC,2026-07-15T12:02:13Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v3_search,2026-07-21T17:45:48Z,2026-08-03T17:38:24Z,2026-08-12T20:44:13Z,,True
+LD-0273,COMP-0917,Northstar Consumer Goods,FMCG & CPG,APAC,2026-10-06T18:09:28Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v1_search,2026-10-07T20:12:04Z,,,,True
+LD-0274,COMP-0327,Stratos Enterprises,Logistics & Supply Chain,India,2026-08-16T15:03:58Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,logistics_saas,v2_search,,,,,True
+LD-0275,COMP-0152,Lumen Commerce,Enterprise Distribution,India,2026-10-08T10:17:03Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,enterprise_saas,v3_search,,,,,True
+LD-0276,COMP-0700,Pinnacle Distribution,Enterprise Distribution,APAC,2026-11-17T19:38:46Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,enterprise_saas,v3_search,2026-11-26T20:42:57Z,,,,True
+LD-0277,COMP-0920,Pacific Foods Corp,Manufacturing,North America,2026-04-08T16:01:49Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,manufacturing_saas,v1_search,,,,,True
+LD-0278,COMP-0408,Solstice CPG Partners,Manufacturing,India,2026-08-24T13:06:59Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,manufacturing_saas,v2_search,2026-08-29T12:29:17Z,2026-09-05T16:46:40Z,2026-09-22T10:28:39Z,,True
+LD-0279,COMP-0825,Valiant Commerce,FMCG & CPG,APAC,2026-04-23T18:37:35Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v1_search,,,,,True
+LD-0280,COMP-0114,Quantum Foods Corp,Consumer Electronics,India,2026-08-30T12:01:38Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,consumer_saas,v3_search,,,,,True
+LD-0281,COMP-0255,Canyon Beverages,Logistics & Supply Chain,APAC,2026-08-20T14:05:45Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,logistics_saas,v1_search,,,,,True
+LD-0282,COMP-0957,Evergreen Brands Global,Enterprise Distribution,Europe,2026-08-08T18:27:37Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,enterprise_saas,v2_search,,,,,True
+LD-0283,COMP-0136,Horizon Supply Co,Enterprise Distribution,APAC,2026-10-19T12:44:42Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,enterprise_saas,v3_search,2026-10-31T19:58:43Z,,,,True
+LD-0284,COMP-0167,Horizon Enterprises,Enterprise Distribution,North America,2026-11-06T16:41:41Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,enterprise_saas,v3_search,2026-11-15T15:24:48Z,2026-11-24T14:44:05Z,,,True
+LD-0285,COMP-0740,Nexus Industries,Logistics & Supply Chain,India,2026-10-01T20:46:56Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,logistics_saas,v1_search,2026-10-04T18:41:51Z,2026-10-10T10:33:56Z,2026-10-29T14:21:27Z,,True
+LD-0286,COMP-0282,Apex Merchandising,Enterprise Distribution,India,2026-07-09T10:12:51Z,Paid Search,Search,CMP-004,google,,sem_sfa_retail_exec,enterprise_saas,v2_search,2026-07-12T13:41:05Z,,,,True
+LD-0287,COMP-0877,Titan CPG Partners,FMCG & CPG,North America,2026-08-09T10:56:37Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v1_search,,,,,True
+LD-0288,COMP-0648,Westbrook CPG Partners,Retail & E-Commerce,APAC,2026-07-09T19:44:57Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,retail_saas,v2_search,2026-07-20T12:44:02Z,2026-08-05T18:48:42Z,,,True
+LD-0289,COMP-0594,Harbor Supply Co,FMCG & CPG,APAC,2026-05-16T17:44:40Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v2_search,,,,,True
+LD-0290,COMP-0906,Pinnacle Foods Corp,Logistics & Supply Chain,LATAM,2026-10-13T10:45:35Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,logistics_saas,v3_search,2026-10-21T15:17:30Z,2026-11-08T07:00:10Z,2026-11-17T13:39:20Z,,True
+LD-0291,COMP-0411,Valiant Distribution,Manufacturing,North America,2026-07-17T10:58:03Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,manufacturing_saas,v3_search,,,,,True
+LD-0292,COMP-0147,Lumen Manufacturing,FMCG & CPG,India,2026-09-24T07:38:04Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v1_search,2026-09-29T15:42:10Z,,,,True
+LD-0293,COMP-0572,Lumen Distribution,FMCG & CPG,Europe,2026-07-13T08:22:07Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v1_search,2026-07-24T12:03:48Z,2026-08-02T17:01:30Z,2026-08-16T18:27:06Z,,True
+LD-0294,COMP-0564,Glacier Holdings,Manufacturing,India,2026-10-14T20:01:39Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,manufacturing_saas,v2_search,2026-10-17T15:26:29Z,2026-10-30T18:36:26Z,,,True
+LD-0295,COMP-0904,Meridian Manufacturing,Retail & E-Commerce,North America,2026-09-30T20:38:21Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,retail_saas,v3_search,2026-10-04T19:17:15Z,2026-10-19T13:53:50Z,,,True
+LD-0296,COMP-0848,Stratos Commerce,Logistics & Supply Chain,India,2026-08-17T16:10:35Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,logistics_saas,v2_search,2026-08-23T15:10:08Z,,,,True
+LD-0297,COMP-0787,Oakhaven Retail Group,Consumer Electronics,Europe,2026-09-28T07:18:15Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,consumer_saas,v3_search,,,,,True
+LD-0298,COMP-0947,Northstar Consumer Goods,Retail & E-Commerce,North America,2026-11-07T10:21:14Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,retail_saas,v1_search,2026-11-08T19:26:31Z,,,,True
+LD-0299,COMP-0122,Sequoia Distribution,Enterprise Distribution,North America,2026-08-25T13:56:02Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,enterprise_saas,v3_search,,,,,True
+LD-0300,COMP-0624,Caliber Merchandising,Retail & E-Commerce,North America,2026-09-27T11:14:43Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,retail_saas,v1_search,,,,,True
+LD-0301,COMP-0591,Nexus CPG Partners,FMCG & CPG,North America,2026-04-18T12:18:57Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,fmcg_saas,v1_search,,,,,True
+LD-0302,COMP-0105,Meridian Merchandising,Retail & E-Commerce,Europe,2026-04-19T12:07:28Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,retail_saas,v2_search,2026-04-29T12:15:45Z,2026-05-18T15:19:39Z,2026-06-02T19:48:49Z,,True
+LD-0303,COMP-0292,Valiant Commerce,Enterprise Distribution,North America,2026-10-04T09:33:23Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,enterprise_saas,v1_search,2026-10-12T13:06:52Z,,,,True
+LD-0304,COMP-0812,Vanguard Logistics,FMCG & CPG,Europe,2026-05-16T17:32:41Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,fmcg_saas,v1_search,2026-05-27T11:57:25Z,2026-06-07T17:06:46Z,2026-06-30T12:19:52Z,,True
+LD-0305,COMP-0606,Stratos Supply Co,Manufacturing,North America,2026-04-15T15:46:27Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,manufacturing_saas,v2_search,2026-04-18T16:21:15Z,2026-04-25T07:05:40Z,2026-05-18T19:28:44Z,,True
+LD-0306,COMP-0613,Glacier Industries,FMCG & CPG,Europe,2026-11-14T18:21:18Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,fmcg_saas,v3_search,2026-11-24T18:19:22Z,,,,True
+LD-0307,COMP-0802,Solstice Foods Corp,Retail & E-Commerce,LATAM,2026-04-24T20:16:12Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,retail_saas,v3_search,2026-05-06T14:06:50Z,2026-05-23T16:46:57Z,2026-06-10T16:43:42Z,,True
+LD-0308,COMP-0941,Valiant Beverages,Logistics & Supply Chain,North America,2026-06-24T08:18:59Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,logistics_saas,v1_search,2026-06-26T14:25:48Z,,,,True
+LD-0309,COMP-0854,Titan Retail Group,Enterprise Distribution,India,2026-04-21T12:27:23Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,enterprise_saas,v3_search,,,,,True
+LD-0310,COMP-0651,Boreal Holdings,Enterprise Distribution,North America,2026-06-08T15:47:48Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,enterprise_saas,v2_search,2026-06-09T19:36:14Z,2026-06-12T17:20:30Z,2026-06-17T17:01:05Z,,True
+LD-0311,COMP-0128,Aurora Distribution,FMCG & CPG,North America,2026-08-24T15:19:34Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,fmcg_saas,v3_search,2026-08-29T17:08:05Z,,,,True
+LD-0312,COMP-0574,Sequoia Foods Corp,FMCG & CPG,LATAM,2026-09-02T18:08:57Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,fmcg_saas,v1_search,2026-09-12T09:06:22Z,2026-09-23T11:37:54Z,2026-09-28T09:46:06Z,,True
+LD-0313,COMP-0237,Northstar Consumer Goods,FMCG & CPG,LATAM,2026-09-04T07:17:52Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,fmcg_saas,v2_search,2026-09-07T20:25:35Z,,,,True
+LD-0314,COMP-0942,Evergreen Beverages,Retail & E-Commerce,APAC,2026-08-29T19:53:54Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,retail_saas,v1_search,2026-09-06T08:45:40Z,,,,True
+LD-0315,COMP-0863,Vanguard Manufacturing,FMCG & CPG,APAC,2026-09-26T18:39:02Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,fmcg_saas,v1_search,2026-10-09T13:41:27Z,,,,True
+LD-0316,COMP-0375,Helios CPG Partners,FMCG & CPG,APAC,2026-05-05T13:14:52Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,fmcg_saas,v2_search,,,,,True
+LD-0317,COMP-0701,Pinnacle Beverages,Manufacturing,Europe,2026-06-13T18:54:34Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,manufacturing_saas,v1_search,2026-06-25T16:08:49Z,,,,True
+LD-0318,COMP-0450,Glacier Distribution,Logistics & Supply Chain,APAC,2026-05-17T20:18:36Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,logistics_saas,v2_search,,,,,True
+LD-0319,COMP-0840,Monarch Consumer Goods,FMCG & CPG,India,2026-11-17T18:13:51Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,fmcg_saas,v1_search,,,,,True
+LD-0320,COMP-0343,Meridian CPG Partners,FMCG & CPG,North America,2026-05-18T11:02:30Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,fmcg_saas,v2_search,2026-05-29T13:49:10Z,,,,True
+LD-0321,COMP-0895,Pacific Brands Global,Retail & E-Commerce,India,2026-11-27T14:17:15Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,retail_saas,v3_search,2026-11-28T11:48:07Z,,,,True
+LD-0322,COMP-0188,Canyon Enterprises,FMCG & CPG,APAC,2026-09-24T18:00:31Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,fmcg_saas,v2_search,,,,,True
+LD-0323,COMP-0626,Oakhaven Distribution,FMCG & CPG,North America,2026-04-11T20:50:20Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,fmcg_saas,v1_search,,,,,True
+LD-0324,COMP-0670,Vanguard Retail Group,Retail & E-Commerce,North America,2026-09-22T11:48:45Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,retail_saas,v2_search,,,,,True
+LD-0325,COMP-0402,Veritas Supply Co,Retail & E-Commerce,North America,2026-08-26T16:37:10Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,retail_saas,v3_search,2026-08-28T18:31:25Z,2026-09-15T15:31:15Z,2026-09-28T20:09:33Z,,True
+LD-0326,COMP-0111,Canyon Industries,Retail & E-Commerce,Europe,2026-05-20T12:33:50Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,retail_saas,v2_search,2026-05-31T18:36:41Z,,,,True
+LD-0327,COMP-0963,Veritas Beverages,Logistics & Supply Chain,India,2026-11-27T13:49:46Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,logistics_saas,v3_search,,,,,True
+LD-0328,COMP-0765,Lumen Supply Co,Consumer Electronics,Europe,2026-10-22T08:21:21Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,consumer_saas,v2_search,2026-11-03T15:35:35Z,,,,True
+LD-0329,COMP-0498,Cobalt Manufacturing,FMCG & CPG,North America,2026-10-19T19:11:32Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,fmcg_saas,v1_search,2026-10-21T16:27:08Z,2026-11-01T13:53:24Z,,,True
+LD-0330,COMP-0544,Glacier Manufacturing,FMCG & CPG,APAC,2026-10-25T15:27:23Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,fmcg_saas,v3_search,2026-11-07T10:02:17Z,,,,True
+LD-0331,COMP-0732,Harbor Foods Corp,FMCG & CPG,LATAM,2026-08-19T15:22:08Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,fmcg_saas,v3_search,2026-08-21T07:30:21Z,,,,True
+LD-0332,COMP-0337,Aurora Manufacturing,Enterprise Distribution,APAC,2026-07-03T14:27:09Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,enterprise_saas,v1_search,,,,,True
+LD-0333,COMP-0795,Stratos Supply Co,Manufacturing,North America,2026-11-26T07:48:51Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,manufacturing_saas,v3_search,,,,,True
+LD-0334,COMP-0713,Northstar Industries,FMCG & CPG,North America,2026-07-09T16:47:21Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,fmcg_saas,v1_search,,,,,True
+LD-0335,COMP-0987,Atlas Industries,Retail & E-Commerce,Europe,2026-08-08T14:55:34Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,retail_saas,v2_search,,,,,True
+LD-0336,COMP-0896,Pacific Commerce,FMCG & CPG,LATAM,2026-06-29T16:09:25Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,fmcg_saas,v3_search,,,,,True
+LD-0337,COMP-0444,Monarch Brands Global,Logistics & Supply Chain,Europe,2026-09-11T12:28:10Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,logistics_saas,v3_search,2026-09-18T12:42:05Z,,,,True
+LD-0338,COMP-0105,Atlas Logistics,Retail & E-Commerce,Europe,2026-11-19T08:53:47Z,Paid Search,Search,CMP-005,google,cpc,sem_eb2b_competitor,retail_saas,v3_search,,,,,True
+LD-0339,COMP-0911,Boreal Industries,Manufacturing,Europe,2026-07-19T13:34:27Z,Paid Search,Search,CMP-006,bing,cpc,bing_generic_sfa,manufacturing_saas,v3_search,,,,,True
+LD-0340,COMP-0222,Stratos Retail Group,Retail & E-Commerce,Europe,2026-08-03T20:42:56Z,Paid Search,Search,CMP-006,bing,cpc,bing_generic_sfa,retail_saas,v1_search,,,,,True
+LD-0341,COMP-0256,Veritas Merchandising,Retail & E-Commerce,LATAM,2026-07-19T10:57:51Z,Paid Search,Search,CMP-006,bing,cpc,bing_generic_sfa,retail_saas,v2_search,2026-07-21T13:47:19Z,,,,True
+LD-0342,COMP-0388,Valiant Supply Co,Consumer Electronics,India,2026-07-15T10:05:49Z,Paid Search,Search,CMP-006,bing,cpc,bing_generic_sfa,consumer_saas,v2_search,,,,,True
+LD-0343,COMP-0585,Veritas CPG Partners,Logistics & Supply Chain,North America,2026-10-13T14:35:20Z,Paid Search,Search,CMP-006,bing,cpc,bing_generic_sfa,logistics_saas,v2_search,,,,,True
+LD-0344,COMP-0362,Northstar Beverages,Retail & E-Commerce,Europe,2026-08-16T10:57:40Z,Paid Search,Search,CMP-006,bing,cpc,bing_generic_sfa,retail_saas,v2_search,2026-08-22T18:00:10Z,,,,True
+LD-0345,COMP-0495,Veritas Retail Group,Manufacturing,Europe,2026-08-26T19:31:29Z,Paid Search,Search,CMP-006,bing,cpc,bing_generic_sfa,manufacturing_saas,v2_search,,,,,True
+LD-0346,COMP-0235,Lumen Beverages,Logistics & Supply Chain,India,2026-06-29T12:54:25Z,Paid Search,Search,CMP-006,bing,cpc,bing_generic_sfa,logistics_saas,v2_search,,,,,True
+LD-0347,COMP-0270,Kestrel Merchandising,Manufacturing,Europe,2026-10-23T19:53:34Z,Paid Search,Search,CMP-006,bing,cpc,bing_generic_sfa,manufacturing_saas,v3_search,2026-11-03T18:00:41Z,,,,True
+LD-0348,COMP-0896,Crestline Industries,FMCG & CPG,North America,2026-08-20T13:42:28Z,Paid Search,Search,CMP-006,bing,cpc,bing_generic_sfa,fmcg_saas,v1_search,,,,,True
+LD-0349,COMP-0722,Titan Supply Co,Retail & E-Commerce,North America,2026-05-18T07:49:39Z,Paid Search,Search,CMP-006,bing,cpc,bing_generic_sfa,retail_saas,v1_search,,,,,True
+LD-0350,COMP-0572,Harbor Retail Group,Retail & E-Commerce,North America,2026-10-09T09:01:54Z,Paid Search,Search,CMP-006,bing,cpc,bing_generic_sfa,retail_saas,v3_search,,,,,True
+LD-0351,COMP-0515,Monarch Manufacturing,Retail & E-Commerce,North America,2026-07-21T09:10:25Z,Paid Search,Search,CMP-006,bing,cpc,bing_generic_sfa,retail_saas,v3_search,,,,,True
+LD-0352,COMP-0782,Lumen Enterprises,FMCG & CPG,North America,2026-06-06T08:53:41Z,Paid Search,Search,CMP-006,bing,cpc,bing_generic_sfa,fmcg_saas,v2_search,,,,,True
+LD-0353,COMP-0382,Aurora Enterprises,Retail & E-Commerce,Europe,2026-06-01T15:15:16Z,Paid Search,Search,CMP-006,bing,cpc,bing_generic_sfa,retail_saas,v1_search,2026-06-10T16:52:00Z,,,,True
+LD-0354,COMP-0800,Stratos Beverages,Manufacturing,North America,2026-10-03T12:50:32Z,Paid Search,Search,CMP-006,bing,cpc,bing_generic_sfa,manufacturing_saas,v3_search,,,,,True
+LD-0355,COMP-0993,Sequoia Logistics,Retail & E-Commerce,LATAM,2026-08-03T10:40:42Z,Paid Search,Search,CMP-006,bing,cpc,bing_generic_sfa,retail_saas,v3_search,2026-08-05T18:39:05Z,,,,True
+LD-0356,COMP-0638,Atlas Consumer Goods,Logistics & Supply Chain,North America,2026-09-12T20:19:11Z,Paid Search,Search,CMP-006,bing,cpc,bing_generic_sfa,logistics_saas,v2_search,,,,,True
+LD-0357,COMP-0378,Harbor CPG Partners,FMCG & CPG,LATAM,2026-07-24T17:25:16Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,2026-07-31T07:07:10Z,2026-08-18T14:23:09Z,,,True
+LD-0358,COMP-0408,Foundry Beverages,Consumer Electronics,APAC,2026-10-25T18:22:32Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,2026-11-05T15:08:56Z,,,,True
+LD-0359,COMP-0727,Horizon Merchandising,Retail & E-Commerce,LATAM,2026-07-23T15:41:12Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v3_seo,2026-07-29T20:19:42Z,2026-08-05T20:31:24Z,2026-08-28T19:11:45Z,2026-10-29T18:27:32Z,True
+LD-0360,COMP-0988,Glacier Holdings,Consumer Electronics,Europe,2026-08-27T09:29:02Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v1_seo,,,,,True
+LD-0361,COMP-0933,Nexus CPG Partners,FMCG & CPG,North America,2026-07-06T19:50:31Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v1_seo,,,,,True
+LD-0362,COMP-0576,Crestline Distribution,Retail & E-Commerce,North America,2026-08-25T09:04:48Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,,,,,True
+LD-0363,COMP-0806,Cobalt Industries,FMCG & CPG,India,2026-06-14T09:41:35Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,,,,,True
+LD-0364,COMP-0919,Kestrel Commerce,Retail & E-Commerce,APAC,2026-08-02T13:21:28Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v3_seo,2026-08-14T17:40:55Z,,,,True
+LD-0365,COMP-0743,Meridian Logistics,FMCG & CPG,APAC,2026-10-04T17:17:47Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v3_seo,2026-10-07T13:50:45Z,,,,True
+LD-0366,COMP-0829,Canyon Industries,Retail & E-Commerce,LATAM,2026-05-26T09:45:56Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,2026-06-02T10:14:26Z,2026-06-18T08:38:58Z,2026-06-25T13:17:01Z,,True
+LD-0367,COMP-0542,Solstice Supply Co,FMCG & CPG,India,2026-11-28T16:01:30Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v1_seo,,,,,True
+LD-0368,COMP-0689,Foundry Holdings,Consumer Electronics,Europe,2026-10-19T20:59:00Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,,,,,True
+LD-0369,COMP-0287,Pinnacle Brands Global,Logistics & Supply Chain,North America,2026-11-09T13:53:30Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,,,,,True
+LD-0370,COMP-0112,Valiant Merchandising,FMCG & CPG,LATAM,2026-10-29T08:38:09Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v3_seo,2026-11-06T09:37:57Z,2026-11-09T18:48:57Z,,,True
+LD-0371,COMP-0902,Glacier Supply Co,Retail & E-Commerce,North America,2026-09-28T07:42:56Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v1_seo,2026-10-02T08:27:18Z,2026-10-07T12:21:39Z,2026-10-12T14:27:32Z,2026-11-14T11:50:59Z,True
+LD-0372,COMP-0950,Kestrel Supply Co,Retail & E-Commerce,Europe,2026-07-29T11:49:26Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v3_seo,,,,,True
+LD-0373,COMP-0318,Canyon Retail Group,Retail & E-Commerce,LATAM,2026-11-11T07:44:12Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v1_seo,,,,,True
+LD-0374,COMP-0639,Kestrel Logistics,Retail & E-Commerce,APAC,2026-11-11T19:57:36Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v3_seo,2026-11-15T13:46:46Z,,,,True
+LD-0375,COMP-0211,Boreal Manufacturing,Retail & E-Commerce,North America,2026-06-05T20:11:07Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v3_seo,2026-06-12T08:08:28Z,,,,True
+LD-0376,COMP-0374,Boreal Retail Group,FMCG & CPG,APAC,2026-06-07T15:42:40Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v3_seo,2026-06-20T12:06:39Z,2026-06-30T19:14:02Z,,,True
+LD-0377,COMP-0965,Summit Manufacturing,Manufacturing,India,2026-11-14T16:36:51Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,,,,,True
+LD-0378,COMP-0778,Canyon Merchandising,Logistics & Supply Chain,LATAM,2026-06-03T12:48:31Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v3_seo,,,,,True
+LD-0379,COMP-0226,Apex Distribution,Consumer Electronics,North America,2026-07-21T11:18:53Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v1_seo,2026-07-24T19:43:31Z,,,,True
+LD-0380,COMP-0609,Meridian Manufacturing,FMCG & CPG,North America,2026-09-10T10:35:58Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v1_seo,2026-09-11T20:38:54Z,2026-09-19T09:48:26Z,2026-10-08T12:11:35Z,2026-11-01T08:33:38Z,True
+LD-0381,COMP-0332,Meridian Brands Global,FMCG & CPG,India,2026-04-26T10:11:10Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,2026-04-28T12:15:33Z,2026-05-04T20:25:10Z,2026-05-16T09:14:03Z,,True
+LD-0382,COMP-0311,Veritas Distribution,FMCG & CPG,North America,2026-06-10T20:51:28Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,2026-06-12T18:16:04Z,,,,True
+LD-0383,COMP-0653,Canyon Retail Group,FMCG & CPG,Europe,2026-08-12T11:30:59Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,2026-08-16T17:53:42Z,2026-08-26T18:52:51Z,2026-09-03T19:20:31Z,2026-10-19T08:58:42Z,True
+LD-0384,COMP-0105,Harbor Enterprises,Retail & E-Commerce,APAC,2026-10-20T14:42:06Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,,,,,True
+LD-0385,COMP-0968,Solstice Enterprises,Retail & E-Commerce,India,2026-08-13T13:58:10Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,2026-08-18T07:13:58Z,2026-08-27T16:02:41Z,2026-09-01T11:37:56Z,,True
+LD-0386,COMP-0893,Apex Distribution,Consumer Electronics,Europe,2026-11-28T11:46:18Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,,,,,True
+LD-0387,COMP-0160,Horizon Enterprises,Manufacturing,LATAM,2026-08-10T18:35:10Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v1_seo,,,,,True
+LD-0388,COMP-0152,Helios Merchandising,FMCG & CPG,North America,2026-10-28T17:45:57Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v3_seo,,,,,True
+LD-0389,COMP-0201,Boreal Holdings,Logistics & Supply Chain,North America,2026-05-21T09:04:13Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,2026-06-04T14:34:55Z,2026-06-10T10:30:19Z,2026-06-23T10:49:44Z,,True
+LD-0390,COMP-0996,Veritas Brands Global,Manufacturing,North America,2026-09-24T12:37:01Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v3_seo,2026-10-07T15:13:31Z,,,,True
+LD-0391,COMP-0145,Horizon Distribution,Manufacturing,North America,2026-10-27T08:11:38Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,2026-10-30T09:41:57Z,,,,True
+LD-0392,COMP-0250,Evergreen Holdings,Enterprise Distribution,India,2026-06-11T09:01:26Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v1_seo,2026-06-23T18:17:56Z,2026-06-26T09:44:03Z,2026-07-05T17:26:44Z,2026-07-25T09:08:42Z,True
+LD-0393,COMP-0570,Lumen Holdings,Manufacturing,LATAM,2026-09-25T16:13:34Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v1_seo,2026-10-05T17:05:16Z,,,,True
+LD-0394,COMP-0329,Keystone Beverages,Consumer Electronics,North America,2026-08-05T19:49:16Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,,,,,True
+LD-0395,COMP-0715,Glacier Supply Co,Logistics & Supply Chain,Europe,2026-07-02T16:42:57Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,2026-07-05T13:28:59Z,2026-07-25T19:00:40Z,,,True
+LD-0396,COMP-0466,Pacific Logistics,Consumer Electronics,Europe,2026-06-13T09:29:20Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v3_seo,2026-06-18T18:27:35Z,2026-07-03T19:43:13Z,2026-07-11T09:10:53Z,,True
+LD-0397,COMP-0488,Pacific CPG Partners,FMCG & CPG,APAC,2026-05-16T17:42:34Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,2026-05-28T16:37:33Z,2026-06-03T11:10:47Z,2026-06-22T17:10:26Z,,True
+LD-0398,COMP-0665,Crestline Holdings,Enterprise Distribution,North America,2026-09-13T14:17:01Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,,,,,True
+LD-0399,COMP-0554,Vanguard Beverages,Enterprise Distribution,North America,2026-11-11T13:00:12Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,2026-11-16T09:45:44Z,2026-11-22T14:57:29Z,,,True
+LD-0400,COMP-0335,Cobalt Retail Group,FMCG & CPG,North America,2026-09-20T12:26:00Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v3_seo,2026-10-02T14:07:14Z,2026-10-09T16:58:49Z,2026-10-21T11:33:39Z,,True
+LD-0401,COMP-0593,Horizon Brands Global,FMCG & CPG,North America,2026-10-19T19:11:47Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v3_seo,2026-10-30T10:38:12Z,,,,True
+LD-0402,COMP-0623,Valiant Beverages,Manufacturing,North America,2026-11-25T11:13:35Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v3_seo,,,,,True
+LD-0403,COMP-0296,Nexus Foods Corp,Enterprise Distribution,Europe,2026-08-03T19:10:32Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v1_seo,2026-08-07T15:09:02Z,,,,True
+LD-0404,COMP-0107,Canyon Enterprises,Consumer Electronics,North America,2026-05-22T18:59:32Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v3_seo,,,,,True
+LD-0405,COMP-0636,Helios Brands Global,FMCG & CPG,LATAM,2026-07-01T11:47:32Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v3_seo,,,,,True
+LD-0406,COMP-0618,Summit Retail Group,Manufacturing,India,2026-05-21T17:42:55Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v3_seo,2026-06-01T14:53:10Z,2026-06-10T14:43:58Z,2026-06-24T08:43:14Z,2026-07-30T09:45:50Z,True
+LD-0407,COMP-0346,Pacific Retail Group,Retail & E-Commerce,Europe,2026-11-10T12:16:32Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,2026-11-21T15:58:23Z,,,,True
+LD-0408,COMP-0661,Stratos Foods Corp,Enterprise Distribution,APAC,2026-10-11T15:40:32Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v1_seo,,,,,True
+LD-0409,COMP-0800,Meridian Foods Corp,FMCG & CPG,India,2026-10-11T10:41:13Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v3_seo,,,,,True
+LD-0410,COMP-0896,Valiant Enterprises,Enterprise Distribution,Europe,2026-09-27T14:48:53Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,2026-10-05T11:01:30Z,,,,True
+LD-0411,COMP-0207,Lumen Supply Co,Logistics & Supply Chain,Europe,2026-11-17T15:47:40Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v3_seo,,,,,True
+LD-0412,COMP-0979,Pacific Retail Group,FMCG & CPG,Europe,2026-04-20T20:39:02Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,,,,,True
+LD-0413,COMP-0293,Boreal Beverages,FMCG & CPG,North America,2026-06-23T10:05:28Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v3_seo,2026-06-28T11:03:48Z,2026-07-13T17:44:06Z,,,True
+LD-0414,COMP-0648,Horizon Foods Corp,Logistics & Supply Chain,North America,2026-10-23T08:14:51Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v1_seo,2026-11-01T10:37:31Z,2026-11-15T11:10:23Z,,,True
+LD-0415,COMP-0423,Apex Enterprises,Manufacturing,India,2026-05-20T14:56:03Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v1_seo,,,,,True
+LD-0416,COMP-0334,Atlas Supply Co,Retail & E-Commerce,LATAM,2026-06-29T17:46:31Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,,,,,True
+LD-0417,COMP-0143,Pacific Manufacturing,Enterprise Distribution,LATAM,2026-08-24T07:52:36Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v3_seo,,,,,True
+LD-0418,COMP-0453,Solstice Logistics,Retail & E-Commerce,India,2026-08-14T13:29:10Z,Organic Search,SEO,CMP-007,,organic,seo_fmcg_rtm_hub,,v2_seo,2026-08-15T14:25:03Z,,,,True
+LD-0419,COMP-0552,Atlas CPG Partners,FMCG & CPG,India,2026-06-01T08:48:22Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v1_seo,,,,,True
+LD-0420,COMP-0303,Titan Supply Co,FMCG & CPG,North America,2026-10-14T12:38:34Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,2026-10-26T09:39:39Z,2026-11-16T10:13:42Z,2026-11-25T19:27:30Z,,True
+LD-0421,COMP-0560,Atlas Enterprises,Consumer Electronics,APAC,2026-08-27T09:06:25Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v3_seo,2026-08-28T13:20:50Z,2026-09-05T09:23:54Z,2026-09-25T12:54:42Z,,True
+LD-0422,COMP-0751,Kestrel CPG Partners,Consumer Electronics,Europe,2026-08-25T12:35:06Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v1_seo,,,,,True
+LD-0423,COMP-0542,Glacier Commerce,FMCG & CPG,North America,2026-07-07T14:52:48Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v1_seo,,,,,True
+LD-0424,COMP-0541,Solstice Distribution,Logistics & Supply Chain,APAC,2026-10-14T15:01:47Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v1_seo,2026-10-18T11:16:32Z,,,,True
+LD-0425,COMP-0657,Glacier Holdings,Enterprise Distribution,APAC,2026-05-29T17:25:51Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v3_seo,,,,,True
+LD-0426,COMP-0436,Valiant Industries,FMCG & CPG,North America,2026-09-01T09:38:46Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v3_seo,2026-09-12T11:06:33Z,2026-10-01T13:49:18Z,2026-10-11T19:20:26Z,,True
+LD-0427,COMP-0670,Quantum Supply Co,Consumer Electronics,APAC,2026-11-25T14:41:55Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v3_seo,2026-11-26T19:46:16Z,2026-11-29T08:23:42Z,,,True
+LD-0428,COMP-0203,Kestrel Holdings,Consumer Electronics,North America,2026-11-13T11:52:10Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v1_seo,,,,,True
+LD-0429,COMP-0896,Crestline Beverages,Manufacturing,North America,2026-10-20T16:07:00Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v2_seo,2026-10-22T11:13:39Z,2026-11-05T17:59:52Z,,,True
+LD-0430,COMP-0408,Vanguard Beverages,Manufacturing,APAC,2026-11-07T12:07:11Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v1_seo,2026-11-21T18:44:32Z,,,,True
+LD-0431,COMP-0556,Helios Manufacturing,Consumer Electronics,Europe,2026-11-22T13:12:40Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v1_seo,2026-11-26T10:39:57Z,,,,True
+LD-0432,COMP-0555,Vanguard Beverages,Retail & E-Commerce,North America,2026-10-08T11:18:42Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v2_seo,2026-10-16T15:09:49Z,2026-10-29T20:57:06Z,2026-11-21T09:47:22Z,,True
+LD-0433,COMP-0757,Titan CPG Partners,Enterprise Distribution,Europe,2026-07-27T15:22:24Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v1_seo,,,,,True
+LD-0434,COMP-0913,Pacific Enterprises,FMCG & CPG,North America,2026-09-19T20:51:44Z,Organic Search,SEO,CMP-008,google,,seo_sfa_comparison_calc,,v3_seo,,,,,True
+LD-0435,COMP-0336,Canyon Holdings,FMCG & CPG,APAC,2026-10-14T07:54:14Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v1_seo,2026-10-21T17:55:44Z,2026-10-25T19:24:50Z,,,True
+LD-0436,COMP-0221,Westbrook Manufacturing,Enterprise Distribution,North America,2026-05-21T16:07:22Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v3_seo,,,,,True
+LD-0437,COMP-0497,Atlas Brands Global,Manufacturing,India,2026-05-21T08:17:13Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v1_seo,2026-05-24T20:23:17Z,,,,True
+LD-0438,COMP-0577,Quantum Brands Global,Retail & E-Commerce,APAC,2026-10-14T16:59:49Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v1_seo,,,,,True
+LD-0439,COMP-0105,Helios Distribution,FMCG & CPG,North America,2026-08-31T10:56:32Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v3_seo,2026-09-06T14:13:38Z,2026-09-18T14:18:55Z,2026-09-26T13:28:11Z,2026-11-16T13:14:37Z,True
+LD-0440,COMP-0137,Cobalt Manufacturing,Logistics & Supply Chain,India,2026-09-18T17:05:13Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v3_seo,,,,,True
+LD-0441,COMP-0810,Canyon Manufacturing,Retail & E-Commerce,LATAM,2026-06-20T07:50:54Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v2_seo,2026-07-02T10:20:23Z,2026-07-09T15:39:16Z,2026-07-28T11:30:10Z,,True
+LD-0442,COMP-0504,Horizon Industries,Manufacturing,North America,2026-06-15T11:16:35Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v2_seo,2026-06-17T15:20:19Z,2026-07-04T13:55:21Z,2026-07-13T16:50:53Z,,True
+LD-0443,COMP-0814,Cobalt Enterprises,Manufacturing,LATAM,2026-07-05T12:11:35Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v1_seo,,,,,True
+LD-0444,COMP-0872,Vanguard Retail Group,Enterprise Distribution,India,2026-05-25T14:37:13Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v3_seo,2026-06-08T19:53:44Z,,,,True
+LD-0445,COMP-0485,Harbor Merchandising,FMCG & CPG,North America,2026-04-10T14:32:04Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v2_seo,,,,,True
+LD-0446,COMP-0190,Westbrook Distribution,Manufacturing,APAC,2026-09-15T08:54:15Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v3_seo,,,,,True
+LD-0447,COMP-0803,Apex Consumer Goods,Manufacturing,North America,2026-10-17T17:40:44Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v1_seo,2026-10-29T12:55:45Z,2026-11-08T18:27:20Z,2026-11-25T15:18:10Z,,True
+LD-0448,COMP-0152,Oakhaven Supply Co,Retail & E-Commerce,LATAM,2026-10-17T17:10:39Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v1_seo,,,,,True
+LD-0449,COMP-0546,Nexus Merchandising,FMCG & CPG,APAC,2026-06-18T14:11:41Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v1_seo,2026-06-19T11:53:46Z,2026-07-06T17:37:02Z,2026-07-14T12:13:31Z,,True
+LD-0450,COMP-0849,Glacier Holdings,FMCG & CPG,APAC,2026-04-07T11:54:01Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v3_seo,2026-04-14T11:08:12Z,2026-04-17T07:29:27Z,,,True
+LD-0451,COMP-0983,Westbrook Distribution,FMCG & CPG,India,2026-09-24T12:17:15Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v2_seo,2026-09-27T08:23:21Z,,,,True
+LD-0452,COMP-0970,Atlas Logistics,Retail & E-Commerce,North America,2026-08-24T19:08:18Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v3_seo,2026-08-27T09:14:49Z,,,,True
+LD-0453,COMP-0592,Northstar Beverages,Manufacturing,APAC,2026-05-31T18:57:23Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v2_seo,,,,,True
+LD-0454,COMP-0113,Northstar Beverages,Retail & E-Commerce,APAC,2026-08-19T20:30:42Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v2_seo,2026-08-25T18:17:00Z,2026-08-29T07:39:08Z,,,True
+LD-0455,COMP-0830,Westbrook Manufacturing,Consumer Electronics,Europe,2026-07-08T18:02:47Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v1_seo,2026-07-22T10:35:34Z,,,,True
+LD-0456,COMP-0410,Horizon Foods Corp,FMCG & CPG,APAC,2026-06-03T10:23:41Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v3_seo,2026-06-04T17:37:23Z,2026-06-16T08:01:00Z,2026-07-07T18:19:29Z,,True
+LD-0457,COMP-0687,Quantum Foods Corp,FMCG & CPG,APAC,2026-04-08T18:21:53Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v3_seo,,,,,True
+LD-0458,COMP-0405,Nexus Beverages,Manufacturing,Europe,2026-10-05T12:26:21Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v1_seo,,,,,True
+LD-0459,COMP-0600,Aurora Retail Group,Enterprise Distribution,APAC,2026-09-23T11:42:27Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v3_seo,,,,,True
+LD-0460,COMP-0585,Vanguard CPG Partners,FMCG & CPG,India,2026-06-19T16:35:39Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v1_seo,2026-07-03T08:14:22Z,,,,True
+LD-0461,COMP-0315,Kestrel Merchandising,Retail & E-Commerce,Europe,2026-08-09T11:40:12Z,Organic Search,SEO,CMP-008,,organic,seo_sfa_comparison_calc,,v1_seo,,,,,True
+LD-0462,COMP-0954,Keystone Merchandising,FMCG & CPG,Europe,2026-07-09T15:36:09Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v1_seo,,,,,True
+LD-0463,COMP-0440,Quantum Beverages,Retail & E-Commerce,India,2026-07-06T15:03:45Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v2_seo,2026-07-18T10:45:15Z,2026-07-30T07:49:18Z,2026-08-22T15:29:57Z,,True
+LD-0464,COMP-0788,Solstice Holdings,Logistics & Supply Chain,Europe,2026-04-01T12:11:20Z,Organic Search,SEO,CMP-008,google,organic,seo_sfa_comparison_calc,,v3_seo,2026-04-10T15:03:43Z,2026-04-16T17:52:12Z,,,True
+LD-0465,COMP-0628,Cobalt Distribution,FMCG & CPG,LATAM,2026-04-19T12:00:41Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v2_webinars,2026-04-20T11:23:50Z,2026-04-24T16:52:24Z,2026-05-16T12:32:48Z,2026-06-07T15:19:16Z,True
+LD-0466,COMP-0530,Boreal Merchandising,FMCG & CPG,North America,2026-10-18T17:58:31Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v1_webinars,2026-11-01T20:03:07Z,2026-11-22T09:48:41Z,,,True
+LD-0467,COMP-0114,Keystone Brands Global,Manufacturing,North America,2026-08-13T07:25:02Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v1_webinars,2026-08-20T16:06:55Z,2026-09-09T17:26:53Z,2026-09-27T16:13:27Z,2026-10-22T12:51:53Z,True
+LD-0468,COMP-0133,Kestrel Manufacturing,FMCG & CPG,Europe,2026-09-02T08:50:46Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v2_webinars,2026-09-09T16:08:30Z,,,,True
+LD-0469,COMP-0343,Foundry Industries,Manufacturing,LATAM,2026-11-13T14:05:15Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v1_webinars,2026-11-26T12:45:35Z,,,,True
+LD-0470,COMP-0270,Valiant Retail Group,Retail & E-Commerce,India,2026-04-21T15:37:28Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v3_webinars,2026-05-01T19:45:15Z,,,,True
+LD-0471,COMP-0141,Harbor Commerce,FMCG & CPG,APAC,2026-06-25T18:27:57Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v1_webinars,2026-06-28T10:52:47Z,2026-07-19T20:45:10Z,2026-07-27T11:20:20Z,,True
+LD-0472,COMP-0143,Meridian Holdings,FMCG & CPG,North America,2026-05-09T07:20:56Z,Webinar Registration,Webinars,CMP-009,,virtual_event,webinar_ai_order_prediction,,v1_webinars,2026-05-15T15:44:19Z,,,,True
+LD-0473,COMP-0598,Aurora Commerce,FMCG & CPG,APAC,2026-06-28T13:58:24Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v1_webinars,2026-07-07T20:52:21Z,,,,True
+LD-0474,COMP-0625,Monarch Supply Co,Retail & E-Commerce,North America,2026-07-30T08:23:43Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v2_webinars,2026-08-09T09:54:17Z,2026-08-21T17:46:59Z,2026-08-29T19:43:05Z,,True
+LD-0475,COMP-0840,Redwood Retail Group,Retail & E-Commerce,North America,2026-06-03T10:12:04Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v1_webinars,,,,,True
+LD-0476,COMP-0752,Keystone Consumer Goods,Consumer Electronics,North America,2026-09-08T12:05:47Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v1_webinars,,,,,True
+LD-0477,COMP-0277,Helios CPG Partners,Enterprise Distribution,India,2026-06-27T18:12:55Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v3_webinars,,,,,True
+LD-0478,COMP-0912,Pacific Manufacturing,Retail & E-Commerce,LATAM,2026-11-10T12:20:25Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v3_webinars,2026-11-11T19:58:51Z,2026-11-22T14:45:41Z,,,True
+LD-0479,COMP-0127,Meridian Merchandising,FMCG & CPG,North America,2026-07-07T19:52:15Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v3_webinars,2026-07-08T20:00:04Z,,,,True
+LD-0480,COMP-0663,Pinnacle Enterprises,Retail & E-Commerce,North America,2026-07-12T15:14:49Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v2_webinars,,,,,True
+LD-0481,COMP-0706,Keystone Enterprises,FMCG & CPG,India,2026-04-09T08:49:26Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v3_webinars,2026-04-11T07:45:56Z,2026-04-29T15:19:27Z,2026-05-12T11:11:54Z,2026-06-07T19:55:41Z,True
+LD-0482,COMP-0664,Northstar Enterprises,FMCG & CPG,Europe,2026-06-08T09:24:07Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v2_webinars,2026-06-21T10:51:54Z,,,,True
+LD-0483,COMP-0743,Northstar Industries,Retail & E-Commerce,North America,2026-07-16T18:43:49Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v2_webinars,2026-07-30T09:48:16Z,2026-08-13T07:12:00Z,,,True
+LD-0484,COMP-0229,Quantum Logistics,FMCG & CPG,APAC,2026-11-01T09:06:08Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v3_webinars,2026-11-10T15:17:16Z,2026-11-30T17:11:39Z,,,True
+LD-0485,COMP-0805,Redwood Holdings,Retail & E-Commerce,North America,2026-07-12T09:14:05Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v2_webinars,2026-07-25T17:23:39Z,,,,True
+LD-0486,COMP-0525,Vanguard Holdings,Retail & E-Commerce,Europe,2026-05-16T10:33:22Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v1_webinars,2026-05-19T18:30:58Z,2026-05-31T19:18:04Z,2026-06-17T10:16:06Z,,True
+LD-0487,COMP-0416,Monarch CPG Partners,FMCG & CPG,India,2026-05-31T09:05:41Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v2_webinars,2026-06-11T09:13:43Z,,,,True
+LD-0488,COMP-0299,Foundry Manufacturing,FMCG & CPG,LATAM,2026-07-21T08:53:24Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v2_webinars,2026-08-03T13:23:40Z,2026-08-24T15:40:38Z,2026-09-03T14:29:06Z,,True
+LD-0489,COMP-0522,Canyon Consumer Goods,FMCG & CPG,Europe,2026-08-04T11:52:01Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v2_webinars,2026-08-18T15:21:20Z,,,,True
+LD-0490,COMP-0864,Monarch Enterprises,Logistics & Supply Chain,North America,2026-06-06T15:44:00Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v3_webinars,2026-06-14T17:03:53Z,,,,True
+LD-0491,COMP-0594,Nexus CPG Partners,Retail & E-Commerce,Europe,2026-07-03T16:41:15Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v2_webinars,2026-07-13T18:45:01Z,2026-07-27T11:05:34Z,2026-08-15T14:43:49Z,2026-10-20T19:20:01Z,True
+LD-0492,COMP-0820,Monarch Enterprises,Enterprise Distribution,APAC,2026-07-09T11:16:23Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v1_webinars,2026-07-12T12:48:53Z,2026-07-31T11:33:19Z,2026-08-14T19:31:00Z,,True
+LD-0493,COMP-0883,Evergreen Industries,Retail & E-Commerce,Europe,2026-08-18T18:54:30Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v2_webinars,,,,,True
+LD-0494,COMP-0634,Redwood Beverages,FMCG & CPG,North America,2026-07-13T20:38:36Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v3_webinars,2026-07-27T13:09:17Z,2026-08-08T17:29:06Z,2026-08-16T17:00:21Z,,True
+LD-0495,COMP-0782,Westbrook CPG Partners,Consumer Electronics,LATAM,2026-05-09T14:14:00Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v3_webinars,2026-05-23T07:51:17Z,2026-06-01T20:29:06Z,2026-06-14T08:07:09Z,,True
+LD-0496,COMP-0388,Vanguard Enterprises,Manufacturing,North America,2026-11-07T20:31:02Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v2_webinars,2026-11-18T17:08:45Z,,,,True
+LD-0497,COMP-0483,Aurora Supply Co,FMCG & CPG,APAC,2026-06-05T17:37:19Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v1_webinars,2026-06-15T15:51:23Z,,,,True
+LD-0498,COMP-0285,Quantum Industries,Enterprise Distribution,North America,2026-09-15T16:06:34Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v1_webinars,,,,,True
+LD-0499,COMP-0509,Sequoia Commerce,FMCG & CPG,APAC,2026-05-23T07:19:02Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v1_webinars,2026-06-05T19:55:20Z,,,,True
+LD-0500,COMP-0911,Foundry CPG Partners,Retail & E-Commerce,North America,2026-06-18T19:23:39Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v2_webinars,2026-06-22T19:56:45Z,,,,True
+LD-0501,COMP-0367,Northstar Retail Group,Retail & E-Commerce,India,2026-06-01T11:20:02Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v1_webinars,,,,,True
+LD-0502,COMP-0507,Foundry Manufacturing,FMCG & CPG,North America,2026-09-30T15:24:54Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v2_webinars,2026-10-10T08:57:09Z,2026-10-18T16:47:00Z,2026-11-09T13:57:23Z,,True
+LD-0503,COMP-0433,Helios Brands Global,FMCG & CPG,North America,2026-05-24T07:42:02Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v3_webinars,2026-05-30T12:28:43Z,2026-06-11T14:17:21Z,2026-06-21T10:51:14Z,,True
+LD-0504,COMP-0827,Northstar Industries,FMCG & CPG,North America,2026-05-31T08:55:55Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v3_webinars,,,,,True
+LD-0505,COMP-0629,Foundry Retail Group,FMCG & CPG,Europe,2026-09-15T07:11:18Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v1_webinars,2026-09-21T09:33:14Z,2026-09-26T20:51:40Z,2026-10-17T13:06:43Z,,True
+LD-0506,COMP-0167,Crestline Supply Co,Manufacturing,North America,2026-10-20T14:39:57Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v2_webinars,2026-10-27T12:49:35Z,2026-11-07T18:24:48Z,2026-11-22T08:07:07Z,,True
+LD-0507,COMP-0334,Crestline Merchandising,Logistics & Supply Chain,APAC,2026-07-04T16:31:46Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v3_webinars,,,,,True
+LD-0508,COMP-0546,Keystone Merchandising,Consumer Electronics,LATAM,2026-08-21T13:05:31Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v1_webinars,2026-09-03T19:06:48Z,,,,True
+LD-0509,COMP-0468,Aurora Foods Corp,Logistics & Supply Chain,North America,2026-06-18T15:30:51Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v3_webinars,2026-06-29T18:24:34Z,2026-07-03T13:07:06Z,,,True
+LD-0510,COMP-0466,Helios Brands Global,Enterprise Distribution,North America,2026-08-21T15:06:12Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v3_webinars,2026-08-29T12:45:26Z,2026-09-12T10:55:59Z,2026-10-02T14:02:39Z,,True
+LD-0511,COMP-0345,Vanguard Beverages,FMCG & CPG,Europe,2026-09-02T19:32:02Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v2_webinars,,,,,True
+LD-0512,COMP-0385,Keystone Beverages,Retail & E-Commerce,India,2026-06-08T19:26:07Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v1_webinars,2026-06-16T11:41:41Z,2026-06-29T07:19:53Z,2026-07-03T20:02:57Z,2026-09-08T14:20:13Z,True
+LD-0513,COMP-0956,Keystone Commerce,Consumer Electronics,North America,2026-10-18T10:04:32Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v2_webinars,,,,,True
+LD-0514,COMP-0834,Monarch Beverages,Enterprise Distribution,North America,2026-05-13T08:08:56Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v3_webinars,2026-05-27T12:34:58Z,,,,True
+LD-0515,COMP-0892,Aurora Beverages,Retail & E-Commerce,India,2026-09-09T09:04:03Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v3_webinars,2026-09-14T16:56:28Z,2026-09-21T13:14:47Z,,,True
+LD-0516,COMP-0479,Quantum Merchandising,Retail & E-Commerce,North America,2026-09-22T12:57:28Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v2_webinars,2026-10-02T12:47:23Z,2026-10-17T17:59:28Z,,,True
+LD-0517,COMP-0536,Meridian Logistics,Consumer Electronics,India,2026-08-03T09:10:46Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v3_webinars,2026-08-10T08:05:39Z,2026-08-31T07:33:19Z,,,True
+LD-0518,COMP-0187,Redwood Beverages,Retail & E-Commerce,LATAM,2026-08-30T07:16:26Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v1_webinars,2026-09-11T19:39:55Z,2026-09-27T17:07:56Z,2026-10-06T17:12:31Z,,True
+LD-0519,COMP-0917,Meridian Supply Co,Logistics & Supply Chain,India,2026-08-05T08:12:41Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v1_webinars,2026-08-09T07:04:09Z,2026-08-19T14:17:37Z,2026-08-31T14:33:36Z,,True
+LD-0520,COMP-0761,Aurora Manufacturing,Manufacturing,Europe,2026-08-06T12:44:40Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v1_webinars,,,,,True
+LD-0521,COMP-0813,Caliber Industries,Consumer Electronics,Europe,2026-09-07T13:07:53Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v1_webinars,2026-09-21T17:07:07Z,2026-10-05T14:31:42Z,,,True
+LD-0522,COMP-0269,Harbor Supply Co,FMCG & CPG,Europe,2026-09-28T17:54:02Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v3_webinars,2026-10-08T09:00:26Z,2026-10-23T13:27:51Z,,,True
+LD-0523,COMP-0391,Glacier Enterprises,Consumer Electronics,Europe,2026-06-18T08:42:32Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v2_webinars,,,,,True
+LD-0524,COMP-0451,Crestline Supply Co,Enterprise Distribution,India,2026-08-26T18:03:38Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v3_webinars,2026-09-07T07:30:09Z,,,,True
+LD-0525,COMP-0294,Glacier Logistics,Consumer Electronics,North America,2026-11-08T18:58:35Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v2_webinars,2026-11-15T17:20:34Z,,,,True
+LD-0526,COMP-0605,Stratos Beverages,FMCG & CPG,Europe,2026-08-03T07:56:59Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v3_webinars,2026-08-05T13:42:11Z,2026-08-17T20:15:04Z,2026-09-02T15:55:14Z,,True
+LD-0527,COMP-0188,Horizon Beverages,Retail & E-Commerce,APAC,2026-05-21T19:26:18Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v2_webinars,2026-05-27T09:04:46Z,2026-06-05T16:33:05Z,2026-06-24T15:12:23Z,2026-07-23T11:10:11Z,True
+LD-0528,COMP-0355,Redwood Enterprises,Retail & E-Commerce,Europe,2026-09-16T08:50:37Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v2_webinars,2026-09-22T13:56:09Z,2026-10-06T11:31:08Z,2026-10-19T19:32:15Z,,True
+LD-0529,COMP-0631,Apex Commerce,FMCG & CPG,North America,2026-11-11T13:11:08Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v3_webinars,2026-11-23T08:56:51Z,,,,True
+LD-0530,COMP-0793,Helios Enterprises,Consumer Electronics,Europe,2026-10-05T17:15:42Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v3_webinars,2026-10-18T12:03:47Z,,,,True
+LD-0531,COMP-0499,Lumen Industries,FMCG & CPG,Europe,2026-08-02T19:21:02Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v2_webinars,2026-08-08T12:54:57Z,2026-08-11T17:32:51Z,2026-08-31T10:12:26Z,,True
+LD-0532,COMP-0868,Stratos Distribution,Manufacturing,North America,2026-08-28T17:47:45Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v2_webinars,2026-09-10T17:30:59Z,2026-09-24T12:06:52Z,2026-10-14T11:03:03Z,2026-11-03T10:47:32Z,True
+LD-0533,COMP-0133,Glacier Beverages,Enterprise Distribution,LATAM,2026-05-24T12:42:25Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,,,v3_webinars,2026-05-29T13:19:23Z,2026-06-18T12:28:39Z,,,True
+LD-0534,COMP-0591,Pacific Consumer Goods,FMCG & CPG,Europe,2026-11-02T17:15:21Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v2_webinars,2026-11-08T13:04:55Z,2026-11-22T20:35:55Z,,,True
+LD-0535,COMP-0759,Westbrook Consumer Goods,Retail & E-Commerce,North America,2026-05-14T17:30:54Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v2_webinars,2026-05-27T07:50:15Z,,,,True
+LD-0536,COMP-0746,Canyon Beverages,Retail & E-Commerce,APAC,2026-11-03T14:03:43Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v3_webinars,,,,,True
+LD-0537,COMP-0506,Sequoia Enterprises,FMCG & CPG,India,2026-10-25T11:02:57Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v3_webinars,2026-11-03T13:29:28Z,,,,True
+LD-0538,COMP-0374,Horizon CPG Partners,Logistics & Supply Chain,LATAM,2026-08-03T14:21:06Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v2_webinars,2026-08-11T10:16:05Z,,,,True
+LD-0539,COMP-0395,Apex Manufacturing,FMCG & CPG,North America,2026-07-14T18:22:58Z,Webinar Registration,Webinars,CMP-010,,virtual_event,webinar_cpg_exec_roundtable,,v1_webinars,2026-07-20T10:47:52Z,2026-08-10T14:08:27Z,,,True
+LD-0540,COMP-0294,Stratos Retail Group,FMCG & CPG,Europe,2026-08-16T14:39:58Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v1_webinars,,,,,True
+LD-0541,COMP-0577,Boreal Foods Corp,Consumer Electronics,North America,2026-05-16T18:27:46Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v2_email,2026-05-19T18:09:33Z,2026-05-26T12:44:03Z,2026-06-08T14:32:39Z,,True
+LD-0542,COMP-0366,Quantum Consumer Goods,Consumer Electronics,North America,2026-07-24T11:52:43Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v1_email,2026-07-31T13:56:44Z,,,,True
+LD-0543,COMP-0901,Crestline Foods Corp,Logistics & Supply Chain,India,2026-10-04T14:53:50Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v2_email,,,,,True
+LD-0544,COMP-0779,Vanguard Enterprises,Logistics & Supply Chain,Europe,2026-09-04T17:04:28Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v2_email,,,,,True
+LD-0545,COMP-0192,Boreal Industries,Consumer Electronics,North America,2026-08-13T17:44:21Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v1_email,2026-08-14T16:47:57Z,,,,True
+LD-0546,COMP-0210,Nexus Supply Co,Logistics & Supply Chain,North America,2026-10-28T13:03:21Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v1_email,2026-10-31T11:24:31Z,,,,True
+LD-0547,COMP-0513,Summit Beverages,Logistics & Supply Chain,Europe,2026-10-01T19:04:47Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v1_email,2026-10-06T13:40:56Z,2026-10-18T19:22:57Z,2026-11-09T18:50:04Z,,True
+LD-0548,COMP-0678,Summit Holdings,Retail & E-Commerce,North America,2026-05-05T10:13:31Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v2_email,,,,,True
+LD-0549,COMP-0943,Helios Consumer Goods,Retail & E-Commerce,APAC,2026-05-02T17:53:23Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v2_email,,,,,True
+LD-0550,COMP-0743,Nexus Holdings,FMCG & CPG,APAC,2026-07-30T19:50:38Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v2_email,,,,,True
+LD-0551,COMP-0838,Valiant Foods Corp,Consumer Electronics,India,2026-08-20T13:12:13Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v2_email,,,,,True
+LD-0552,COMP-0779,Northstar Merchandising,Retail & E-Commerce,India,2026-11-14T16:07:21Z,Email Outbound,Email,CMP-011,email,,email_cpg_outbound_seq,,v2_email,2026-11-17T10:16:55Z,2026-11-27T08:42:01Z,,,True
+LD-0553,COMP-0584,Keystone Industries,FMCG & CPG,LATAM,2026-09-27T10:23:44Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v2_email,,,,,True
+LD-0554,COMP-0292,Lumen Retail Group,Retail & E-Commerce,APAC,2026-05-19T08:47:50Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v1_email,2026-05-27T19:05:27Z,,,,True
+LD-0555,COMP-0201,Caliber Supply Co,Retail & E-Commerce,APAC,2026-09-17T14:29:32Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v1_email,2026-09-25T07:53:35Z,,,,True
+LD-0556,COMP-0246,Caliber Industries,Logistics & Supply Chain,LATAM,2026-06-09T17:59:03Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v1_email,2026-06-15T08:11:06Z,,,,True
+LD-0557,COMP-0880,Kestrel Brands Global,Manufacturing,North America,2026-11-24T08:03:46Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v1_email,,,,,True
+LD-0558,COMP-0512,Cobalt Industries,Logistics & Supply Chain,North America,2026-11-10T11:51:50Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v2_email,,,,,True
+LD-0559,COMP-0593,Cobalt Commerce,FMCG & CPG,North America,2026-06-13T15:43:04Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v2_email,2026-06-17T10:48:41Z,,,,True
+LD-0560,COMP-0132,Aurora Merchandising,FMCG & CPG,North America,2026-09-23T16:28:22Z,Email Outbound,Email,CMP-011,email,outbound,,,v2_email,,,,,True
+LD-0561,COMP-0230,Sequoia CPG Partners,FMCG & CPG,Europe,2026-04-27T20:17:49Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v3_email,,,,,True
+LD-0562,COMP-0869,Oakhaven Retail Group,Enterprise Distribution,North America,2026-10-15T18:51:03Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v3_email,,,,,True
+LD-0563,COMP-0686,Solstice Brands Global,Retail & E-Commerce,North America,2026-09-08T18:16:03Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v3_email,2026-09-18T11:15:47Z,,,,True
+LD-0564,COMP-0948,Nexus Manufacturing,Logistics & Supply Chain,North America,2026-09-14T12:08:05Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v2_email,2026-09-17T09:03:23Z,,,,True
+LD-0565,COMP-0628,Caliber Holdings,Manufacturing,Europe,2026-05-24T07:26:29Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v2_email,2026-05-31T19:11:11Z,2026-06-13T08:24:20Z,2026-06-28T15:01:46Z,2026-08-15T20:25:00Z,True
+LD-0566,COMP-0161,Evergreen Holdings,Manufacturing,North America,2026-06-06T18:00:46Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v2_email,,,,,True
+LD-0567,COMP-0167,Vanguard Consumer Goods,Retail & E-Commerce,North America,2026-06-14T18:47:22Z,Email Outbound,Email,CMP-011,email,,email_cpg_outbound_seq,,v1_email,2026-06-21T20:45:50Z,2026-06-28T07:18:00Z,2026-07-13T19:24:02Z,,True
+LD-0568,COMP-0102,Helios Supply Co,Enterprise Distribution,Europe,2026-05-01T10:57:40Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v1_email,,,,,True
+LD-0569,COMP-0159,Stratos Brands Global,Retail & E-Commerce,India,2026-09-01T15:40:08Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v3_email,,,,,True
+LD-0570,COMP-0425,Stratos Distribution,Retail & E-Commerce,North America,2026-11-06T17:51:23Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v1_email,2026-11-13T19:27:12Z,,,,True
+LD-0571,COMP-0469,Pacific Holdings,Logistics & Supply Chain,LATAM,2026-08-05T19:41:02Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v2_email,2026-08-07T17:00:22Z,,,,True
+LD-0572,COMP-0774,Redwood Merchandising,Consumer Electronics,North America,2026-11-04T16:28:22Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v3_email,2026-11-11T17:25:13Z,,,,True
+LD-0573,COMP-0504,Boreal Distribution,Retail & E-Commerce,North America,2026-07-21T12:54:28Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v3_email,,,,,True
+LD-0574,COMP-0444,Valiant Retail Group,Retail & E-Commerce,Europe,2026-06-03T13:36:47Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v3_email,2026-06-14T14:30:15Z,2026-06-26T15:16:56Z,,,True
+LD-0575,COMP-0164,Atlas Industries,Enterprise Distribution,North America,2026-09-08T14:06:30Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v3_email,2026-09-12T18:15:59Z,2026-09-30T15:37:27Z,2026-10-10T10:01:27Z,,True
+LD-0576,COMP-0326,Northstar Supply Co,Manufacturing,APAC,2026-08-12T13:48:17Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v2_email,2026-08-25T18:41:13Z,2026-09-01T13:44:15Z,,,True
+LD-0577,COMP-0914,Keystone Holdings,Retail & E-Commerce,Europe,2026-08-19T15:19:16Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v2_email,2026-09-01T20:47:46Z,,,,True
+LD-0578,COMP-0812,Kestrel Logistics,Consumer Electronics,North America,2026-08-27T08:40:08Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v2_email,,,,,True
+LD-0579,COMP-0745,Pacific Retail Group,Retail & E-Commerce,Europe,2026-08-18T11:28:02Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v1_email,2026-08-29T11:08:15Z,,,,True
+LD-0580,COMP-0518,Nexus Beverages,Manufacturing,Europe,2026-08-13T18:12:14Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v1_email,2026-08-22T08:17:53Z,,,,True
+LD-0581,COMP-0281,Evergreen Merchandising,Logistics & Supply Chain,Europe,2026-11-09T19:07:02Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v2_email,,,,,True
+LD-0582,COMP-0711,Veritas Brands Global,Retail & E-Commerce,Europe,2026-09-18T08:57:43Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v2_email,,,,,True
+LD-0583,COMP-0578,Vanguard Brands Global,Enterprise Distribution,Europe,2026-10-08T10:20:56Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v1_email,,,,,True
+LD-0584,COMP-0415,Vanguard Distribution,Manufacturing,India,2026-09-07T17:49:46Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v1_email,,,,,True
+LD-0585,COMP-0443,Northstar Industries,Retail & E-Commerce,India,2026-09-18T20:22:40Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v3_email,2026-09-21T16:20:57Z,2026-10-11T15:07:42Z,2026-10-24T16:21:07Z,2026-11-15T18:48:01Z,True
+LD-0586,COMP-0276,Lumen Beverages,Enterprise Distribution,LATAM,2026-04-25T14:27:05Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v1_email,2026-04-26T16:38:44Z,,,,True
+LD-0587,COMP-0204,Meridian Industries,Logistics & Supply Chain,North America,2026-09-14T20:06:57Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v3_email,2026-09-25T16:18:02Z,,,,True
+LD-0588,COMP-0279,Crestline Brands Global,Consumer Electronics,North America,2026-08-14T16:15:47Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v3_email,2026-08-25T19:14:18Z,,,,True
+LD-0589,COMP-0147,Summit Holdings,Enterprise Distribution,North America,2026-11-11T14:49:59Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v2_email,,,,,True
+LD-0590,COMP-0296,Kestrel Beverages,Enterprise Distribution,Europe,2026-10-04T20:26:11Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v3_email,2026-10-17T19:23:21Z,,,,True
+LD-0591,COMP-0543,Crestline Distribution,FMCG & CPG,LATAM,2026-06-07T15:13:44Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v3_email,,,,,True
+LD-0592,COMP-0494,Horizon Manufacturing,Retail & E-Commerce,North America,2026-07-31T15:25:18Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v2_email,,,,,True
+LD-0593,COMP-0115,Quantum Manufacturing,Enterprise Distribution,Europe,2026-06-26T16:15:20Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v1_email,2026-06-30T16:21:38Z,2026-07-06T16:10:05Z,,,True
+LD-0594,COMP-0252,Valiant Supply Co,Manufacturing,North America,2026-09-26T20:30:04Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v1_email,2026-10-02T07:54:31Z,2026-10-06T11:52:15Z,2026-10-14T07:24:59Z,2026-11-25T15:31:49Z,True
+LD-0595,COMP-0147,Lumen Brands Global,Enterprise Distribution,APAC,2026-08-28T14:08:49Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v3_email,,,,,True
+LD-0596,COMP-0231,Helios Beverages,Enterprise Distribution,APAC,2026-08-28T17:51:42Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v1_email,2026-08-31T11:36:23Z,,,,True
+LD-0597,COMP-0356,Oakhaven Manufacturing,Enterprise Distribution,North America,2026-07-13T16:18:37Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v3_email,,,,,True
+LD-0598,COMP-0820,Stratos Commerce,FMCG & CPG,APAC,2026-06-01T17:41:17Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v2_email,2026-06-15T12:55:08Z,2026-06-29T09:32:56Z,,,True
+LD-0599,COMP-0190,Aurora Industries,Consumer Electronics,APAC,2026-08-13T18:23:27Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v2_email,,,,,True
+LD-0600,COMP-0489,Glacier Brands Global,FMCG & CPG,North America,2026-07-18T11:44:07Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v1_email,2026-07-25T12:21:19Z,,,,True
+LD-0601,COMP-0352,Stratos Merchandising,Retail & E-Commerce,LATAM,2026-09-25T16:15:34Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v1_email,,,,,True
+LD-0602,COMP-0903,Horizon Supply Co,Consumer Electronics,APAC,2026-11-28T09:51:32Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v3_email,,,,,True
+LD-0603,COMP-0796,Foundry Consumer Goods,FMCG & CPG,India,2026-07-20T13:24:10Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v2_email,,,,,True
+LD-0604,COMP-0290,Monarch Beverages,Manufacturing,LATAM,2026-07-11T10:53:08Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v1_email,2026-07-17T20:32:59Z,2026-08-07T20:51:09Z,2026-08-14T09:14:57Z,2026-10-20T07:59:31Z,True
+LD-0605,COMP-0244,Oakhaven Holdings,FMCG & CPG,APAC,2026-09-30T12:07:35Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v1_email,2026-10-08T18:32:46Z,,,,True
+LD-0606,COMP-0684,Summit Retail Group,FMCG & CPG,North America,2026-07-11T07:29:10Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v1_email,,,,,True
+LD-0607,COMP-0228,Apex Brands Global,Consumer Electronics,APAC,2026-11-10T19:31:21Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v2_email,,,,,True
+LD-0608,COMP-0588,Nexus Beverages,Manufacturing,North America,2026-09-27T13:37:38Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v2_email,2026-10-04T19:56:16Z,,,,True
+LD-0609,COMP-0679,Keystone Beverages,FMCG & CPG,APAC,2026-05-06T20:16:55Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v1_email,,,,,True
+LD-0610,COMP-0879,Glacier Enterprises,Manufacturing,North America,2026-08-25T19:18:53Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v3_email,2026-08-29T15:04:08Z,,,,True
+LD-0611,COMP-0195,Helios Commerce,Consumer Electronics,LATAM,2026-09-05T09:45:50Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v1_email,2026-09-09T20:13:55Z,,,,True
+LD-0612,COMP-0914,Boreal Enterprises,Consumer Electronics,APAC,2026-06-06T15:38:16Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v3_email,2026-06-18T20:23:36Z,,,,True
+LD-0613,COMP-0729,Boreal Foods Corp,Manufacturing,Europe,2026-10-15T08:01:29Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v3_email,,,,,True
+LD-0614,COMP-0770,Solstice Supply Co,Retail & E-Commerce,India,2026-11-04T08:18:01Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v3_email,2026-11-15T19:31:34Z,,,,True
+LD-0615,COMP-0364,Boreal Retail Group,Enterprise Distribution,LATAM,2026-10-07T13:19:07Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v2_events,,,,,True
+LD-0616,COMP-0620,Monarch Supply Co,FMCG & CPG,APAC,2026-10-08T10:51:54Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v1_events,,,,,True
+LD-0617,COMP-0299,Sequoia Holdings,FMCG & CPG,North America,2026-09-14T19:53:37Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v3_events,2026-09-15T18:39:49Z,2026-09-28T20:54:36Z,2026-10-12T16:24:27Z,2026-11-30T11:44:51Z,True
+LD-0618,COMP-0912,Sequoia Logistics,FMCG & CPG,North America,2026-06-22T16:08:19Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v1_events,,,,,True
+LD-0619,COMP-0649,Foundry Commerce,Manufacturing,India,2026-08-03T19:35:25Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v2_events,,,,,True
+LD-0620,COMP-0983,Meridian Distribution,FMCG & CPG,North America,2026-08-30T19:06:54Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v2_events,,,,,True
+LD-0621,COMP-0974,Kestrel Retail Group,Logistics & Supply Chain,APAC,2026-07-11T12:11:04Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v1_events,,,,,True
+LD-0622,COMP-0661,Northstar Enterprises,FMCG & CPG,APAC,2026-08-29T18:49:24Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v3_events,,,,,True
+LD-0623,COMP-0755,Lumen Enterprises,Consumer Electronics,Europe,2026-05-27T20:20:03Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v2_events,,,,,True
+LD-0624,COMP-0382,Foundry Logistics,FMCG & CPG,APAC,2026-09-06T08:48:47Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v3_events,,,,,True
+LD-0625,COMP-0660,Cobalt Manufacturing,Retail & E-Commerce,North America,2026-05-20T08:01:13Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v1_events,,,,,True
+LD-0626,COMP-0661,Pinnacle Consumer Goods,Consumer Electronics,India,2026-09-04T14:35:36Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v3_events,2026-09-10T17:13:09Z,,,,True
+LD-0627,COMP-0960,Quantum Beverages,FMCG & CPG,North America,2026-05-18T14:37:11Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v1_events,,,,,True
+LD-0628,COMP-0305,Apex Distribution,Retail & E-Commerce,North America,2026-10-11T09:44:40Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v1_events,,,,,True
+LD-0629,COMP-0797,Solstice CPG Partners,FMCG & CPG,APAC,2026-08-25T08:46:59Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v1_events,2026-09-02T17:41:50Z,,,,True
+LD-0630,COMP-0561,Lumen Holdings,Enterprise Distribution,Europe,2026-10-03T18:18:40Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v1_events,,,,,True
+LD-0631,COMP-0527,Atlas Manufacturing,FMCG & CPG,APAC,2026-06-10T10:00:24Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v1_events,2026-06-20T19:47:12Z,2026-06-30T19:11:34Z,,,True
+LD-0632,COMP-0429,Titan Foods Corp,Enterprise Distribution,LATAM,2026-10-01T18:03:05Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v3_events,2026-10-10T07:09:39Z,2026-10-29T13:40:17Z,2026-11-16T09:48:36Z,,True
+LD-0633,COMP-0607,Meridian Enterprises,Retail & E-Commerce,India,2026-06-28T15:42:16Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v2_events,,,,,True
+LD-0634,COMP-0135,Westbrook Manufacturing,Logistics & Supply Chain,North America,2026-07-15T11:18:36Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v1_events,,,,,True
+LD-0635,COMP-0914,Caliber Manufacturing,FMCG & CPG,LATAM,2026-09-14T11:57:02Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v2_events,,,,,True
+LD-0636,COMP-0272,Lumen CPG Partners,Retail & E-Commerce,North America,2026-08-07T12:46:25Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v1_events,,,,,True
+LD-0637,COMP-0438,Atlas Industries,FMCG & CPG,North America,2026-09-24T11:51:08Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v3_events,,,,,True
+LD-0638,COMP-0518,Crestline Manufacturing,Manufacturing,Europe,2026-10-04T07:57:03Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v3_events,2026-10-07T20:04:30Z,2026-10-26T08:00:30Z,2026-11-18T13:59:19Z,,True
+LD-0639,COMP-0489,Titan Industries,Retail & E-Commerce,Europe,2026-06-30T17:09:04Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v3_events,,,,,True
+LD-0640,COMP-0339,Aurora Industries,FMCG & CPG,APAC,2026-06-21T11:24:13Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v2_events,2026-06-22T09:44:06Z,,,,True
+LD-0641,COMP-0772,Valiant Retail Group,FMCG & CPG,North America,2026-06-24T19:38:55Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v3_events,,,,,True
+LD-0642,COMP-0958,Apex Logistics,Consumer Electronics,APAC,2026-08-03T09:34:20Z,Field Event Scan,Events,CMP-013,event,field_event,event_global_cpg_summit,,v3_events,2026-08-13T12:44:19Z,,,,True
+LD-0643,COMP-0875,Atlas Foods Corp,FMCG & CPG,North America,2026-09-14T20:29:15Z,Field Event Scan,Events,CMP-014,event,field_event,event_regional_retail_expo,,v1_events,,,,,True
+LD-0644,COMP-0974,Stratos Merchandising,Enterprise Distribution,Europe,2026-08-29T08:34:39Z,Field Event Scan,Events,CMP-014,event,field_event,event_regional_retail_expo,,v2_events,2026-08-30T18:35:26Z,,,,True
+LD-0645,COMP-0508,Boreal Logistics,FMCG & CPG,North America,2026-07-07T16:44:46Z,Field Event Scan,Events,CMP-014,event,field_event,event_regional_retail_expo,,v2_events,,,,,True
+LD-0646,COMP-0931,Stratos Industries,FMCG & CPG,Europe,2026-08-23T13:46:11Z,Field Event Scan,Events,CMP-014,event,field_event,event_regional_retail_expo,,v1_events,2026-08-30T08:47:02Z,,,,True
+LD-0647,COMP-0139,Monarch Logistics,Enterprise Distribution,North America,2026-08-07T14:55:04Z,Field Event Scan,Events,CMP-014,event,field_event,event_regional_retail_expo,,v3_events,2026-08-19T13:24:22Z,,,,True
+LD-0648,COMP-0992,Keystone Commerce,Manufacturing,North America,2026-06-14T20:34:13Z,Field Event Scan,Events,CMP-014,event,field_event,event_regional_retail_expo,,v1_events,,,,,True
+LD-0649,COMP-0123,Titan Supply Co,Logistics & Supply Chain,APAC,2026-07-16T10:17:07Z,Field Event Scan,Events,CMP-014,event,field_event,event_regional_retail_expo,,v1_events,2026-07-20T15:45:22Z,,,,True
+LD-0650,COMP-0293,Redwood Supply Co,FMCG & CPG,LATAM,2026-06-23T07:18:23Z,Field Event Scan,Events,CMP-014,event,field_event,event_regional_retail_expo,,v2_events,,,,,True
+LD-0651,COMP-0723,Redwood Beverages,Logistics & Supply Chain,North America,2026-08-23T12:03:44Z,Field Event Scan,Events,CMP-014,event,field_event,event_regional_retail_expo,,v2_events,,,,,True
+LD-0652,COMP-0827,Titan Holdings,Enterprise Distribution,India,2026-08-12T13:01:02Z,Field Event Scan,Events,CMP-014,event,field_event,event_regional_retail_expo,,v2_events,2026-08-18T09:31:04Z,,,,True
+LD-0653,COMP-0913,Titan Commerce,Logistics & Supply Chain,APAC,2026-06-27T12:37:22Z,Field Event Scan,Events,CMP-014,event,field_event,event_regional_retail_expo,,v3_events,,,,,True
+LD-0654,COMP-0473,Aurora Brands Global,Enterprise Distribution,APAC,2026-07-09T15:47:48Z,Field Event Scan,Events,CMP-014,event,field_event,event_regional_retail_expo,,v2_events,,,,,True
+LD-0655,COMP-0307,Boreal CPG Partners,Retail & E-Commerce,North America,2026-07-30T19:20:39Z,Field Event Scan,Events,CMP-014,event,field_event,event_regional_retail_expo,,v1_events,,,,,True
+LD-0656,COMP-0464,Quantum Brands Global,FMCG & CPG,North America,2026-09-16T16:59:55Z,Field Event Scan,Events,CMP-014,event,field_event,event_regional_retail_expo,,v2_events,2026-09-18T20:18:35Z,,,,True
+LD-0657,COMP-0555,Solstice Manufacturing,FMCG & CPG,India,2026-07-01T08:52:07Z,Field Event Scan,Events,CMP-014,event,field_event,event_regional_retail_expo,,v1_events,2026-07-06T20:15:54Z,,,,True
+LD-0658,COMP-0903,Aurora Industries,Enterprise Distribution,Europe,2026-06-10T07:42:09Z,Field Event Scan,Events,CMP-014,event,field_event,event_regional_retail_expo,,v1_events,2026-06-22T16:37:27Z,2026-06-27T15:38:12Z,2026-07-07T16:29:01Z,,True
+LD-0659,COMP-0252,Westbrook CPG Partners,Enterprise Distribution,North America,2026-08-06T20:44:47Z,Field Event Scan,Events,CMP-014,event,field_event,event_regional_retail_expo,,v2_events,,,,,True
+LD-0660,COMP-0419,Foundry Industries,FMCG & CPG,LATAM,2026-08-04T15:26:34Z,Field Event Scan,Events,CMP-014,event,field_event,event_regional_retail_expo,,v1_events,,,,,True
+LD-0661,COMP-0390,Glacier Enterprises,Consumer Electronics,Europe,2026-07-02T20:56:06Z,Field Event Scan,Events,CMP-014,event,field_event,event_regional_retail_expo,,v3_events,,,,,True
+LD-0662,COMP-0823,Crestline Retail Group,FMCG & CPG,India,2026-07-07T11:28:22Z,Field Event Scan,Events,CMP-014,event,field_event,event_regional_retail_expo,,v3_events,,,,,True
+LD-0663,COMP-0718,Horizon Logistics,FMCG & CPG,India,2026-09-15T18:55:14Z,Field Event Scan,Events,CMP-014,event,field_event,event_regional_retail_expo,,v1_events,2026-09-19T10:22:04Z,,,,True
+LD-0664,COMP-0459,Harbor Logistics,Enterprise Distribution,India,2026-09-28T13:44:29Z,Field Event Scan,Events,CMP-014,event,field_event,event_regional_retail_expo,,v2_events,,,,,True
+LD-0665,COMP-0469,Canyon Manufacturing,Retail & E-Commerce,APAC,2026-09-20T17:52:49Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v1_organic_content,2026-09-24T19:26:47Z,2026-10-01T18:26:04Z,2026-10-14T17:47:04Z,,True
+LD-0666,COMP-0183,Canyon Foods Corp,FMCG & CPG,India,2026-05-26T14:08:45Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v3_organic_content,2026-06-03T11:39:50Z,2026-06-14T09:32:27Z,2026-06-27T16:46:21Z,,True
+LD-0667,COMP-0436,Pinnacle Industries,Consumer Electronics,North America,2026-09-14T15:24:37Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v2_organic_content,,,,,True
+LD-0668,COMP-0222,Veritas Industries,Logistics & Supply Chain,APAC,2026-09-05T09:04:49Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v1_organic_content,2026-09-13T07:12:35Z,2026-09-22T07:21:43Z,,,True
+LD-0669,COMP-0688,Helios Beverages,FMCG & CPG,Europe,2026-07-31T15:36:04Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v3_organic_content,,,,,True
+LD-0670,COMP-0618,Atlas Holdings,FMCG & CPG,North America,2026-05-16T10:47:36Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v2_organic_content,2026-05-30T18:35:21Z,,,,True
+LD-0671,COMP-0820,Atlas Enterprises,Retail & E-Commerce,North America,2026-09-05T11:31:44Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v2_organic_content,,,,,True
+LD-0672,COMP-0289,Caliber Enterprises,Manufacturing,India,2026-09-14T20:50:45Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v1_organic_content,,,,,True
+LD-0673,COMP-0637,Monarch Holdings,Consumer Electronics,APAC,2026-06-28T10:23:44Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v3_organic_content,,,,,True
+LD-0674,COMP-0649,Monarch CPG Partners,FMCG & CPG,APAC,2026-11-17T11:17:30Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v2_organic_content,2026-11-28T20:40:16Z,,,,True
+LD-0675,COMP-0868,Keystone Foods Corp,Retail & E-Commerce,APAC,2026-07-09T17:19:38Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v2_organic_content,2026-07-13T12:47:20Z,2026-07-26T17:53:28Z,,,True
+LD-0676,COMP-0922,Titan Enterprises,FMCG & CPG,North America,2026-10-24T08:22:24Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v1_organic_content,,,,,True
+LD-0677,COMP-0260,Caliber Retail Group,FMCG & CPG,North America,2026-11-20T07:27:01Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v3_organic_content,,,,,True
+LD-0678,COMP-0320,Summit Industries,Manufacturing,LATAM,2026-09-06T15:21:49Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v3_organic_content,,,,,True
+LD-0679,COMP-0897,Glacier Merchandising,FMCG & CPG,North America,2026-08-29T08:02:31Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v1_organic_content,,,,,True
+LD-0680,COMP-0829,Aurora Merchandising,FMCG & CPG,APAC,2026-11-26T17:21:14Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v2_organic_content,,,,,True
+LD-0681,COMP-0396,Lumen Merchandising,Logistics & Supply Chain,APAC,2026-06-23T08:06:54Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v2_organic_content,2026-07-03T19:45:21Z,,,,True
+LD-0682,COMP-0716,Summit Consumer Goods,FMCG & CPG,North America,2026-09-13T11:45:58Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v2_organic_content,,,,,True
+LD-0683,COMP-0139,Canyon Enterprises,Consumer Electronics,India,2026-06-12T19:46:47Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v1_organic_content,,,,,True
+LD-0684,COMP-0119,Monarch Logistics,FMCG & CPG,India,2026-11-28T19:28:13Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v1_organic_content,,,,,True
+LD-0685,COMP-0617,Summit Industries,Logistics & Supply Chain,Europe,2026-09-22T17:25:05Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v1_organic_content,2026-09-24T10:26:14Z,,,,True
+LD-0686,COMP-0295,Westbrook Commerce,Logistics & Supply Chain,North America,2026-04-10T19:54:09Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v1_organic_content,,,,,True
+LD-0687,COMP-0662,Foundry Logistics,Consumer Electronics,India,2026-11-01T15:49:58Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v1_organic_content,2026-11-06T15:35:28Z,2026-11-17T11:31:03Z,,,True
+LD-0688,COMP-0302,Caliber Distribution,FMCG & CPG,North America,2026-07-26T15:16:55Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v2_organic_content,,,,,True
+LD-0689,COMP-0499,Evergreen Logistics,Manufacturing,North America,2026-08-29T08:31:10Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v1_organic_content,,,,,True
+LD-0690,COMP-0364,Summit Holdings,Consumer Electronics,APAC,2026-11-13T13:44:56Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v2_organic_content,2026-11-21T11:24:28Z,,,,True
+LD-0691,COMP-0779,Monarch Distribution,Logistics & Supply Chain,North America,2026-07-30T09:40:47Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v1_organic_content,,,,,True
+LD-0692,COMP-0976,Canyon Commerce,FMCG & CPG,India,2026-11-28T07:32:59Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v1_organic_content,,,,,True
+LD-0693,COMP-0787,Vanguard Foods Corp,FMCG & CPG,North America,2026-04-05T14:51:12Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v3_organic_content,2026-04-12T16:03:34Z,2026-04-23T16:26:51Z,2026-05-15T11:51:10Z,2026-06-15T17:31:43Z,True
+LD-0694,COMP-0878,Pacific Retail Group,Retail & E-Commerce,Europe,2026-11-19T16:39:23Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v1_organic_content,2026-11-21T20:52:16Z,,,,True
+LD-0695,COMP-0451,Apex Distribution,Logistics & Supply Chain,North America,2026-09-25T10:50:18Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v3_organic_content,,,,,True
+LD-0696,COMP-0613,Pacific CPG Partners,Logistics & Supply Chain,APAC,2026-11-17T19:24:39Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v1_organic_content,,,,,True
+LD-0697,COMP-0257,Westbrook Consumer Goods,Logistics & Supply Chain,North America,2026-09-18T09:31:15Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v2_organic_content,2026-09-29T18:07:12Z,,,,True
+LD-0698,COMP-0427,Crestline Holdings,Manufacturing,APAC,2026-10-01T15:25:57Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v2_organic_content,2026-10-11T14:24:23Z,2026-10-17T08:07:28Z,2026-11-10T13:34:29Z,,True
+LD-0699,COMP-0187,Redwood Foods Corp,Consumer Electronics,Europe,2026-04-12T07:19:10Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v2_organic_content,,,,,True
+LD-0700,COMP-0814,Quantum Manufacturing,Consumer Electronics,LATAM,2026-10-25T14:43:02Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v2_organic_content,2026-11-08T16:03:26Z,,,,True
+LD-0701,COMP-0742,Solstice Distribution,Consumer Electronics,North America,2026-07-23T17:35:38Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v2_organic_content,,,,,True
+LD-0702,COMP-0708,Stratos Industries,FMCG & CPG,India,2026-04-27T13:44:25Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v1_organic_content,2026-04-29T18:35:36Z,2026-05-07T16:36:59Z,2026-05-12T10:16:08Z,,True
+LD-0703,COMP-0615,Summit Beverages,FMCG & CPG,Europe,2026-11-20T15:22:37Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v2_organic_content,,,,,True
+LD-0704,COMP-0223,Lumen Merchandising,FMCG & CPG,Europe,2026-06-19T14:37:26Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v1_organic_content,2026-06-21T09:27:26Z,,,,True
+LD-0705,COMP-0861,Solstice Manufacturing,Retail & E-Commerce,India,2026-05-27T12:11:31Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v1_organic_content,2026-05-30T10:12:22Z,,,,True
+LD-0706,COMP-0649,Stratos Beverages,Enterprise Distribution,India,2026-06-13T13:46:25Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v2_organic_content,2026-06-18T11:56:23Z,2026-07-07T10:58:49Z,2026-07-23T10:14:59Z,,True
+LD-0707,COMP-0175,Harbor Logistics,Retail & E-Commerce,Europe,2026-08-16T19:56:18Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v3_organic_content,2026-08-18T19:45:10Z,2026-08-29T17:46:05Z,2026-09-15T11:59:01Z,,True
+LD-0708,COMP-0412,Atlas Beverages,Enterprise Distribution,North America,2026-07-23T20:15:53Z,Content Download,Organic content,CMP-016,organic_content,case_study,,,v2_organic_content,,,,,True
+LD-0709,COMP-0413,Apex Holdings,FMCG & CPG,North America,2026-06-05T16:28:47Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v1_organic_content,,,,,True
+LD-0710,COMP-0123,Solstice Brands Global,FMCG & CPG,India,2026-10-31T07:53:19Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v3_organic_content,,,,,True
+LD-0711,COMP-0271,Helios Manufacturing,Manufacturing,North America,2026-10-31T13:47:42Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v3_organic_content,2026-11-08T19:20:56Z,2026-11-28T11:34:12Z,,,True
+LD-0712,COMP-0385,Boreal CPG Partners,Logistics & Supply Chain,North America,2026-08-24T07:41:24Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v1_organic_content,2026-08-31T13:11:28Z,2026-09-17T09:24:53Z,2026-09-26T15:32:00Z,2026-11-04T18:07:21Z,True
+LD-0713,COMP-0703,Meridian Logistics,Enterprise Distribution,North America,2026-04-28T11:42:44Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v1_organic_content,2026-05-02T15:51:53Z,,,,True
+LD-0714,COMP-0490,Northstar Distribution,Consumer Electronics,Europe,2026-06-27T15:45:39Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v3_organic_content,,,,,True
+LD-0715,COMP-0830,Pinnacle Commerce,FMCG & CPG,North America,2026-11-16T09:14:32Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v1_organic_content,,,,,True
+LD-0716,COMP-0863,Vanguard Merchandising,Enterprise Distribution,North America,2026-08-11T14:24:18Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v1_organic_content,2026-08-25T18:58:23Z,,,,True
+LD-0717,COMP-0630,Pacific Manufacturing,Manufacturing,North America,2026-09-28T20:17:29Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v3_organic_content,2026-10-03T12:28:54Z,,,,True
+LD-0718,COMP-0244,Apex Consumer Goods,Enterprise Distribution,North America,2026-06-26T13:07:06Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v3_organic_content,,,,,True
+LD-0719,COMP-0240,Redwood Foods Corp,Manufacturing,North America,2026-06-14T18:46:25Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v2_organic_content,,,,,True
+LD-0720,COMP-0925,Helios Commerce,Consumer Electronics,Europe,2026-07-31T19:59:03Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v2_organic_content,2026-08-01T18:25:17Z,2026-08-05T14:16:35Z,2026-08-28T09:49:55Z,,True
+LD-0721,COMP-0551,Harbor Brands Global,Consumer Electronics,Europe,2026-11-11T20:27:24Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v2_organic_content,,,,,True
+LD-0722,COMP-0891,Westbrook Consumer Goods,FMCG & CPG,North America,2026-11-14T15:27:28Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v1_organic_content,2026-11-16T13:52:26Z,2026-11-25T08:34:20Z,,,True
+LD-0723,COMP-0826,Cobalt Logistics,Retail & E-Commerce,Europe,2026-08-21T17:31:34Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v1_organic_content,2026-09-02T10:59:25Z,2026-09-19T19:29:23Z,2026-09-25T17:04:41Z,,True
+LD-0724,COMP-0938,Keystone Foods Corp,Logistics & Supply Chain,North America,2026-07-10T19:41:42Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v2_organic_content,,,,,True
+LD-0725,COMP-0949,Sequoia Beverages,FMCG & CPG,APAC,2026-11-21T11:19:03Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v1_organic_content,,,,,True
+LD-0726,COMP-0863,Helios CPG Partners,Manufacturing,APAC,2026-09-06T09:13:42Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v3_organic_content,2026-09-15T16:09:54Z,2026-09-21T14:37:36Z,,,True
+LD-0727,COMP-0746,Cobalt Foods Corp,Logistics & Supply Chain,LATAM,2026-09-04T10:08:11Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v2_organic_content,,,,,True
+LD-0728,COMP-0150,Stratos Retail Group,FMCG & CPG,North America,2026-11-10T16:44:16Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v3_organic_content,,,,,True
+LD-0729,COMP-0743,Oakhaven Merchandising,Consumer Electronics,APAC,2026-08-25T19:30:22Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v3_linkedin,2026-08-27T09:31:21Z,2026-08-31T14:36:39Z,2026-09-12T08:11:34Z,,True
+LD-0730,COMP-0165,Lumen Retail Group,Logistics & Supply Chain,India,2026-11-20T13:38:08Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v1_linkedin,2026-11-22T18:56:30Z,2026-11-28T08:44:26Z,,,True
+LD-0731,COMP-0682,Meridian Supply Co,Enterprise Distribution,APAC,2026-11-27T13:03:50Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v2_linkedin,,,,,True
+LD-0732,COMP-0128,Cobalt Enterprises,FMCG & CPG,APAC,2026-09-26T20:24:03Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v3_linkedin,,,,,True
+LD-0733,COMP-0310,Cobalt Holdings,Manufacturing,APAC,2026-11-06T09:08:32Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v2_linkedin,2026-11-11T16:54:56Z,,,,True
+LD-0734,COMP-0191,Keystone Retail Group,Consumer Electronics,India,2026-11-18T13:31:53Z,Paid Social,LinkedIn,CMP-017,,paid_social,linkedin_apac_eb2b_launch,,v2_linkedin,,,,,True
+LD-0735,COMP-0479,Oakhaven Distribution,Enterprise Distribution,APAC,2026-10-08T13:27:33Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v1_linkedin,,,,,True
+LD-0736,COMP-0905,Glacier Retail Group,FMCG & CPG,APAC,2026-07-23T18:45:58Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v3_linkedin,,,,,True
+LD-0737,COMP-0254,Lumen Merchandising,FMCG & CPG,India,2026-06-17T11:54:20Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v2_linkedin,,,,,True
+LD-0738,COMP-0789,Vanguard Logistics,FMCG & CPG,APAC,2026-06-21T10:23:16Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v2_linkedin,,,,,True
+LD-0739,COMP-0695,Nexus Industries,FMCG & CPG,APAC,2026-11-12T16:32:52Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v3_linkedin,,,,,True
+LD-0740,COMP-0976,Keystone Holdings,Enterprise Distribution,APAC,2026-07-22T07:23:06Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v1_linkedin,,,,,True
+LD-0741,COMP-0240,Valiant Manufacturing,Logistics & Supply Chain,India,2026-08-27T15:55:18Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v1_linkedin,,,,,True
+LD-0742,COMP-0170,Harbor Holdings,Manufacturing,India,2026-07-04T13:37:19Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v3_linkedin,2026-07-11T07:42:24Z,,,,True
+LD-0743,COMP-0693,Canyon Merchandising,Consumer Electronics,India,2026-11-13T17:53:12Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v2_linkedin,,,,,True
+LD-0744,COMP-0568,Sequoia Supply Co,Consumer Electronics,India,2026-09-12T17:47:53Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v3_linkedin,,,,,True
+LD-0745,COMP-0468,Boreal Retail Group,Manufacturing,APAC,2026-08-13T16:59:37Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,,,v2_linkedin,2026-08-25T07:17:29Z,,,,True
+LD-0746,COMP-0939,Sequoia CPG Partners,Retail & E-Commerce,APAC,2026-09-26T19:59:03Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v2_linkedin,,,,,True
+LD-0747,COMP-0623,Helios Supply Co,Enterprise Distribution,APAC,2026-07-13T09:15:39Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v2_linkedin,,,,,True
+LD-0748,COMP-0818,Helios Brands Global,Manufacturing,India,2026-11-13T20:16:57Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v1_linkedin,,,,,True
+LD-0749,COMP-0565,Horizon Enterprises,Manufacturing,India,2026-06-20T09:53:10Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v1_linkedin,,,,,True
+LD-0750,COMP-0791,Aurora Enterprises,Consumer Electronics,India,2026-11-28T20:11:00Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v2_linkedin,,,,,True
+LD-0751,COMP-0838,Veritas Enterprises,FMCG & CPG,APAC,2026-06-22T08:23:08Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v2_linkedin,2026-06-26T19:54:33Z,2026-06-30T15:00:50Z,2026-07-06T10:36:41Z,,True
+LD-0752,COMP-0912,Boreal Manufacturing,Logistics & Supply Chain,APAC,2026-10-18T18:57:07Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v2_linkedin,2026-10-25T19:27:12Z,,,,True
+LD-0753,COMP-0835,Lumen Enterprises,FMCG & CPG,APAC,2026-07-10T07:55:03Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v3_linkedin,,,,,True
+LD-0754,COMP-0994,Meridian Distribution,Consumer Electronics,APAC,2026-07-20T14:53:44Z,Paid Social,LinkedIn,CMP-017,,paid_social,linkedin_apac_eb2b_launch,,v2_linkedin,2026-07-23T12:41:53Z,,,,True
+LD-0755,COMP-0306,Caliber Commerce,FMCG & CPG,India,2026-09-06T11:24:06Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v2_linkedin,2026-09-07T09:53:58Z,2026-09-13T18:33:47Z,,,True
+LD-0756,COMP-0174,Glacier Commerce,Logistics & Supply Chain,India,2026-09-15T20:29:23Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v1_linkedin,,,,,True
+LD-0757,COMP-0826,Lumen Beverages,FMCG & CPG,APAC,2026-11-07T15:01:01Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v1_linkedin,,,,,True
+LD-0758,COMP-0798,Lumen Foods Corp,FMCG & CPG,APAC,2026-10-08T07:11:05Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v1_linkedin,,,,,True
+LD-0759,COMP-0898,Aurora Foods Corp,Logistics & Supply Chain,India,2026-09-11T12:23:24Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v1_linkedin,2026-09-12T16:17:41Z,2026-09-30T09:26:17Z,2026-10-16T10:37:16Z,,True
+LD-0760,COMP-0583,Valiant Retail Group,Logistics & Supply Chain,APAC,2026-10-11T17:04:31Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v1_linkedin,2026-10-20T19:56:22Z,,,,True
+LD-0761,COMP-0980,Vanguard Holdings,Retail & E-Commerce,APAC,2026-09-01T10:28:35Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v1_linkedin,,,,,True
+LD-0762,COMP-0397,Stratos Manufacturing,Manufacturing,APAC,2026-06-14T10:42:26Z,Paid Social,LinkedIn,CMP-017,linkedin,paid_social,linkedin_apac_eb2b_launch,,v1_linkedin,,,,,True
+LD-0763,COMP-0595,Harbor Retail Group,FMCG & CPG,North America,2026-11-20T10:15:42Z,Email Outbound,Email,CMP-018,partner_email,syndication,partner_q3_syndication,,v3_email,,,,,True
+LD-0764,COMP-0269,Evergreen Merchandising,Retail & E-Commerce,Europe,2026-09-08T14:29:38Z,Email Outbound,Email,CMP-018,partner_email,syndication,partner_q3_syndication,,v2_email,,,,,True
+LD-0765,COMP-0192,Cobalt Retail Group,Manufacturing,LATAM,2026-11-22T18:49:51Z,Email Outbound,Email,CMP-018,partner_email,syndication,partner_q3_syndication,,v2_email,,,,,True
+LD-0766,COMP-0906,Vanguard Supply Co,Manufacturing,India,2026-10-10T07:25:46Z,Email Outbound,Email,CMP-018,partner_email,syndication,partner_q3_syndication,,v3_email,,,,,True
+LD-0767,COMP-0732,Lumen Holdings,Retail & E-Commerce,India,2026-09-05T19:03:39Z,Email Outbound,Email,CMP-018,partner_email,syndication,partner_q3_syndication,,v2_email,,,,,True
+LD-0768,COMP-0649,Westbrook Brands Global,Manufacturing,LATAM,2026-08-22T20:49:10Z,Email Outbound,Email,CMP-018,partner_email,syndication,partner_q3_syndication,,v1_email,2026-08-28T13:15:51Z,,,,True
+LD-0769,COMP-0914,Harbor Industries,Logistics & Supply Chain,LATAM,2026-09-15T20:01:49Z,Email Outbound,Email,CMP-018,partner_email,syndication,partner_q3_syndication,,v2_email,2026-09-22T09:38:00Z,,,,True
+LD-0770,COMP-0646,Titan Holdings,Retail & E-Commerce,North America,2026-10-11T16:29:54Z,Email Outbound,Email,CMP-018,partner_email,syndication,partner_q3_syndication,,v1_email,,,,,True
+LD-0771,COMP-0501,Veritas Merchandising,FMCG & CPG,North America,2026-10-20T17:20:24Z,Email Outbound,Email,CMP-018,partner_email,syndication,partner_q3_syndication,,v1_email,,,,,True
+LD-0772,COMP-0458,Northstar Supply Co,FMCG & CPG,North America,2026-09-03T18:56:37Z,Email Outbound,Email,CMP-018,partner_email,syndication,partner_q3_syndication,,v2_email,,,,,True
+LD-0773,COMP-0796,Lumen Supply Co,Retail & E-Commerce,Europe,2026-10-20T19:48:44Z,Email Outbound,Email,CMP-018,partner_email,syndication,partner_q3_syndication,,v1_email,,,,,True
+LD-0774,COMP-0897,Kestrel Beverages,Manufacturing,North America,2026-10-10T09:52:01Z,Email Outbound,Email,CMP-018,partner_email,syndication,partner_q3_syndication,,v1_email,2026-10-20T07:04:45Z,,,,True
+LD-0133,COMP-0230,Oakhaven Distribution,FMCG & CPG,APAC,2026-09-21T11:57:18Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v2_linkedin,,,,,True
+LD-0369,COMP-0287,Pinnacle Brands Global,Logistics & Supply Chain,North America,2026-11-09T13:53:30Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v2_seo,,,,,True
+LD-0473,COMP-0598,Aurora Commerce,FMCG & CPG,APAC,2026-06-28T13:58:24Z,Webinar Registration,Webinars,CMP-009,webinar,virtual_event,webinar_ai_order_prediction,,v1_webinars,2026-07-07T20:52:21Z,,,,True
+LD-0614,COMP-0770,Solstice Supply Co,Retail & E-Commerce,India,2026-11-04T08:18:01Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v3_email,2026-11-15T19:31:34Z,,,,True
+LD-0187,COMP-0290,Kestrel Supply Co,Enterprise Distribution,LATAM,2026-07-30T08:23:41Z,Paid Social,LinkedIn,CMP-002,linkedin,paid_social,linkedin_broad_ebook_2026,,v3_linkedin,,,,,True
+LD-0375,COMP-0211,Boreal Manufacturing,Retail & E-Commerce,North America,2026-06-05T20:11:07Z,Organic Search,SEO,CMP-007,google,organic,seo_fmcg_rtm_hub,,v3_seo,2026-06-12T08:08:28Z,,,,True
+LD-0541,COMP-0577,Boreal Foods Corp,Consumer Electronics,North America,2026-05-16T18:27:46Z,Email Outbound,Email,CMP-011,email,outbound,email_cpg_outbound_seq,,v2_email,2026-05-19T18:09:33Z,2026-05-26T12:44:03Z,2026-06-08T14:32:39Z,,True
+LD-0596,COMP-0231,Helios Beverages,Enterprise Distribution,APAC,2026-08-28T17:51:42Z,Email Nurture,Email,CMP-012,email,nurture,email_roi_nurture_2026,,v1_email,2026-08-31T11:36:23Z,,,,True
+LD-0728,COMP-0150,Stratos Retail Group,FMCG & CPG,North America,2026-11-10T16:44:16Z,Content Download,Organic content,CMP-016,organic_content,case_study,content_architecture_playbooks,,v3_organic_content,,,,,True
+LD-0770,COMP-0646,Titan Holdings,Retail & E-Commerce,North America,2026-10-11T16:29:54Z,Email Outbound,Email,CMP-018,partner_email,syndication,partner_q3_syndication,,v1_email,,,,,True
+LD-0702,COMP-0708,Stratos Industries,FMCG & CPG,India,2026-04-27T13:44:25Z,Content Download,Organic content,CMP-015,organic_content,benchmark_report,content_state_of_ai_cpg,,v1_organic_content,2026-04-29T18:35:36Z,2026-05-07T16:36:59Z,2026-05-12T10:16:08Z,,True
+LD-0523,COMP-0391,Glacier Enterprises,Consumer Electronics,Europe,2026-06-18T08:42:32Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v2_webinars,,,,,True
+LD-0273,COMP-0917,Northstar Consumer Goods,FMCG & CPG,APAC,2026-10-06T18:09:28Z,Paid Search,Search,CMP-004,google,cpc,sem_sfa_retail_exec,fmcg_saas,v1_search,2026-10-07T20:12:04Z,,,,True
+LD-0512,COMP-0385,Keystone Beverages,Retail & E-Commerce,India,2026-06-08T19:26:07Z,Webinar Registration,Webinars,CMP-010,webinar,virtual_event,webinar_cpg_exec_roundtable,,v1_webinars,2026-06-16T11:41:41Z,2026-06-29T07:19:53Z,2026-07-03T20:02:57Z,2026-09-08T14:20:13Z,True
